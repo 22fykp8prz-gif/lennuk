@@ -7,10 +7,17 @@ Wikipedia article. Each cast entry is broken down into actor, character,
 nickname, description, casting notes and a few flags, plus how the article's
 plot summary introduces the character and how often it mentions them.
 
+Gaps are then filled from other sources:
+  * Rotten Tomatoes cast pages add credited characters Wikipedia leaves out,
+    and the synopsis there describes characters Wikipedia's plot doesn't name.
+  * Wikiquote adds each character's quotes and another synopsis.
+Every site's robots.txt is honoured; a source that disallows us is skipped.
+
 Usage:
     python scraper.py                 # films only -> data/
     python scraper.py --include-tv    # also his TV series
     python scraper.py --refresh       # ignore the local page cache
+    python scraper.py --wikipedia-only  # skip Rotten Tomatoes and Wikiquote
 """
 
 from __future__ import annotations
@@ -23,6 +30,8 @@ import json
 import re
 import sys
 import time
+import unicodedata
+import urllib.robotparser
 from pathlib import Path
 from urllib.parse import unquote, urljoin, urlparse
 
@@ -41,10 +50,14 @@ FILMS_QUERY = """
 SELECT ?film ?filmLabel ?article
        (MIN(YEAR(?date)) AS ?year)
        (GROUP_CONCAT(DISTINCT ?typeLabel; separator="|") AS ?types)
+       (SAMPLE(?rt) AS ?rtId) (SAMPLE(?wq) AS ?wikiquote)
 WHERE {
   ?film wdt:P57 wd:%s ; wdt:P31 ?type .
   ?type rdfs:label ?typeLabel FILTER(LANG(?typeLabel) = "en")
   OPTIONAL { ?film wdt:P577 ?date }
+  OPTIONAL { ?film wdt:P1258 ?rt }
+  OPTIONAL { ?wq schema:about ?film ;
+                 schema:isPartOf <https://en.wikiquote.org/> . }
   ?article schema:about ?film ;
            schema:isPartOf <https://en.wikipedia.org/> .
   SERVICE wikibase:label { bd:serviceParam wikibase:language "en" }
@@ -69,7 +82,22 @@ class Fetcher:
         self.session = requests.Session()
         self.session.headers["User-Agent"] = USER_AGENT
         self._last_request = 0.0
+        self._robots: dict[str, urllib.robotparser.RobotFileParser | None] = {}
         cache_dir.mkdir(parents=True, exist_ok=True)
+
+    def allowed(self, url: str) -> bool:
+        """Whether the site's robots.txt lets this script fetch `url`."""
+        parts = urlparse(url)
+        host = f"{parts.scheme}://{parts.netloc}"
+        if host not in self._robots:
+            parser = urllib.robotparser.RobotFileParser()
+            try:
+                parser.parse(self.get(host + "/robots.txt").splitlines())
+                self._robots[host] = parser
+            except requests.HTTPError:
+                self._robots[host] = None  # no robots.txt: nothing disallowed
+        parser = self._robots[host]
+        return parser is None or parser.can_fetch(USER_AGENT, url)
 
     def get(self, url: str, params: dict | None = None) -> str:
         key = hashlib.sha1(
@@ -117,6 +145,8 @@ def get_films(fetcher: Fetcher, include_tv: bool) -> list[dict]:
             "type": sorted(types & wanted)[0],
             "wikidata_id": row["film"]["value"].rsplit("/", 1)[1],
             "url": url,
+            "rotten_tomatoes_id": row.get("rtId", {}).get("value"),
+            "wikiquote_url": row.get("wikiquote", {}).get("value"),
         })
     films.sort(key=lambda f: (f["year"] is None, f["year"] or 0, f["title"]))
     return films
@@ -155,14 +185,7 @@ def plot_sentences(soup: BeautifulSoup) -> list[str]:
         node = copy.copy(node)
         for sup in node.find_all("sup"):
             sup.decompose()
-        text = clean(node.get_text())
-        while text:
-            cut = split_outside(text, ".")
-            if cut == -1:
-                sentences.append(text)
-                break
-            sentences.append(text[:cut + 1])
-            text = text[cut + 1:].strip()
+        sentences += to_sentences(node.get_text())
     return sentences
 
 
@@ -170,29 +193,225 @@ NAME_STOPWORDS = {"the", "and", "young", "old", "lord", "lady", "sir", "king",
                   "queen", "prince", "princess", "big", "little", "man", "boy"}
 
 
-def add_plot_context(character: dict, sentences: list[str]) -> None:
-    """Attach what the plot summary says about a character.
+def norm(text: str) -> str:
+    """Lower-case, accent-free, punctuation-free form for comparing names."""
+    text = unicodedata.normalize("NFKD", text)
+    text = "".join(ch for ch in text if not unicodedata.combining(ch))
+    return re.sub(r"[^a-z0-9]+", " ", text.lower()).strip()
 
-    Tries the full name first, then nicknames, then individual name parts.
-    """
-    name = character["character"]
-    plain = clean(re.sub(r'["“”]', "", name))
-    candidates = [plain] + character["nicknames"]
-    candidates += [part for part in re.split(r"\s*/\s*", plain) if part != plain]
-    words = [w for w in re.findall(r"[^\W\d_][\w'’-]+", plain)
+
+def name_candidates(character: dict) -> tuple[list[str], list[str]]:
+    """Ways a character may be referred to: (full names, single name parts)."""
+    plain = clean(re.sub(r'["“”]', "", character["character"]))
+    full = [plain] + character["nicknames"]
+    full += [part for part in re.split(r"\s*/\s*", plain) if part != plain]
+    parts = [w for w in re.findall(r"[^\W\d_][\w'’-]+", plain)
              if w.lower() not in NAME_STOPWORDS
              and w.lower().rstrip(".") not in ABBREVIATIONS and w[0].isupper()]
-    candidates += words
-    hits: list[str] = []
+    return full, parts
+
+
+def find_mentions(character: dict, sentences: list[str],
+                  use_actor: bool = False) -> list[str]:
+    """Sentences naming the character: full name, then nickname, then parts.
+
+    With `use_actor`, a sentence naming the actor counts too, for synopses
+    written as "Turkish (Jason Statham) ...".
+    """
+    full, parts = name_candidates(character)
+    candidates = full + parts + ([character["actor"]] if use_actor else [])
     for cand in candidates:
         if len(cand) < 3:
             continue
         pattern = re.compile(r"(?<!\w)" + re.escape(cand) + r"(?!\w)")
         hits = [s for s in sentences if pattern.search(s)]
         if hits:
+            return hits
+    return []
+
+
+def to_sentences(text: str) -> list[str]:
+    sentences = []
+    text = clean(text)
+    while text:
+        cut = split_outside(text, ".")
+        if cut == -1:
+            sentences.append(text)
             break
-    character["plot_mentions"] = len(hits)
-    character["plot_introduction"] = hits[0] if hits else ""
+        sentences.append(text[:cut + 1])
+        text = text[cut + 1:].strip()
+    return sentences
+
+
+def new_character(actor: str, character: str, order: int) -> dict:
+    return {
+        "actor": actor, "actor_url": None, "character": character,
+        "character_url": None,
+        "nicknames": re.findall(r'["“]([^"”]+)["”]', character),
+        "description": "", "notes": "", "uncredited": False,
+        "voice_role": bool(re.search(r"\(voice\)", character, re.I)),
+        "billing_order": order, "related_to": None,
+        "plot_mentions": 0, "plot_introduction": "",
+    }
+
+
+# --- Rotten Tomatoes -------------------------------------------------------
+
+def parse_rotten_tomatoes(html: str) -> tuple[list[tuple[str, str]], list[str]]:
+    """Return ([(actor, character), ...], synopsis sentences)."""
+    soup = BeautifulSoup(html, "lxml")
+    cast = []
+    for card in soup.find_all("cast-and-crew-card"):
+        if "cast" not in (card.get("data-role") or "").split(","):
+            continue
+        actor = card.find(attrs={"slot": "title"})
+        roles = card.find(attrs={"slot": "characters"})
+        if actor and roles and clean(roles.get_text()):
+            cast.append((clean(actor.get_text()), clean(roles.get_text())))
+    synopsis = soup.select_one('drawer-more[slot="description"] [slot="content"]')
+    return cast, to_sentences(synopsis.get_text()) if synopsis else []
+
+
+def merge_rotten_tomatoes(film: dict, cast: list[tuple[str, str]]) -> int:
+    """Add credited characters that Wikipedia's cast list leaves out."""
+    characters = film["characters"]
+    actors = {norm(c["actor"]) for c in characters}
+    names = {norm(c["character"]) for c in characters}
+    added = 0
+    for actor, role in cast:
+        if norm(actor) in actors or norm(role) in names:
+            continue
+        if re.fullmatch(r"(self|himself|herself|unknown)", role, re.I):
+            continue
+        entry = new_character(actor, role, len(characters) + 1)
+        entry["sources"] = ["Rotten Tomatoes"]
+        characters.append(entry)
+        actors.add(norm(actor))
+        names.add(norm(role))
+        added += 1
+    return added
+
+
+# --- Wikiquote -------------------------------------------------------------
+
+WIKIQUOTE_SKIP = r"^(contents|taglines?|cast|external links|see also|about|notes|references)"
+MAX_QUOTES = 5
+MAX_QUOTE_LENGTH = 400
+
+
+def parse_wikiquote(html: str) -> tuple[list[tuple[str, str]], list[str]]:
+    """Return ([(speaker, quote), ...], intro sentences).
+
+    Quotes come from sections named after a character and from
+    "Speaker: line" entries in the dialogue sections.
+    """
+    soup = BeautifulSoup(html, "lxml")
+    for junk in soup.select("sup, style, .mw-editsection"):
+        junk.decompose()
+    body = soup.find("div", class_="mw-parser-output")
+    if body is None:
+        return [], []
+    first = body.find("p")
+    intro = to_sentences(first.get_text()) if first else []
+
+    quotes: list[tuple[str, str]] = []
+    for h2 in body.find_all("h2"):
+        heading = clean(h2.get_text())
+        if re.search(WIKIQUOTE_SKIP, heading, re.I):
+            continue
+        for node in section_nodes(soup, "^" + re.escape(heading) + "$"):
+            items = [node] if node.name in ("li", "dd") else node.find_all(["li", "dd"])
+            for item in items:
+                if item.find(["li", "dd"]):
+                    continue  # container, its children are handled separately
+                text = clean(item.get_text())
+                bold = item.find("b")
+                speaker = clean(bold.get_text()).rstrip(":") if bold else ""
+                if speaker and text.startswith(speaker):
+                    quote = text[len(speaker):].lstrip(": ").strip()
+                else:
+                    speaker, quote = heading, text
+                if quote and len(quote) <= MAX_QUOTE_LENGTH:
+                    quotes.append((speaker, quote))
+    return quotes, intro
+
+
+def merge_wikiquote(film: dict, quotes: list[tuple[str, str]]) -> None:
+    """Attach quotes to characters by full name, else by an unambiguous part."""
+    by_full: dict[str, list[dict]] = {}
+    by_part: dict[str, list[dict]] = {}
+    for character in film["characters"]:
+        full, parts = name_candidates(character)
+        for key in {norm(n) for n in full}:
+            by_full.setdefault(key, []).append(character)
+        for key in {norm(n) for n in parts}:
+            by_part.setdefault(key, []).append(character)
+    for speaker, quote in quotes:
+        key = norm(re.sub(r"\[[^\]]*\]|\([^)]*\)", "", speaker))
+        owners = by_full.get(key) or by_part.get(key) or []
+        if not owners:
+            # "Bullet Tooth Tony" -> a character whose name parts are all in it
+            words = set(key.split())
+            owners = [c for c in film["characters"]
+                      if (p := {norm(n) for n in name_candidates(c)[1]})
+                      and p <= words]
+        if len(owners) != 1:
+            continue
+        owned = owners[0].setdefault("quotes", [])
+        if quote not in owned and len(owned) < MAX_QUOTES:
+            owned.append(quote)
+
+
+# --- Combining sources -----------------------------------------------------
+
+def enrich(film: dict, fetcher: Fetcher) -> dict:
+    """Fill gaps in a film's characters from Rotten Tomatoes and Wikiquote."""
+    stats = {"added": 0, "described": 0, "quoted": 0}
+    fallbacks: list[tuple[str, list[str], bool]] = []
+
+    rt_id = film.get("rotten_tomatoes_id") or ""
+    if rt_id.startswith("m/"):
+        url = f"https://www.rottentomatoes.com/{rt_id}/cast-and-crew"
+        if fetcher.allowed(url):
+            try:
+                cast, synopsis = parse_rotten_tomatoes(fetcher.get(url))
+                stats["added"] = merge_rotten_tomatoes(film, cast)
+                fallbacks.append(("Rotten Tomatoes synopsis", synopsis, True))
+                film["rotten_tomatoes_url"] = url
+            except requests.HTTPError as err:
+                print(f"    Rotten Tomatoes skipped: {err}", file=sys.stderr)
+
+    if film.get("wikiquote_url") and fetcher.allowed(film["wikiquote_url"]):
+        try:
+            quotes, intro = parse_wikiquote(fetcher.get(film["wikiquote_url"]))
+            merge_wikiquote(film, quotes)
+            fallbacks.append(("Wikiquote", intro, False))
+        except requests.HTTPError as err:
+            print(f"    Wikiquote skipped: {err}", file=sys.stderr)
+
+    for c in film["characters"]:
+        c.setdefault("quotes", [])
+        c.setdefault("sources", ["Wikipedia"])
+        c["description_source"] = "Wikipedia cast list" if c["description"] else ""
+        if not c["description"] and c["plot_introduction"]:
+            c["description"] = c["plot_introduction"]
+            c["description_source"] = "Wikipedia plot summary"
+        for source, sentences, use_actor in fallbacks:
+            if c["description"]:
+                break
+            hits = find_mentions(c, sentences, use_actor)
+            if hits:
+                c["description"] = hits[0]
+                c["description_source"] = source
+                stats["described"] += 1
+        if c["quotes"]:
+            stats["quoted"] += 1
+            if "Wikiquote" not in c["sources"]:
+                c["sources"].append("Wikiquote")
+        if c["description_source"].startswith("Rotten") \
+                and "Rotten Tomatoes" not in c["sources"]:
+            c["sources"].append("Rotten Tomatoes")
+    return stats
 
 
 def split_outside(text: str, stops: str) -> int:
@@ -326,7 +545,9 @@ def parse_cast(html: str, base_url: str) -> list[dict]:
 
     sentences = plot_sentences(soup)
     for character in characters:
-        add_plot_context(character, sentences)
+        hits = find_mentions(character, sentences)
+        character["plot_mentions"] = len(hits)
+        character["plot_introduction"] = hits[0] if hits else ""
     return characters
 
 
@@ -337,8 +558,8 @@ def write_outputs(films: list[dict], out_dir: Path) -> None:
         json.dumps(films, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
 
     columns = ["film", "year", "type", "billing_order", "character", "nicknames",
-               "actor", "description", "plot_introduction", "plot_mentions",
-               "notes", "related_to", "uncredited",
+               "actor", "description", "description_source", "plot_introduction",
+               "plot_mentions", "quotes", "notes", "related_to", "sources", "uncredited",
                "voice_role", "character_url", "actor_url", "film_url"]
     with open(out_dir / "guy_ritchie_characters.csv", "w", newline="",
               encoding="utf-8") as fh:
@@ -349,14 +570,16 @@ def write_outputs(films: list[dict], out_dir: Path) -> None:
                 writer.writerow({
                     **{k: c.get(k) for k in columns if k in c},
                     "nicknames": "; ".join(c["nicknames"]),
+                    "quotes": " | ".join(c["quotes"]),
+                    "sources": "; ".join(c["sources"]),
                     "film": film["title"], "year": film["year"],
                     "type": film["type"], "film_url": film["url"],
                 })
 
     lines = ["# Guy Ritchie film characters", "",
              f"{sum(len(f['characters']) for f in films)} characters across "
-             f"{len(films)} titles. Source: Wikipedia cast sections "
-             "(CC BY-SA 4.0).", ""]
+             f"{len(films)} titles. Sources: Wikipedia and Wikiquote "
+             "(CC BY-SA 4.0), Rotten Tomatoes cast lists and synopses.", ""]
     for film in films:
         year = film["year"] or "TBA"
         lines += [f"## [{film['title']}]({film['url']}) ({year})", ""]
@@ -369,11 +592,17 @@ def write_outputs(films: list[dict], out_dir: Path) -> None:
                                     ("voice", c["voice_role"])) if on]
             if tags:
                 line += f" _({', '.join(tags)})_"
-            if c["description"]:
+            if c["description_source"] == "Wikipedia cast list":
                 line += f". {c['description']}"
             lines.append(line)
-            if c["plot_introduction"]:
+            if c["description"] and c["description_source"] != "Wikipedia cast list":
+                lines.append(f"  - {c['description_source']}: {c['description']}")
+            elif c["plot_introduction"]:
                 lines.append(f"  - In the plot: {c['plot_introduction']}")
+            for quote in c["quotes"]:
+                lines.append(f"  - Quote: “{quote}”")
+            if c["sources"] == ["Rotten Tomatoes"]:
+                lines.append("  - Credit from Rotten Tomatoes only")
             if c["notes"]:
                 lines.append(f"  - Notes: {c['notes']}")
         lines.append("")
@@ -387,6 +616,8 @@ def main() -> int:
                     help="also scrape TV series he directed")
     ap.add_argument("--refresh", action="store_true",
                     help="re-download pages instead of using the cache")
+    ap.add_argument("--wikipedia-only", action="store_true",
+                    help="skip the Rotten Tomatoes and Wikiquote gap-filling")
     ap.add_argument("--out", type=Path, default=Path("data"),
                     help="output directory (default: data)")
     ap.add_argument("--cache", type=Path, default=Path(".cache"),
@@ -400,8 +631,18 @@ def main() -> int:
     for film in films:
         html = fetcher.get(film["url"])
         film["characters"] = parse_cast(html, film["url"])
-        print(f"  {film['year'] or 'TBA':>4}  {film['title']}: "
-              f"{len(film['characters'])} characters")
+        line = (f"  {film['year'] or 'TBA':>4}  {film['title']}: "
+                f"{len(film['characters'])} from Wikipedia")
+        if args.wikipedia_only:
+            for c in film["characters"]:
+                c.update(quotes=[], sources=["Wikipedia"], description_source=(
+                    "Wikipedia cast list" if c["description"] else ""))
+        else:
+            stats = enrich(film, fetcher)
+            line += (f", +{stats['added']} from Rotten Tomatoes, "
+                     f"{stats['described']} descriptions filled, "
+                     f"{stats['quoted']} with quotes")
+        print(line)
 
     write_outputs(films, args.out)
     total = sum(len(f["characters"]) for f in films)

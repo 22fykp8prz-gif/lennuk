@@ -1,6 +1,6 @@
 # Guy Ritchie film characters
 
-269 characters across 20 titles. Source: Wikipedia cast sections (CC BY-SA 4.0).
+294 characters across 20 titles. Sources: Wikipedia and Wikiquote (CC BY-SA 4.0), Rotten Tomatoes cast lists and synopses.
 
 ## [The Hard Case](https://en.wikipedia.org/wiki/The_Hard_Case) (1995)
 
@@ -9,124 +9,320 @@ _No cast list found on the article._
 ## [Lock, Stock and Two Smoking Barrels](https://en.wikipedia.org/wiki/Lock,_Stock_and_Two_Smoking_Barrels) (1998)
 
 - **Eddie** — Nick Moran
-  - In the plot: Long-time friends and small-time London criminals Eddie, Tom, Soap, and Bacon put together £100,000 so that Eddie, a card sharp, can participate in one of "Hatchet" Harry Lonsdale's high-stakes three-card brag games.
+  - Wikipedia plot summary: Long-time friends and small-time London criminals Eddie, Tom, Soap, and Bacon put together £100,000 so that Eddie, a card sharp, can participate in one of "Hatchet" Harry Lonsdale's high-stakes three-card brag games.
+  - Quote: “Anyway, fuck it. The battle is over and the war is won.”
+  - Quote: “No, fuck that. You can think about it. I am panicking and I'm off.”
+  - Quote: “[To Tom about the guns] So, the only thing connecting us to the case is in the back of your car, which is parked outside?”
+  - Quote: “Did you say ten pound?”
+  - Quote: “That's a bargain. I'll take one.”
 - **Tom** — Jason Flemyng
-  - In the plot: Long-time friends and small-time London criminals Eddie, Tom, Soap, and Bacon put together £100,000 so that Eddie, a card sharp, can participate in one of "Hatchet" Harry Lonsdale's high-stakes three-card brag games.
+  - Wikipedia plot summary: Long-time friends and small-time London criminals Eddie, Tom, Soap, and Bacon put together £100,000 so that Eddie, a card sharp, can participate in one of "Hatchet" Harry Lonsdale's high-stakes three-card brag games.
+  - Quote: “They're lacking in criminal credibility, ain't they? I might get laughed at.”
+  - Quote: “There's no money, there's no weed. It's all been replaced by a pile of corpses.”
+  - Quote: “You get a gold-plated Rolls Royce, as long as you pay for it.”
+  - Quote: “Seems? Well, this seems to be a waste of my time. That is a 900 nicker in any shop you're lucky enough to find one in. And you're complaining about 200? What school of finance did you study? It's a deal, it's a steal, it's the sale of the fucking century. In fact, fuck it, Nick, I think I'll keep it!”
+  - Quote: “Not when the price is 200 pounds, it's not! And certainly not when you've got Liberia's deficit in your skyrocket. Tighter than a duck's butt, you are. Now, come on, let me feel the fiber of your fabric.”
 - **Soap** — Dexter Fletcher
-  - In the plot: Long-time friends and small-time London criminals Eddie, Tom, Soap, and Bacon put together £100,000 so that Eddie, a card sharp, can participate in one of "Hatchet" Harry Lonsdale's high-stakes three-card brag games.
+  - Wikipedia plot summary: Long-time friends and small-time London criminals Eddie, Tom, Soap, and Bacon put together £100,000 so that Eddie, a card sharp, can participate in one of "Hatchet" Harry Lonsdale's high-stakes three-card brag games.
+  - Quote: “Oi! Keep your fingers out of my soup!”
+  - Quote: “You're not funny, Tom. You're fat, and look as though you should be, but you're not!”
+  - Quote: “Cupid, stupid!”
+  - Quote: “I'd rather put my money on a three-legged rocking horse. The odds are a hundred to one for a good reason, Bacon. It won't win!”
+  - Quote: “You what?”
 - **Bacon** — Jason Statham
-  - In the plot: Long-time friends and small-time London criminals Eddie, Tom, Soap, and Bacon put together £100,000 so that Eddie, a card sharp, can participate in one of "Hatchet" Harry Lonsdale's high-stakes three-card brag games.
+  - Wikipedia plot summary: Long-time friends and small-time London criminals Eddie, Tom, Soap, and Bacon put together £100,000 so that Eddie, a card sharp, can participate in one of "Hatchet" Harry Lonsdale's high-stakes three-card brag games.
+  - Quote: “[To Dog holding up a gun] Bend over the fucking desk!”
+  - Quote: “Are you deaf?”
+  - Quote: “Shit. [quickly throws all the goods inside a suitcase and starts running]”
+  - Quote: “What's that?”
+  - Quote: “No, I asked you to give me a refreshing drink! Wasn't expecting a fucking rainforest. You could fall in love with an orangutan in there!”
 - **Winston** — Steven Mackintosh
-  - In the plot: Meanwhile, Eddie, desperate to find a way to get the money needed to pay back Harry, overhears his neighbours- a gang of robbers led by the brutal 'Dog'- planning a heist on a nearby cannabis patch run by an eloquent student named Winston and his friends, aiming to steal their cannabis crop and money.
+  - Wikipedia plot summary: Meanwhile, Eddie, desperate to find a way to get the money needed to pay back Harry, overhears his neighbours- a gang of robbers led by the brutal 'Dog'- planning a heist on a nearby cannabis patch run by an eloquent student named Winston and his friends, aiming to steal their cannabis crop and money.
+  - Quote: “Charles, get the rifle out. We're being fucked!”
+  - Quote: “Charles, why have we got that cage?”
+  - Quote: “That's right, that's right – security. So what's the point in having it if we're not going to fucking use it?”
+  - Quote: “Yes, Charles, but you didn't know it was Willie until you opened the door, did you?”
+  - Quote: “The problem is, Willie, that Charles and yourself are not the quickest of cats at the best of times. So just do as I say and keep the fucking cage locked! … What is that?”
 - **Big Chris** — Vinnie Jones
-  - In the plot: Harry sends his debt collector Big Chris (and his son Little Chris) to Eddie's father JD, since Harry's true intention is to acquire JD's bar in payment of the debt.
+  - Wikipedia plot summary: Harry sends his debt collector Big Chris (and his son Little Chris) to Eddie's father JD, since Harry's true intention is to acquire JD's bar in payment of the debt.
+  - Quote: “It's been emotional.”
+  - Quote: “All right, son. Roll them guns up, count the money, and put your seat belt on!”
+  - Quote: “I've got some bad news for you, John.”
+  - Quote: “Mind your language in front of the boy!”
+  - Quote: “That includes blasphemy as well!”
 - **Little Chris** — Peter McNicholl
-  - In the plot: Harry sends his debt collector Big Chris (and his son Little Chris) to Eddie's father JD, since Harry's true intention is to acquire JD's bar in payment of the debt.
+  - Wikipedia plot summary: Harry sends his debt collector Big Chris (and his son Little Chris) to Eddie's father JD, since Harry's true intention is to acquire JD's bar in payment of the debt.
+  - Quote: “Fucking hell, John, you always walk around with that in your pocket?”
+  - Quote: “Piss off, you nonce!”
 - **J** — Nicholas Rowe
+  - Quote: “[discussing their careers as marijuana growers] I've a strong suspicion we should have been rocket scientists, or Nobel Peace Prize winners … or something.”
 - **Barry "the Baptist"** — Lenny McLean
-  - In the plot: Gary avenges Dean by killing Harry and Barry the Baptist, but is himself killed by Barry's thrown hatchet.
+  - Wikipedia plot summary: Gary avenges Dean by killing Harry and Barry the Baptist, but is himself killed by Barry's thrown hatchet.
+  - Quote: “No mortgages, no debts – lock, stock, the fucking lot.”
+  - Quote: “[Trying to stop his monitor switching off] Come on! Not now, please, not – [monitor goes off] oh, you fucking bastard.”
+  - Quote: “Hello boy, feeling a bit poorly? I know your friends are responsible for most of the cash, so I'm gonna give you one week to find it. Otherwise, I will take a finger of each of you and your friends' hands for every day that passes without payment. And then, when you run out of digits, your dad's bar, and who knows what then. All right, my son?”
+  - Quote: “If you don't want to be counting the fingers you haven't got, I suggest you get those guns. Quick!”
+  - Quote: “When you dance with the devil, you wait for the song to stop, know what i mean?”
 - **"Hatchet" Harry Lonsdale** — P. H. Moriarty
-  - In the plot: Long-time friends and small-time London criminals Eddie, Tom, Soap, and Bacon put together £100,000 so that Eddie, a card sharp, can participate in one of "Hatchet" Harry Lonsdale's high-stakes three-card brag games.
+  - Wikipedia plot summary: Long-time friends and small-time London criminals Eddie, Tom, Soap, and Bacon put together £100,000 so that Eddie, a card sharp, can participate in one of "Hatchet" Harry Lonsdale's high-stakes three-card brag games.
 - **Dog** — Frank Harper
-  - In the plot: Meanwhile, Eddie, desperate to find a way to get the money needed to pay back Harry, overhears his neighbours- a gang of robbers led by the brutal 'Dog'- planning a heist on a nearby cannabis patch run by an eloquent student named Winston and his friends, aiming to steal their cannabis crop and money.
+  - Wikipedia plot summary: Meanwhile, Eddie, desperate to find a way to get the money needed to pay back Harry, overhears his neighbours- a gang of robbers led by the brutal 'Dog'- planning a heist on a nearby cannabis patch run by an eloquent student named Winston and his friends, aiming to steal their cannabis crop and money.
+  - Quote: “Golf – the best way to spoil a good walk. Winston Churchill said that. I say it's a dog-eat-dog world. And I got bigger teeth than you two.”
+  - Quote: “[indicates massive gun] What the fuck is that?”
+  - Quote: “Don't you think you could have thought of something more practical?”
+  - Quote: “Well, shoot them back!”
+  - Quote: “I don't fucking believe this! Can everyone stop getting shot?”
 - **JD** — Sting
 - **Paul** — Huggy Leaver
+  - Quote: “Look. Come have a look.”
+  - Quote: “Well, the van's half-full.”
+  - Quote: “So all I've got to do is fill it up, put you in it …”
+  - Quote: “… and I'm off.”
 - **Nick "the Greek"** — Stephen Marcus
-  - In the plot: Tom goes to Nick the Greek to purchase firearms in preparation for the job, and- with neither man aware of their true value- buys the pair of shotguns Harry is after.
+  - Wikipedia plot summary: Tom goes to Nick the Greek to purchase firearms in preparation for the job, and- with neither man aware of their true value- buys the pair of shotguns Harry is after.
+  - Quote: “[haggling with Tom] What else do I get with it?”
+  - Quote: “Dunno, Tom. Seems expensive.”
+  - Quote: “All right, all right, keep your Alans on!”
+  - Quote: “Here's a ton.”
+  - Quote: “100 pounds is still 100 pounds.”
 - **Rory Breaker** — Vas Blackwood
-  - In the plot: Nick barters with Rory Breaker, a psychotic gang boss, who agrees to buy the cannabis at half price.
+  - Wikipedia plot summary: Nick barters with Rory Breaker, a psychotic gang boss, who agrees to buy the cannabis at half price.
+  - Quote: “If the milk turns out to be sour, I ain't the kind of pussy to drink it.”
+  - Quote: “What do you want, a medal? I'll shoot you in the fucking throat if I don't get my ganja back!”
+  - Quote: “Mr. Breaker. Today, my name is Mr. Breaker!”
+  - Quote: “This white shite thinks he can steal my cannabis and sell it back to me? He's got less brains than you, Lenny! Get Nick, the greasy wop, shistos, pesevengi, gamouri Greek bastard, round here now, if he's still stupid enough to be on this planet!”
+  - Quote: “We're gonna do a proper decoration job. I want the grey skies of London illuminated. I want that house painted red.”
 - **Tanya** — Vera Day
 - **Alan** — Alan Ford
 - **Barfly Jack** — Danny John-Jules
 - **Gary** — Victor McGuire
-  - In the plot: Also interested in two expensive antique Holland & Holland shotguns up for auction, Harry gets his enforcer Barry "the Baptist" to hire two Scouser thieves, Gary and Dean, to steal them from an insolvent lord.
+  - Wikipedia plot summary: Also interested in two expensive antique Holland & Holland shotguns up for auction, Harry gets his enforcer Barry "the Baptist" to hire two Scouser thieves, Gary and Dean, to steal them from an insolvent lord.
+  - Quote: “Shotguns? Well, like guns that fire shots?”
+  - Quote: “[sarcastically] Oh, thank you very much. There better be something there for us.”
+  - Quote: “… and steal cars.”
+  - Quote: “So who's the Guv? Who we doing this for?”
+  - Quote: “I see. One of those "on a need to know basis" things, is it? Like one of those James Bond films.”
 - **Dean** — Jake Abraham
-  - In the plot: Also interested in two expensive antique Holland & Holland shotguns up for auction, Harry gets his enforcer Barry "the Baptist" to hire two Scouser thieves, Gary and Dean, to steal them from an insolvent lord.
+  - Wikipedia plot summary: Also interested in two expensive antique Holland & Holland shotguns up for auction, Harry gets his enforcer Barry "the Baptist" to hire two Scouser thieves, Gary and Dean, to steal them from an insolvent lord.
+  - Quote: “Like what?”
+  - Quote: “Antiques? What the fuck do we know about antiques? We rob post offices …”
+  - Quote: “What the fuck do we know about antiques, mate?”
+  - Quote: “Never mind short stuff. Listen, the next time we do a job like this we gonna want more money Barry, or we are going back to post offices and cars, fuck that. (opens the trunk with the guns)”
+  - Quote: “There we no others.”
 - **the traffic warden** — Rob Brydon
-  - In the plot: Transferring the loot to their own van and beating the traffic warden before dumping him on the side of the road, they take the drugs to Nick to fence.
+  - Wikipedia plot summary: Transferring the loot to their own van and beating the traffic warden before dumping him on the side of the road, they take the drugs to Nick to fence.
 - **boxing gym bouncer** — Steve Collins
 - **Plank** — Steve Sweeney
-  - In the plot: Dog's gang begin their heist with the help of Plank, one of the growers' customers, and despite two setbacks (one gang member is killed by his own Bren gun, while another is forced to incapacitate and kidnap an unfortunate traffic warden that tries to ticket their van) they succeed in stealing a duffel bag full of money and a van loaded with bags of cannabis.
+  - Wikipedia plot summary: Dog's gang begin their heist with the help of Plank, one of the growers' customers, and despite two setbacks (one gang member is killed by his own Bren gun, while another is forced to incapacitate and kidnap an unfortunate traffic warden that tries to ticket their van) they succeed in stealing a duffel bag full of money and a van loaded with bags of cannabis.
+  - Quote: “[gets hit with an air rifle] Ah! They fucking shot me!”
+  - Quote: “[shoots wildly]”
+- **Lenny** — Stephen Callender-Ferrier
+  - Credit from Rotten Tomatoes only
+- **Gloria** — Suzy Ratner
+  - Credit from Rotten Tomatoes only
+- **Charles** — Nick Marcq
+  - Quote: “Peace Prize? Be lucky to find your penis for a piss the amount you keep smoking.”
+  - Quote: “Uh, security.”
+  - Quote: “Well, I would've used it, but this is Willie, and Willie lives here.”
+- **Willie** — Charles Forbes
+  - Quote: “Chill, Winston, it's me. Charlie knows it's me, what's the problem?”
+  - Quote: “That's Gloria.”
+  - Quote: “Uh, fertilizer.”
+  - Quote: “We need fertilizer, Winston.”
+  - Quote: “What do you mean?”
+- **John** — Tony McMahon
+  - Quote: “What the fuck?”
+  - Quote: “Jesus Christ!”
+  - Quote: “Jesus, Plank, couldn't you have got smokeless cartridges? I can't see a bloody thi– ah! Shit! I've been shot.”
+- **Mickey** — Ronnie Fox
+  - Quote: “It's me Bren gun.”
+- **Nathan** — Elwin "Chopper" David
+  - Credit from Rotten Tomatoes only
+- **Don** — Jimmy Flint
+  - Quote: “Fold.”
+  - Quote: “No, Phil. They also taught me the word "cunt"!”
 
 ## [Snatch](https://en.wikipedia.org/wiki/Snatch_(film)) (2000)
 
 - **Turkish** — Jason Statham
-  - In the plot: Meanwhile, unlicensed boxing promoter and slot machine shop owner Turkish is forced to enter his boxer Gorgeous George in a match against one of crime boss Brick Top's fighters.
+  - Wikipedia plot summary: Meanwhile, unlicensed boxing promoter and slot machine shop owner Turkish is forced to enter his boxer Gorgeous George in a match against one of crime boss Brick Top's fighters.
+  - Quote: “Not many people are named after a plane crash.”
+  - Quote: “[Voiceover] This is Tommy. He tells people he's named after a gun, but I know he's named after a famous 19th century ballet dancer.”
+  - Quote: “Hurry up, Tommy, before zee Germans get here.”
+  - Quote: “That's Doug the Head. Everybody knows Doug the Head. If it's stones and it's stolen, he's the man to speak to. Pretends he's Jewish. Wishes he was Jewish. Even tells his family they're Jewish, but he's about as Jewish as he is a fucking monkey. He thinks it's good for business. And in the diamond business, it is good for business.”
+  - Quote: “Now, I know he looks like a fat fucker … well, he is a fat fucker … but he's dirty and he's dangerous.”
 - **Tommy** — Stephen Graham
-  - In the plot: When his junior partner Tommy, sent to purchase a caravan from Irish Travellers (Pikeys), is swindled, George is knocked out by bare-knuckle boxing champion Mickey O'Neil.
+  - Wikipedia plot summary: When his junior partner Tommy, sent to purchase a caravan from Irish Travellers (Pikeys), is swindled, George is knocked out by bare-knuckle boxing champion Mickey O'Neil.
+  - Quote: “Is he allowed to do that?”
+  - Quote: “Why me?”
+  - Quote: “How's that, then?”
+  - Quote: “What's wrong with this one?”
+  - Quote: “It's me belt, Turkish.”
 - **Abraham "Cousin Avi" Denovitz** — Dennis Farina
-  - In the plot: Franky Four-Fingers, the gang's leader, travels to London to see diamond dealer Doug the Head on behalf of Jewish-American organised crime figure Cousin Avi to fence the stolen diamonds.
+  - Wikipedia plot summary: Franky Four-Fingers, the gang's leader, travels to London to see diamond dealer Doug the Head on behalf of Jewish-American organised crime figure Cousin Avi to fence the stolen diamonds.
+  - Quote: “Russians. Anti-semite cossack sluts.”
+  - Quote: “I'm getting heartburn. Tony, do something terrible.”
+  - Quote: “[After Rosebud has been badly injured in capturing Boris] First we get the stone, bubi, then we'll get you to a doctor. And not just any doctor, boychik, I'm gonna get you to a nice Jewish doctor. [To Tony] Find my friend a nice Jewish doctor!”
+  - Quote: “[To his colleague] Yes, London. You know, fish, chips, cup o' tea, bad food, worse weather, Mary fuckin' Poppins … London!”
+  - Quote: “[When asked by the Customs agent at the American airport if he has anything to declare] Yeah, don't go to England!”
 - **Mickey O’Neil** — Brad Pitt
-  - In the plot: When his junior partner Tommy, sent to purchase a caravan from Irish Travellers (Pikeys), is swindled, George is knocked out by bare-knuckle boxing champion Mickey O'Neil.
+  - Wikipedia plot summary: When his junior partner Tommy, sent to purchase a caravan from Irish Travellers (Pikeys), is swindled, George is knocked out by bare-knuckle boxing champion Mickey O'Neil.
+  - Quote: “For comedic effect, all of the character's lines are spoken with a thick Irish Traveller accent, slurred together, and spoken very quickly.”
+  - Quote: “Save your breath for cooling your porridge”
+  - Quote: “Deadly kick fer a fat focker, eh?”
+  - Quote: “[Roused from his drunken stupor] I need to have a shite.”
+  - Quote: “Fook, 'e's a big fella.”
 - **"Brick Top" Pulford** — Alan Ford
-  - In the plot: Meanwhile, unlicensed boxing promoter and slot machine shop owner Turkish is forced to enter his boxer Gorgeous George in a match against one of crime boss Brick Top's fighters.
+  - Wikipedia plot summary: Meanwhile, unlicensed boxing promoter and slot machine shop owner Turkish is forced to enter his boxer Gorgeous George in a match against one of crime boss Brick Top's fighters.
+  - Quote: “In the quiet words of the Virgin Mary … come again?”
+  - Quote: “I don't care if he's Muhammad "I'm-hard" Bruce Lee, you can't change fighters!”
+  - Quote: “[To Turkish] You are on thin fucking ice, my pedigree chums, and I shall be under it when it breaks! Now, fuck off.”
+  - Quote: “Goody gumdrops. Get us a cup of tea, will you, Errol?”
+  - Quote: “Listen here, you fucking fringe. If I throw a dog a bone, I don't want to know if it tastes good or not. You stop me again whilst I'm talking, and I'll cut your fucking Jacobs off.”
 - **Franky "Four-Fingers"** — Benicio del Toro
-  - In the plot: Franky Four-Fingers, the gang's leader, travels to London to see diamond dealer Doug the Head on behalf of Jewish-American organised crime figure Cousin Avi to fence the stolen diamonds.
+  - Wikipedia plot summary: Franky Four-Fingers, the gang's leader, travels to London to see diamond dealer Doug the Head on behalf of Jewish-American organised crime figure Cousin Avi to fence the stolen diamonds.
+  - Quote: “I have stones to sell, fat to chew, and many different men to see about many different dogs, so if I am not rushing you …”
+  - Quote: “I am not in "roam", Doug. I am in a rush.”
 - **Vinny** — Robbie Gee
-  - In the plot: He then recruits small-time criminals Sol, Vinny, and Tyrone to rob the bookmakers and kidnap Franky.
+  - Wikipedia plot summary: He then recruits small-time criminals Sol, Vinny, and Tyrone to rob the bookmakers and kidnap Franky.
+  - Quote: “Your seats? Tyrone, this is a stolen car, mate.”
+  - Quote: “Oy!”
+  - Quote: “I thought you said he was a getaway driver. What the fuck can he get away from, eh?”
+  - Quote: “Heh-heh. This is a shotgun, Sol.”
+  - Quote: “Yeah, I wanna raise some pulses, don't I?”
 - **Sol** — Lennie James
-  - In the plot: He then recruits small-time criminals Sol, Vinny, and Tyrone to rob the bookmakers and kidnap Franky.
+  - Wikipedia plot summary: He then recruits small-time criminals Sol, Vinny, and Tyrone to rob the bookmakers and kidnap Franky.
+  - Quote: “[Vinny tries to open the outer door at the bookies] It won't open because it's a security door!”
+  - Quote: “No, it's a moissanite.”
+  - Quote: “A moissanite is an artificial diamond, Lincoln. It's Mickey Mouse, mate. Spurious. Not genuine. And it's worth … fuck all.”
+  - Quote: “What?”
+  - Quote: “What's that?”
 - **Tyrone** — Ade
-  - In the plot: He then recruits small-time criminals Sol, Vinny, and Tyrone to rob the bookmakers and kidnap Franky.
+  - Wikipedia plot summary: He then recruits small-time criminals Sol, Vinny, and Tyrone to rob the bookmakers and kidnap Franky.
+  - Quote: “I don't want that dog dribbling on my seats.”
+  - Quote: “It's too tight.”
+  - Quote: “'Course I am …”
+  - Quote: “I didn't see it there.”
+  - Quote: “It was at a funny angle.”
 - **Boris "The Blade" Yurinov** — Rade Šerbedžija
-  - In the plot: One of the robbers suggests that he visits arms dealer and ex-KGB agent Boris the Blade in London to secure a new firearm; he also separately contacts Boris, his brother, to encourage him to steal the diamond Franky is carrying.
+  - Wikipedia plot summary: One of the robbers suggests that he visits arms dealer and ex-KGB agent Boris the Blade in London to secure a new firearm; he also separately contacts Boris, his brother, to encourage him to steal the diamond Franky is carrying.
+  - Quote: “Drop the gun, fat boy.”
+  - Quote: “You can keep the 10 large, along with the body. But if I see you again – you motherfuckers! – well, look at him. [points to Franky Four Finger's corpse]”
+  - Quote: “[referring to the gun he sold Tommy] Heavy is good, heavy is reliable. If it doesn't work … you can always hit them with it.”
+  - Quote: “Give me the stone.”
+  - Quote: “What? [takes out his earplugs]”
 - **"Bullet Tooth" Tony** — Vinnie Jones
-  - In the plot: Bullet Tooth Tony, a bounty hunter hired by Avi, pursues Boris, leading to a series of car crashes and the death of Avi's bodyguard Rosebud.
+  - Wikipedia plot summary: Bullet Tooth Tony, a bounty hunter hired by Avi, pursues Boris, leading to a series of car crashes and the death of Avi's bodyguard Rosebud.
+  - Quote: “[In French version] Bonjourrr?”
+  - Quote: “[Madonna's "Lucky Star" comes on on the radio] Oh, I love this track.”
+  - Quote: “[To a would-be assassin who has just run out of bullets] You're in trouble now, boy.”
+  - Quote: “Never underestimate the predictability of stupidity.”
+  - Quote: “[after shooting Tony several times without him dying] I shoot you, you go down!”
 - **"Gorgeous" George** — Adam Fogerty
-  - In the plot: Meanwhile, unlicensed boxing promoter and slot machine shop owner Turkish is forced to enter his boxer Gorgeous George in a match against one of crime boss Brick Top's fighters.
+  - Wikipedia plot summary: Meanwhile, unlicensed boxing promoter and slot machine shop owner Turkish is forced to enter his boxer Gorgeous George in a match against one of crime boss Brick Top's fighters.
+  - Quote: “It's a campsite. A pikey campsite.”
+  - Quote: “What're we doin' here?”
+  - Quote: “Off a pack of fuckin' pikeys? What's wrong with you? This will get messy!”
+  - Quote: “Oh, you bastard! I fuckin' hate pikeys!”
+  - Quote: “Nobody …”
 - **Doug "The Head"** — Mike Reid
-  - In the plot: Franky Four-Fingers, the gang's leader, travels to London to see diamond dealer Doug the Head on behalf of Jewish-American organised crime figure Cousin Avi to fence the stolen diamonds.
+  - Wikipedia plot summary: Franky Four-Fingers, the gang's leader, travels to London to see diamond dealer Doug the Head on behalf of Jewish-American organised crime figure Cousin Avi to fence the stolen diamonds.
+  - Quote: “What are you doing?”
+  - Quote: “Well, it ain't a free shop, is it? So fuck off!”
+  - Quote: “Slow down, Franky, my son. When in Rome …”
+  - Quote: “Yes. He had a case.”
+  - Quote: “Avi, I'm not telepathic.”
 - **Alex and Susi** — Nicola and Teena Collins
 - **Mrs. O'Neil** — Sorcha Cusack
-  - In the plot: When his junior partner Tommy, sent to purchase a caravan from Irish Travellers (Pikeys), is swindled, George is knocked out by bare-knuckle boxing champion Mickey O'Neil.
+  - Wikipedia plot summary: When his junior partner Tommy, sent to purchase a caravan from Irish Travellers (Pikeys), is swindled, George is knocked out by bare-knuckle boxing champion Mickey O'Neil.
+  - Quote: “Yeah, dags.”
+  - Quote: “You're fairly welcome.”
+  - Quote: “Over my dead body! Now, go on! Go on! I'll not have you fighting, Mickey! You know what happens when you fight.”
 - **Darren The Pikey** — Jason Flemyng
 - **"Bad Boy" Lincoln** — Goldie
+  - Quote: “A what-a-nite?”
+  - Quote: “What has he got a tea cosy on his head for?”
+  - Quote: “Well, what happened to him?”
+  - Quote: “What'd you do that for? You mistake him for a rabbit? What'd you want me to do about it?”
+  - Quote: “I'm not a fucking witch doctor.”
 - **The Russian** — Velibor Topić
 - **Rosebud** — Sam Douglas
-  - In the plot: Bullet Tooth Tony, a bounty hunter hired by Avi, pursues Boris, leading to a series of car crashes and the death of Avi's bodyguard Rosebud.
+  - Wikipedia plot summary: Bullet Tooth Tony, a bounty hunter hired by Avi, pursues Boris, leading to a series of car crashes and the death of Avi's bodyguard Rosebud.
+  - Quote: “[in the backseat, taking the blade out of his jacket] I'll cut him. I got a blade.”
 - **Mullet** — Ewen Bremner
+  - Quote: “Hey Tony! How you doin', mate, all right?”
+  - Quote: “I heard you weren't about much these days, Tony.”
+  - Quote: “Do me a favor, Tone …”
+  - Quote: “Got to make it worth my while, mate. Jesus, Tony, you know that.”
+  - Quote: “What the fuck you doing, Tone?!”
 - **Errol** — Andy Beckwith
+  - Quote: “That sounds like 'ostility, doesn't it, John?”
+  - Quote: “No, we don't, John.”
+  - Quote: “I think you've let him get away with enough, Guv'nor.”
+  - Quote: “I know a lot of tits, Guv'nor. But I don't know quite any as fucking stupid as these two.”
+  - Quote: “Ah. Tyrone.”
 - **John** — Dave Legeno
+  - Quote: “And we don't like 'ostility, do we, Errol?”
+  - Quote: “I can't help, Guv.”
 - **Neil** — William Beck
-  - In the plot: When his junior partner Tommy, sent to purchase a caravan from Irish Travellers (Pikeys), is swindled, George is knocked out by bare-knuckle boxing champion Mickey O'Neil.
+  - Wikipedia plot summary: When his junior partner Tommy, sent to purchase a caravan from Irish Travellers (Pikeys), is swindled, George is knocked out by bare-knuckle boxing champion Mickey O'Neil.
 - **Bouncer at boxing match** — Sol Campbell _(uncredited)_
 - **"Sausage" Charlie** — Peter Szakacs
+  - Quote: “Five minutes, Turkish.”
 - **John "The Gun"** — Andy Till. A boxer who shot himself in a flashback
 - **Horace "Good Night" Anderson** — Scott Welch. A boxer who fought Mickey in the final bout
 
 ## [Swept Away](https://en.wikipedia.org/wiki/Swept_Away_(2002_film)) (2002)
 
 - **Amber Leighton** — Madonna
-  - In the plot: Amber Leighton, a wealthy, spoiled socialite wife of a millionaire Tony Leighton, joins two other couples on a private cruise from Greece to Italy.
+  - Wikipedia plot summary: Amber Leighton, a wealthy, spoiled socialite wife of a millionaire Tony Leighton, joins two other couples on a private cruise from Greece to Italy.
 - **Giuseppe Esposito** — Adriano Giannini
-  - In the plot: Amber develops an instant and intense dislike for Giuseppe, a deckhand, and insults him mercilessly throughout the trip.
+  - Wikipedia plot summary: Amber develops an instant and intense dislike for Giuseppe, a deckhand, and insults him mercilessly throughout the trip.
 - **Tony Leighton** — Bruce Greenwood
-  - In the plot: Amber Leighton, a wealthy, spoiled socialite wife of a millionaire Tony Leighton, joins two other couples on a private cruise from Greece to Italy.
+  - Wikipedia plot summary: Amber Leighton, a wealthy, spoiled socialite wife of a millionaire Tony Leighton, joins two other couples on a private cruise from Greece to Italy.
 - **Marina** — Jeanne Tripplehorn
 - **Debi** — Elizabeth Banks
 - **Todd** — Michael Beattie
 - **Michael** — David Thornton
+- **Captain** — Yorgo Voyagis
+  - Credit from Rotten Tomatoes only
 
 ## [Revolver](https://en.wikipedia.org/wiki/Revolver_(2005_film)) (2005)
 
 - **Jake Green** — Jason Statham
-  - In the plot: In an unidentified city, cockney gangster and gambler Jake Green is released from prison for an unspecified crime.
+  - Wikipedia plot summary: In an unidentified city, cockney gangster and gambler Jake Green is released from prison for an unspecified crime.
+  - Quote: “One thing I've learned in the last seven years: in every game and con there's always an opponent, and there's always a victim. The trick is to know when you're the latter, so you can become the former.”
+  - Quote: “[In an elevator] Now I've got to spend the next two minutes, shaking... and sweating... like a crack whore clucking for a fix... Should have taken the stairs... cause it's getting very... very tight in here.”
+  - Quote: “No.”
+  - Quote: “Because he didn't have it.”
+  - Quote: “I pay anyway.”
 - **Dorothy Macha** — Ray Liotta
-  - In the plot: Two years later, Jake and his brother Billy travel to a casino owned by crime boss Dorothy Macha (Ray Liotta), who had ordered Jake to commit the crime that led to his imprisonment.
+  - Wikipedia plot summary: Two years later, Jake and his brother Billy travel to a casino owned by crime boss Dorothy Macha (Ray Liotta), who had ordered Jake to commit the crime that led to his imprisonment.
+  - Quote: “So how exactly did this one manage to disarm and overpower a four-time national bodybuilding champion? Drag him half a block, throw him over six-foot wall, and then fed him to his own gun?”
+  - Quote: “Why don't you just fucking rape me, Paul?”
+  - Quote: “You got a big mouth, on small head “Sunshine”!”
+  - Quote: “Well, it wasn't f***ing impossible to move, now, was it, Paul?”
 - **Zach** — Vincent Pastore
-  - In the plot: As the brothers leave the casino, a loan shark named Zach tells Jake that he can help him.
+  - Wikipedia plot summary: As the brothers leave the casino, a loan shark named Zach tells Jake that he can help him.
+  - Quote: “Did you get anything from the old lady?”
+  - Quote: “Did you get anything from Horowitz?”
+  - Quote: “Why not?”
+  - Quote: “Listen, pal. Either he pays or you pay.”
+  - Quote: “Don't be a smartass.”
 - **Avi** — André Benjamin
-  - In the plot: Zach introduces Jake to his partner, Avi, and they offer him a deal: they will take all of his money, and he will do whatever they say.
+  - Wikipedia plot summary: Zach introduces Jake to his partner, Avi, and they offer him a deal: they will take all of his money, and he will do whatever they say.
+  - Quote: “The greatest con, that he ever pulled... was making you believe... that he is you.”
 - **Sorter** — Mark Strong
-  - In the plot: Later Jake arrives home without Billy, where Macha's assassin, Sorter, is waiting for him with a hail of gunfire.
+  - Wikipedia plot summary: Later Jake arrives home without Billy, where Macha's assassin, Sorter, is waiting for him with a hail of gunfire.
 - **Lord John** — Tom Wu
-  - In the plot: Desperate that he is now indebted to Gold, Macha sends Paul to appeal to his rival, Triad kingpin Lord John, to sell him replacement cocaine at a heavily inflated price.
+  - Wikipedia plot summary: Desperate that he is now indebted to Gold, Macha sends Paul to appeal to his rival, Triad kingpin Lord John, to sell him replacement cocaine at a heavily inflated price.
 - **French Paul** — Terence Maynard
-  - In the plot: Humiliated, Macha orders his right-hand man Paul to have Jake murdered.
+  - Wikipedia plot summary: Humiliated, Macha orders his right-hand man Paul to have Jake murdered.
+  - Quote: “It was a 12-ton Herman and Ziegler safe, Mister D. It was impossible to break into.”
 - **Billy** — Andrew Howard
-  - In the plot: Two years later, Jake and his brother Billy travel to a casino owned by crime boss Dorothy Macha (Ray Liotta), who had ordered Jake to commit the crime that led to his imprisonment.
+  - Wikipedia plot summary: Two years later, Jake and his brother Billy travel to a casino owned by crime boss Dorothy Macha (Ray Liotta), who had ordered Jake to commit the crime that led to his imprisonment.
 - **Lily Walker** — Francesca Annis
-  - In the plot: Meanwhile, Macha brokers a cocaine deal with Lily Walker, the advisor of crime kingpin Sam Gold.
+  - Wikipedia plot summary: Meanwhile, Macha brokers a cocaine deal with Lily Walker, the advisor of crime kingpin Sam Gold.
 - **Doreen** — Anjela Lauren Smith
 - **Rachel** — Elana Binysh
 
@@ -134,76 +330,181 @@ _No cast list found on the article._
 
 - **"One-Two"** — Gerard Butler. A mobster who is the leader of the Wild Bunch.
   - In the plot: A billionaire Russian businessman, Uri Omovich, plans a fixed land deal, and London's crooks all seem to want a piece of it — particularly Uri's underhanded accountant Stella, and a gang called "The Wild Bunch" led by small-time crook "One-Two", his partner "Mumbles", and their driver "Handsome Bob".
+  - Quote: “Yes, he fucking did.”
+  - Quote: “You are scary good at that.”
+  - Quote: “Hey, shut up, Bob or I'll slap you. All right, let's go pick up the paperwork from your boyfriend and drop me off on the way, huh? I'm going back to bed.”
+  - Quote: “So you don't wanna know what happened?”
+  - Quote: “I see you ordered already”
 - **Lenny Cole** — Tom Wilkinson. The head of London's declining old school mob regime.
   - In the plot: In London, mob boss Lenny Cole rules the ever-growing real estate business, using a corrupt councillor for bureaucratic fixing, and his right-hand man Archy for the dirty side of things.
+  - Quote: “Oh bollocks. There is no school like the old school, and I'm the fucking headmaster!”
+  - Quote: “You've got an act called "The Quidlickers".”
+  - Quote: “Hmm... And there's a singer called "Johnny Quid".”
+  - Quote: “Well, I'd like to see Mr. Quid.”
 - **Stella** — Thandiwe Newton. Uri's accountant and One-Two's love interest.
   - In the plot: A billionaire Russian businessman, Uri Omovich, plans a fixed land deal, and London's crooks all seem to want a piece of it — particularly Uri's underhanded accountant Stella, and a gang called "The Wild Bunch" led by small-time crook "One-Two", his partner "Mumbles", and their driver "Handsome Bob".
+  - Quote: “Beauty is a cruel mistress.”
+  - Quote: “I know what happened. Hollandaise?”
+  - Quote: “You were late. Shouldn't you've taken precautions?”
+  - Quote: “Well, that's your job, isn't it? I didn't realize.”
 - **Archy** — Mark Strong. Lenny Cole's right-hand man and the film's narrator.
   - In the plot: In London, mob boss Lenny Cole rules the ever-growing real estate business, using a corrupt councillor for bureaucratic fixing, and his right-hand man Archy for the dirty side of things.
+  - Quote: “People ask the question... what's a RocknRolla? And I tell 'em - it's not about drums, drugs, and hospital drips, oh no. There's more there than that, my friend. We all like a bit of the good life - some the money, some the drugs, other the sex game, the glamour, or the fame. But a RocknRolla, oh, he's different. Why? Because a real RocknRolla wants the fucking lot.”
+  - Quote: “Junkies, as any junkie will tell you, are not to be trusted. They take what doesn’t belong to them, not because they’re thinking, but because they’re junkies.”
+  - Quote: “Bandy, you ever ask a stupid question like that again, see Danny there? He's gonna slap you.”
+  - Quote: “Danny, slap him.”
+  - Quote: “With the right, Danny, properly.”
 - **"Mumbles"** — Idris Elba. One-Two's partner and a member of the Wild Bunch.
   - In the plot: A billionaire Russian businessman, Uri Omovich, plans a fixed land deal, and London's crooks all seem to want a piece of it — particularly Uri's underhanded accountant Stella, and a gang called "The Wild Bunch" led by small-time crook "One-Two", his partner "Mumbles", and their driver "Handsome Bob".
+  - Quote: “[to One Two] If I could be half the human that Bob is at the price of being a poof, I'd think about it. Not for too long, but I'de have to pause. You know?”
+  - Quote: “Did he make a pass on you?”
+  - Quote: “So, what's the problem? Eh? It was supposed to be his last night. You took care of him. That's what friends do for one another. Well done. And I won't tell the chaps.”
+  - Quote: “See that man sitting on the sofa?”
+  - Quote: “Yeah.”
 - **Bob "Handsome Bob"** — Tom Hardy. A member of the Wild Bunch who is a closeted gay man who has a semi-secret crush on One-Two.
   - In the plot: A billionaire Russian businessman, Uri Omovich, plans a fixed land deal, and London's crooks all seem to want a piece of it — particularly Uri's underhanded accountant Stella, and a gang called "The Wild Bunch" led by small-time crook "One-Two", his partner "Mumbles", and their driver "Handsome Bob".
+  - Quote: “What are you talking about? Fred, they've got grass. They've got an informer. They've got a rat with a roach smoking a canary. They've got more information than the fucking Internet.”
+  - Quote: “What, the queen that's screwing me up?”
+  - Quote: “It's a bit hard to miss him, isn't it?”
+  - Quote: “Fuck off! Who do you think I am?”
+  - Quote: “Mhmm.... [walks over to the man]”
 - **Uri Omovich** — Karel Roden. A Russian business oligarch.
   - In the plot: A billionaire Russian businessman, Uri Omovich, plans a fixed land deal, and London's crooks all seem to want a piece of it — particularly Uri's underhanded accountant Stella, and a gang called "The Wild Bunch" led by small-time crook "One-Two", his partner "Mumbles", and their driver "Handsome Bob".
 - **Johnny Quid** — Toby Kebbell. A musician and Lenny's estranged and drug-addicted stepson who faked his own death after anticipating that the news of his demise would cause his music sales to go up.
   - In the plot: Additionally, Lenny's estranged and drug-addicted stepson Johnny Quid steals the painting from Lenny's office after faking his own death.
+  - Quote: “[staring at the painting, sighs] I can't, Pete. The painting's got me. That's what art does to you, it gets you.”
+  - Quote: “You wouldn't understand.”
+  - Quote: “Because you are street scum, Pete. You're in need of a good education, that's what you need. But your dad didn't give a shit about you, did he? And that's why you're on the gear; the gear is your surrogate father.”
+  - Quote: “Come on, Pedro! I'm your sponsor...doctor...I'll be your dad if you feel a bit of regression coming on. But first we need a drink in our hands.”
+  - Quote: “[playing piano softly] You see that pack of Virginia killing sticks on the end of the piano?”
   - Notes: Lenny and Archy took care of him after his birth father abandoned him and his mother was admitted to a mental asylum, where she subsequently committed suicide by slashing herself with a razor during a hot bath.
 - **Mickey** — Ludacris. One of Johnny Quid's former talent managers.
   - In the plot: Lenny and Archy then coerce Johnny's former talent managers Mickey and Roman into tracking down Johnny.
+  - Quote: “If you'd asked me yesterday for dry ice, I would've got you the driest ice the world could have, but you didn't ask me for no dry ice. You asked me for two cases of Johnnie Walker Black Label and four ladies of the pole. And I got them for you, didn't I?”
+  - Quote: “My hat is deep and full of magic. I got rabbits, handkerchiefs, and ladies of the pole drinking Black Label. I got smoke machines, bubble machines, I even got love marines, and still the hat goes deeper. All right? But there ain't no mothafuckin' dry ice.”
 - **Roman** — Jeremy Piven. One of Johnny Quid's former talent managers.
   - In the plot: Lenny and Archy then coerce Johnny's former talent managers Mickey and Roman into tracking down Johnny.
+  - Quote: “Uh, can we help you?”
+  - Quote: “We did, yeah.”
+  - Quote: “There was.”
+  - Quote: “I'd like to see him too, but uh that's gonna be a little tricky because according to the papers, the only songs Mr. Quid's gonna be singing are hymns”
 
 ## [Sherlock Holmes](https://en.wikipedia.org/wiki/Sherlock_Holmes_(2009_film)) (2009)
 
 - **Sherlock Holmes** — Robert Downey Jr.. A bohemian scientist and eccentric detective-for-hire who becomes a wanted fugitive in his hunt for Lord Blackwood while constantly being followed by the presence of Professor Moriarty.
   - In the plot: In 1890 London, private detective Sherlock Holmes and his partner Dr. John Watson prevent the ritualistic murder of a woman by Lord Henry Blackwood, a noble who has killed five women previously and claims to have supernatural powers.
+  - Quote: “Always nice to see you, Watson.”
+  - Quote: “My mind rebels at stagnation. Give me problems, give me work. The sooner the better.”
+  - Quote: “[To Mrs. Hudson] Don't touch, everything is in its proper place, as per usual … [sneers] Nanny.”
+  - Quote: “[To Watson, about him incorrectly pronouncing Blackwood dead] This is a matter of professional integrity. No girl wants to marry a doctor who can't even tell if a man's dead or not.”
+  - Quote: “The game is afoot. [In unison with Watson] Follow your spirit and upon this charge – Cry, God for Harry, England and Saint George!”
   - Notes: Downey was visiting Joel Silver's offices with his wife, producer Susan Downey, when he learned about the project. Ritchie initially felt Downey was too old for the role because he wanted the film to show a younger Holmes on a learning curve like Batman Begins. Ritchie decided to take a chance on casting him in the role, and Downey told the BBC that "I think me and Guy are well-suited to working together. The more I look into the books, the more fantastic it becomes. Holmes is such a weirdo". Downey also revealed what his wife had to say: "that when you read the description of the guy — quirky and kind of nuts — it could be a description of me". Downey intended to focus more on Holmes' patriotic side and his bohemianism, and felt that his work on Chaplin had prepared him for an English accent. Ritchie feels his accent is "flawless". Both Downey and Ritchie are martial arts enthusiasts, and have been inspired by the Baritsu mentioned in the 1901 story The Adventure of the Empty House. Downey lost weight for the part, because during a chat he had with Chris Martin, Martin recommended that Holmes look "gaunt" and "skinny".
 - **Dr. John Watson** — Jude Law. Holmes' companion and close friend who is also a surgeon and a veteran of the Second Afghan War.
   - In the plot: In 1890 London, private detective Sherlock Holmes and his partner Dr. John Watson prevent the ritualistic murder of a woman by Lord Henry Blackwood, a noble who has killed five women previously and claims to have supernatural powers.
+  - Quote: “[Holmes has been firing a gun in his room when Watson opens the door] Permission to enter the armory.”
+  - Quote: “[About an empty vial, to Holmes] You do know what you're drinking is meant for eye surgery?”
+  - Quote: “[About Irene] She was the only adversary who ever outsmarted you. Twice. Made a proper idiot out of you.”
+  - Quote: “What could she possibly need? An alibi? A beard? A human canoe. She could sit on your back and paddle you up the Thames.”
+  - Quote: “I've been going over my notes of our exploits over the past seven months. Would you like to hear my conclusions? … I am psychologically disturbed.”
   - Notes: Law's Watson is more like the original character, who was more of a colleague, rather than the bumbling fool that actor Nigel Bruce popularised in the 1930s–40s films. Law previously appeared in the Granada Television series The Adventures of Sherlock Holmes, in an episode based on The Adventure of Shoscombe Old Place. Being a Holmes fan, Law recognised there was material unexplored in other adaptations and was intrigued by Downey's casting; Law was cast because he had a positive meeting with Downey and concurred the film would have to explore Holmes and Watson's friendship. Downey believed by emphasizing Watson's qualities as a former soldier, a doctor, a womanizer and a gambler, it would make for a more interesting foil for Holmes. Law made a notebook of phrases from the stories to improvise into his dialogue. Ritchie originally envisioned Russell Crowe in the role.
 - **Lord Henry Blackwood** — Mark Strong. An aristocratic serial killer dabbling in the occult to compel others to do his bidding.
   - In the plot: In 1890 London, private detective Sherlock Holmes and his partner Dr. John Watson prevent the ritualistic murder of a woman by Lord Henry Blackwood, a noble who has killed five women previously and claims to have supernatural powers.
   - Notes: Having returned after his execution, Blackwood concocts a plan to gain control of Britain. He is given many seemingly supernatural elements to his character, and his presence is usually accompanied by a menacing crow. Strong worked with director Ritchie for the third time and said he appreciates the director's lack of ego and how easy he is to work with.
 - **Irene Adler** — Rachel McAdams. An American femme fatale from New Jersey who outwitted Holmes twice, as chronicled in Doyle's story A Scandal in Bohemia.
   - In the plot: Holmes is visited by former adversary Irene Adler, who asks him to find a missing man named Luke Reordan.
+  - Quote: “London's so bleak this time of year. Not that I'm pining for New Jersey, I prefer to travel in the winter.”
+  - Quote: “I'm Irene Adler again.”
+  - Quote: “I've never been in over my head.”
+  - Quote: “[Holmes is reeling from the doctored wine she gave him] I told you to let it breathe. Can you taste the comet?”
+  - Quote: “Now, by the looks of things, you're between jobs.”
   - Notes: The film considerably departs from Doyle's original, where Holmes never met Adler again after the one occasion where she outwitted (and greatly impressed) him. In the film, Adler, a skilled professional thief, as well as a divorcée, needs Holmes' help to find a missing man named Luke Reordan. Downey convinced Ritchie to cast McAdams, arguing she would not look too young to be his love interest. McAdams welcomed the opportunity to play a character who is "her own boss and a real free spirit". Adler and Holmes are depicted as having a deep and mutual infatuation, even while she is employed by Professor Moriarty.
 - **Mary Morstan** — Kelly Reilly. A governess whom Watson wishes to marry, causing a conflict with Holmes.
   - In the plot: Two months later, Watson, engaged to Mary Morstan, is moving out of 221B Baker Street and ending his partnership with Holmes, exhausted of his eccentricities.
+  - Quote: “[to Holmes] Solve this … whatever it takes.”
+  - Quote: “He'd say it was worth the wound … I know you care about him as much as I do.”
+  - Quote: “It does seem a little far-fetched at times, making these grand assumptions based on such tiny details …”
+  - Quote: “I intend to.”
+  - Quote: “What can you tell about me?”
 - **Inspector Lestrade** — Eddie Marsan. An investigator from Scotland Yard who hires Holmes to look into the murders.
   - In the plot: Inspector Lestrade and the police arrest Blackwood.
+  - Quote: “You were told to wait for my orders.”
+  - Quote: “Well, London will breathe a sigh of relief.”
+  - Quote: “What did he want?”
+  - Quote: “We're just in the process of bringing up the casket.”
+  - Quote: “Excuse me, my lord. I know it's unorthodox, but Mr. Holmes here has been making some serious accusations about you … [lifts his lapel, showing a membership pin from the Temple of the Four Orders] … and the Order, sir.”
   - Notes: Unlike in many previous adaptations, Lestrade is not portrayed as a bumbling inspector but is shown to be a rather competent officer (though he is relatively fed up with Holmes).
 - **Lord Coward** — Hans Matheson. The Home Secretary who is Blackwood's right-hand man and assisted Blackwood in all his murders and was one of the few of his allies aware of Blackwood's usage of technology to feign magical powers.
   - In the plot: Ambassador Standish and Home Secretary Lord Coward, and they ask Holmes to stop Blackwood, a former member of the society and Rotheram's secret illegitimate son.
+  - Quote: “How terrible is wisdom, when it brings no profit to the wise.”
+  - Quote: “I see.”
 - **Mrs. Hudson** — Geraldine James. Sherlock Holmes' landlady.
+  - Quote: “Oh, he's killed the dog … again.”
+  - Quote: “Tea, Mr. Holmes.”
+  - Quote: “There's enough of that in you already.”
+  - Quote: “Oh, he's killed the dog. Again.”
   - Notes: This is James' second Holmes film. She also portrayed Dr. Mortimer's wife in the 2002 adaptation of The Hound of the Baskervilles.
 - **Sir Thomas Rotheram** — James Fox. The biological father of Lord Blackwood and Head of the Four Orders.
   - In the plot: The Order head Lord Chief Justice Sir Thomas Rotheram introduces Holmes to U.S.
 - **American Ambassador John Standish** — William Hope
-  - In the plot: Ambassador Standish and Home Secretary Lord Coward, and they ask Holmes to stop Blackwood, a former member of the society and Rotheram's secret illegitimate son.
+  - Wikipedia plot summary: Ambassador Standish and Home Secretary Lord Coward, and they ask Holmes to stop Blackwood, a former member of the society and Rotheram's secret illegitimate son.
 - **Dredger** — Robert Maillet. A 7-foot (2.14 meter), French-speaking henchman working for Blackwood.
+  - Quote: “Il y a un problème? ["Is there a problem?"]”
+  - Quote: “Je ne suis pas pressé. ["I'm in no hurry."]”
+  - Quote: “[rising unsteadily to his feet] Un moment, s'il vous plaît … ["One moment, please …"]”
+  - Quote: “Cours, petit lapin, cours. ["Run, little rabbit, run."]”
+  - Quote: “Tu m'a manqué? ["Did you miss me?"]”
 - **Constable Clark** — William Houston
+  - Quote: “Naturally, sir.”
+  - Quote: “Faith runs right over reason, sir.”
+  - Quote: “My wife's a chamber maid, sir. [pause] Anyhow, it's a good thing she was offended, sir. Otherwise we'd never have found you. The Inspector's been over to Baker Street himself twice this morning, sir.”
+  - Quote: “Just joking about the wife, sir.”
 
 ## [Sherlock Holmes: A Game of Shadows](https://en.wikipedia.org/wiki/Sherlock_Holmes:_A_Game_of_Shadows) (2011)
 
 - **Sherlock Holmes** — Robert Downey Jr.
-  - In the plot: Detective Sherlock Holmes narrowly intercepts one bomb that was intended for expert surgeon Dr. Hoffmanstahl, with Holmes' former lover Irene Adler playing a role in placing the bomb.
+  - Wikipedia plot summary: Detective Sherlock Holmes narrowly intercepts one bomb that was intended for expert surgeon Dr. Hoffmanstahl, with Holmes' former lover Irene Adler playing a role in placing the bomb.
+  - Quote: “[in need of a distraction to get the crowd out of the auction house.] One million pounds! [Everyone gasps and looks at him, mortified; the tapestry behind him promptly bursts into flames] Oh, and, uh, by the way, fire!”
+  - Quote: “[ to Dr. Hoffmen-Stall ] Perhaps you have heard of me. My name is Sherlock H... [bomb explodes; coughing] H... Holmes!”
+  - Quote: “[referring to his disguise, a great false beard] It's so overt it's covert.”
+  - Quote: “[as Watson is getting ready to shoot] Make it count!”
+  - Quote: “[to Watson] Don't dance! You know what happens when you dance.”
 - **Dr. John Watson** — Jude Law
-  - In the plot: Holmes discloses to his friend, Dr. John Watson, that he has connected seemingly unrelated murders, terrorist attacks, and business acquisitions to Moriarty.
+  - Wikipedia plot summary: Holmes discloses to his friend, Dr. John Watson, that he has connected seemingly unrelated murders, terrorist attacks, and business acquisitions to Moriarty.
+  - Quote: “[throttling Holmes] Did you kill my wife?! Did-you-just-kill-my-wife?!”
+  - Quote: “I'm on my honeymoon!”
+  - Quote: “[to Holmes, performing CPR on him] I know you can hear me, you selfish bastard!”
+  - Quote: “[deadpan] Your hedge needs trimming!”
+  - Quote: “I don’t care where you are, as long as you're ready.”
 - **Professor James Moriarty** — Jared Harris. A criminal mastermind serving under the guise of a mathematics professor.
   - In the plot: Holmes grabs a letter from Adler and explains to Dr. Hoffmanstahl that the true culprit behind the bombing attempt is Adler's employer, Professor James Moriarty, who soon has both the doctor and Adler assassinated.
+  - Quote: “Your clock... is ticking.”
+  - Quote: “You see...hidden within the unconscious is an insatiable desire for conflict. So you're not fighting me...so much as you are the human condition. All I want is to own the bullets and the bandages. War, on an industrial scale, is inevitable. They'll do it themselves, within a few years. All I have to do...is wait.”
+  - Quote: “Let's not waste anymore of each other's time...we both know how this ends.”
+  - Quote: “Come now, did you think you are the only one who can play this game?”
+  - Quote: “After we conclude our business here, I shall endeavor to find the most creative of endings for the good doctor and his wife.”
 - **Madame Simza "Sim" Heron** — Noomi Rapace
-  - In the plot: After meeting with his brother Mycroft at Watson's bachelor party, Holmes meets with Romani fortune-teller Madame Simza, the intended recipient of the letter he took from Adler, sent by her brother René.
+  - Wikipedia plot summary: After meeting with his brother Mycroft at Watson's bachelor party, Holmes meets with Romani fortune-teller Madame Simza, the intended recipient of the letter he took from Adler, sent by her brother René.
+  - Quote: “What do you see?”
 - **Mycroft Holmes** — Stephen Fry
-  - In the plot: After meeting with his brother Mycroft at Watson's bachelor party, Holmes meets with Romani fortune-teller Madame Simza, the intended recipient of the letter he took from Adler, sent by her brother René.
+  - Wikipedia plot summary: After meeting with his brother Mycroft at Watson's bachelor party, Holmes meets with Romani fortune-teller Madame Simza, the intended recipient of the letter he took from Adler, sent by her brother René.
+  - Quote: “[out of sight] In the future there’ll be one of these machines in every town in Europe. [emerges out from under an overhanging roof]”
+  - Quote: “Good evening, Sherly.”
+  - Quote: “I see your boot maker is ill, dear brother.”
+  - Quote: “May I point out that the chimney in the front room at Baker Street is still in need of a damn good sweeping out?”
+  - Quote: “Yes, the left. And it’s plain to the meanest intelligence that you have recently acquired a new bow for your violin.”
 - **Mary Morstan** — Kelly Reilly
-  - In the plot: After the wedding of Watson and Mary Morstan, Holmes meets Moriarty for the first time.
+  - Wikipedia plot summary: After the wedding of Watson and Mary Morstan, Holmes meets Moriarty for the first time.
 - **Irene Adler** — Rachel McAdams
-  - In the plot: Detective Sherlock Holmes narrowly intercepts one bomb that was intended for expert surgeon Dr. Hoffmanstahl, with Holmes' former lover Irene Adler playing a role in placing the bomb.
+  - Wikipedia plot summary: Detective Sherlock Holmes narrowly intercepts one bomb that was intended for expert surgeon Dr. Hoffmanstahl, with Holmes' former lover Irene Adler playing a role in placing the bomb.
+  - Quote: “[turns around to look and sees the men] No! [pulls Holmes away with her; in a secluded alley; Irene gasps and turns around to Holmes] Oh and by the way, they’re not pursuing me, they’re escorting me [looks over Holmes' shoulder at the three other thugs who approach them] and instead of three, there seem to be, er, four.”
+  - Quote: “Oh, I don’t think it’s my hands you have to worry about. [addressing the thugs] Now, be careful with the face, boys! We do have a dinner date tonight. [to Holmes] Don’t fill up on bread. [leaves]”
+  - Quote: “It was taken.”
+  - Quote: “During the chaos created by your package. [A waiter pours tea for her] Thank you. [to Moriarty] Perhaps... if you had shared your plans-”
 - **Inspector Lestrade** — Eddie Marsan
-  - In the plot: Holmes reveals that, while being tortured by Moriarty, he replaced the professor's notebook that contained his plans and financing with a duplicate, whilst the original was sent to Mary, who decrypted the code using a book on horticulture in Moriarty's office, before passing the information to Inspector Lestrade, who seizes Moriarty's assets and donates his fortune to charities for war widows and orphans.
+  - Wikipedia plot summary: Holmes reveals that, while being tortured by Moriarty, he replaced the professor's notebook that contained his plans and financing with a duplicate, whilst the original was sent to Mary, who decrypted the code using a book on horticulture in Moriarty's office, before passing the information to Inspector Lestrade, who seizes Moriarty's assets and donates his fortune to charities for war widows and orphans.
 - **Sebastian Moran** — Paul Anderson
-  - In the plot: It is actually in a nearby hotel, where it kills several businessmen – a cover-up for the assassination of gun manufacturer Alfred Meinhard by Sebastian Moran, an expert sharpshooter and Moriarty's henchman; Meinhard's death soon grants Moriarty ownership of the former's arms factory in Heilbronn.
+  - Wikipedia plot summary: It is actually in a nearby hotel, where it kills several businessmen – a cover-up for the assassination of gun manufacturer Alfred Meinhard by Sebastian Moran, an expert sharpshooter and Moriarty's henchman; Meinhard's death soon grants Moriarty ownership of the former's arms factory in Heilbronn.
+  - Quote: “[aiming a sniper rifle at Watson] What are you playing at? [sees a cannon being aimed back at him]...That's not fair.”
 - **Mrs. Hudson** — Geraldine James
 - **Claude Ravache** — Thierry Neuvic
 - **a Manouche** — Fatima Adoum
@@ -211,53 +512,82 @@ _No cast list found on the article._
   - In the plot: Detective Sherlock Holmes narrowly intercepts one bomb that was intended for expert surgeon Dr. Hoffmanstahl, with Holmes' former lover Irene Adler playing a role in placing the bomb.
 - **Tamas Morato** — Affif Ben Badra
 - **Constable Clark** — William Houston
+- **Auctioneer** — Iain Mitchell
+  - Credit from Rotten Tomatoes only
+- **Carruthers** — Jack Laskey
+  - Credit from Rotten Tomatoes only
 
 ## [The Man from U.N.C.L.E.](https://en.wikipedia.org/wiki/The_Man_from_U.N.C.L.E._(film)) (2015)
 
 - **Napoleon Solo** — Henry Cavill
-  - In the plot: In 1963, CIA Agent Napoleon Solo extracts Gaby Teller, daughter of nuclear scientist Dr. Udo Teller, from East Berlin.
+  - Wikipedia plot summary: In 1963, CIA Agent Napoleon Solo extracts Gaby Teller, daughter of nuclear scientist Dr. Udo Teller, from East Berlin.
 - **Illya Kuryakin** — Armie Hammer
-  - In the plot: Solo and KGB Agent Illya Kuryakin are ordered to team up and stop Alexander and Victoria Vinciguerra, Nazi sympathizers, from using Udo Teller to build their own private nuclear weapon.
+  - Wikipedia plot summary: Solo and KGB Agent Illya Kuryakin are ordered to team up and stop Alexander and Victoria Vinciguerra, Nazi sympathizers, from using Udo Teller to build their own private nuclear weapon.
 - **Gaby Teller** — Alicia Vikander
-  - In the plot: In 1963, CIA Agent Napoleon Solo extracts Gaby Teller, daughter of nuclear scientist Dr. Udo Teller, from East Berlin.
+  - Wikipedia plot summary: In 1963, CIA Agent Napoleon Solo extracts Gaby Teller, daughter of nuclear scientist Dr. Udo Teller, from East Berlin.
 - **Victoria Vinciguerra** — Elizabeth Debicki
-  - In the plot: Solo and KGB Agent Illya Kuryakin are ordered to team up and stop Alexander and Victoria Vinciguerra, Nazi sympathizers, from using Udo Teller to build their own private nuclear weapon.
+  - Wikipedia plot summary: Solo and KGB Agent Illya Kuryakin are ordered to team up and stop Alexander and Victoria Vinciguerra, Nazi sympathizers, from using Udo Teller to build their own private nuclear weapon.
 - **Uncle Rudi** — Sylvester Groth
-  - In the plot: The men travel to Rome with Gaby, whose uncle Rudi works for the Vinciguerras.
+  - Wikipedia plot summary: The men travel to Rome with Gaby, whose uncle Rudi works for the Vinciguerras.
 - **Udo Teller** — Christian Berkel
-  - In the plot: In 1963, CIA Agent Napoleon Solo extracts Gaby Teller, daughter of nuclear scientist Dr. Udo Teller, from East Berlin.
+  - Wikipedia plot summary: In 1963, CIA Agent Napoleon Solo extracts Gaby Teller, daughter of nuclear scientist Dr. Udo Teller, from East Berlin.
 - **Alexander Vinciguerra** — Luca Calvani
-  - In the plot: Alexander Vinciguerra attempts to escape with the warhead, but is intercepted and killed.
+  - Wikipedia plot summary: Alexander Vinciguerra attempts to escape with the warhead, but is intercepted and killed.
 - **Oleg** — Misha Kuznetsov
 - **Adrian Sanders** — Jared Harris
 - **Alexander Waverly** — Hugh Grant
-  - In the plot: Solo and Kuryakin are approached by Alexander Waverly, a MI6 officer who reveals Gaby is his undercover officer.
+  - Wikipedia plot summary: Solo and Kuryakin are approached by Alexander Waverly, a MI6 officer who reveals Gaby is his undercover officer.
+- **Captain Smith** — Guy Williams
+  - Credit from Rotten Tomatoes only
 
 ## [King Arthur: Legend of the Sword](https://en.wikipedia.org/wiki/King_Arthur:_Legend_of_the_Sword) (2017)
 
 - **King Arthur** — Charlie Hunnam. Uther's son, Vortigern's nephew, Catia's cousin and the would-be king of Britain who was raised by prostitutes.
   - In the plot: He kills Uther's wife Igraine and defeats Uther; Uther's son Arthur escapes by boat and ends up in Londinium.
 - **the Mage** — Àstrid Bergès-Frisbey. A woman working for Merlin who supports Arthur and the resistance.
+  - Quote: “You're no longer a myth. You're starting to mean something.”
+  - Quote: “You are resisting the sword. The sword isn’t resisting you.”
+  - Quote: “You know what we have to do. In order for him to control Excalibur, he needs to go to the Darklands.”
+  - Quote: “He needs to take the sword to the tower.”
+  - Quote: “There is no other way. And he has to go alone.”
 - **Sir Bedivere** — Djimon Hounsou. The leader of the resistance and a former knight of Uther.
   - In the plot: Meanwhile, a mage identifying herself as an acolyte of Merlin presents herself to Uther's former general, Sir Bedivere.
+  - Quote: “It was Vortigern who murdered your father, but what you didn't account for is what you can do with his sword.”
+  - Quote: “You've done very nicely on the back of your cozy relationship with your King's men.”
+  - Quote: “That's not happening.”
+  - Quote: “Welcome to the Darklands...”
+  - Quote: “Give me another way.”
 - **Goosefat Bill** — Aidan Gillen. A skilled archer, Bedivere's friend, a former knight of Uther and a member of the resistance, who later resumes his identity as Sir William.
+  - Quote: “Leave him with me, boss.”
+  - Quote: “Now, that would have hurt a lot more if I'd left the ring on.”
+  - Quote: “You've made quite a celebrity of yourself among the Blackleg ranks.”
 - **Greybeard** — Mikael Persbrandt. A Viking, who has deals with Vortigern.
+  - Quote: “While I understand there’s been a change in the leadership of this nation, I am confident that you will still honor the agreement made by your predecessor and my king. We expect to leave here with ten thousand young men as agreed.”
+  - Quote: “May I remind you of a fleet of three thousand longships controlling the seas, surrounding your island. It would be unwise to displease my king. I’m prepared to extend the deadline by a week.”
 - **Vortigern** — Jude Law. Uther's brother, Elsa's husband, Catia's father, Arthur's uncle and the tyrannical and ruthless king of Britain.
   - In the plot: Uther's brother Vortigern—who covets the throne—orchestrates a coup and sacrifices his wife Elsa to Syrens in order to become a Demon Knight.
+  - Quote: “When people fear you... I mean, really fear you... it is the most intoxicating sensation a man can possess.”
+  - Quote: “[to Arthur] I know your story. What kind of a man would you have become had you inherited your father's kingdom instead of being raised in a brothel? What gave you such drive?”
+  - Quote: “You have won, nephew. You have won. Now, play with me.”
+  - Quote: “You know what happens now. You're quickly becoming a legend.”
+  - Quote: “You and I have a lot more in common than you think. It's not just the same blood we share, but also the same interests. We both developed a palate for power.”
   - Notes: He is able to transform himself into a demonic knight.
 - **Uther Pendragon** — Eric Bana. Vortigern's brother, Arthur's father and the previous king of Britain.
   - In the plot: Uther Pendragon, the king of the Britons, infiltrates Mordred's lair during the attack and beheads him with the help of a unique sword forged by Merlin, saving Camelot.
+  - Quote: “The sword is yours now, son. Take it.”
 - **Maggie** — Annabelle Wallis. A member of Vortigern's court, who helps the resistance.
 - **Earl of Mercia** — Peter Ferdinando
 - **Wet Stick** — Kingsley Ben-Adir. Arthur and Back Lack's childhood friend who is later knighted by Bedivere under his real name as Sir Tristan.
 - **Back Lack** — Neil Maskell. Arthur and Wet Stick's childhood friend and Blue's father who helps the resistance.
   - In the plot: Arthur escapes with his friend Back Lack's son Blue, but several of his men are killed and one is captured as Back Lack is killed by Vortigern.
+  - Quote: “What a waste of brandy.”
 - **Mischief John** — Geoff Bell
+  - Quote: “Anything that you do to me will be repaid 10 times in kind. Now, you're a big man. Now, let's see you move.”
 - **Rubio** — Freddie Fox. A member of the resistance, who is later forced to give away the hideout to Vortigern under torture.
 - **Elsa** — Katie McGrath. Vortigern's wife.
   - In the plot: Uther's brother Vortigern—who covets the throne—orchestrates a coup and sacrifices his wife Elsa to Syrens in order to become a Demon Knight.
 - **Syrens** — Lorraine Bruce, Eline Powell and Hermione Corfield
-  - In the plot: Uther's brother Vortigern—who covets the throne—orchestrates a coup and sacrifices his wife Elsa to Syrens in order to become a Demon Knight.
+  - Wikipedia plot summary: Uther's brother Vortigern—who covets the throne—orchestrates a coup and sacrifices his wife Elsa to Syrens in order to become a Demon Knight.
 - **Percy** — Craig McGinlay. Another of Arthur's friends who is later knighted as Sir Percival.
 - **Kung Fu George** — Tom Wu. Arthur's Chinese friend and teacher who owns a martial arts school and is later knighted as Sir George.
 - **Igraine** — Poppy Delevingne. Uther's wife.
@@ -267,60 +597,147 @@ _No cast list found on the article._
 - **Blue** — Bleu Landau. The son of Back Lack who is taken care of by his father and Arthur.
   - In the plot: Arthur escapes with his friend Back Lack's son Blue, but several of his men are killed and one is captured as Back Lack is killed by Vortigern.
 - **Lady of the Lake** — Jacqui Ainsley
-  - In the plot: Frustrated with the situation, Arthur attempts to throw the sword into a lake, but the Lady of the Lake returns it and shows him a vision of England's future under Vortigern's rule.
+  - Wikipedia plot summary: Frustrated with the situation, Arthur attempts to throw the sword into a lake, but the Lady of the Lake returns it and shows him a vision of England's future under Vortigern's rule.
+  - Quote: “Let me show you what your uncle will do if you do not accept. This sword… Only you can prevent this. He must be met where sword meets tower. Trust the Mage. Take it.”
 - **Trigger** — David Beckham. A guard, who oversees the prisoners that attempt to pull Excalibur from the stone.
 - **Jack's Eye** — Michael McElhatton
 - **Young Arthur 19 yrs** — Barney Walsh
-  - In the plot: He kills Uther's wife Igraine and defeats Uther; Uther's son Arthur escapes by boat and ends up in Londinium.
+  - Wikipedia plot summary: He kills Uther's wife Igraine and defeats Uther; Uther's son Arthur escapes by boat and ends up in Londinium.
+- **Young Arthur 2 Yrs** — Zac Barker
+  - Rotten Tomatoes synopsis: After the murder of his father, young Arthur's power-hungry uncle Vortigern seizes control of the crown.
+  - Credit from Rotten Tomatoes only
+- **Lucy** — Nicola Wren
+  - Credit from Rotten Tomatoes only
+- **Brothel Blackleg** — Wil Coban
+  - Credit from Rotten Tomatoes only
 
 ## [Aladdin](https://en.wikipedia.org/wiki/Aladdin_(2019_film)) (2019)
 
 - **Genie / Mariner** — Will Smith. A comical and kindly jinn who has the power to grant three wishes to whoever possesses his magic lamp.
   - In the plot: Trapped in the cave, Aladdin rubs the lamp, unwittingly summoning the omnipotent Genie inside, who has the power to grant three wishes to anyone who has the lamp.
+  - Quote: “If I was gonna talk to myself, I could have just stayed in the lamp.”
+  - Quote: “A couple thousand years in the Cave of Wonders oughta cool you off.”
+  - Quote: “As you wish, Master.”
+  - Quote: “In 10,000 years. I've never been that embarrassed,”
+  - Quote: “Oh, great one who summons me! Terrible one who commands me! I stand by my oath-- Loyalty to wishes three!”
   - Notes: Smith said that he was "terrified" while playing the character, but that "[he] found a lane that pays homage" to Robin Williams's performance in the original animated film, while still making the role "[his] own thing." Smith described the character as "both a trickster and a mentor," who tries "to guide Aladdin to the truth of the greatness that's already within him." Smith physically portrays the character when he is in the guise of a human, while his giant blue genie form is CGI, portrayed through motion-capture performance.
 - **Aladdin** — Mena Massoud. An impoverished but kind-hearted Agrabah thief and street urchin who is in love with Princess Jasmine.
   - In the plot: In the fictional city of Agrabah, an orphaned street urchin named Aladdin and his monkey, Abu, meet Princess Jasmine, who has snuck away from her sheltered life in the palace.
+  - Quote: “If you don't have anything, you have to act like you own everything.”
+  - Quote: “Dalia. From the palace.”
+  - Quote: “Well, only someone from the palace afford a bracelet like that and that silk lining is imported too it comes from the merchant boat, straight to the palace, at the least most servants which means you are the handmaiden of the princess? Impressive.”
+  - Quote: “Um...”
+  - Quote: “I'm talking to a smoking blue giant?”
   - Notes: Massoud said that Aladdin "sees a future for himself that's greater than what's been set out for him at the present moment. He doesn't know exactly what it is or how he's going to get there, but he knows it is out there," and felt the character is very selfless and usually does things for other people, but as he falls in love he loses himself a little bit and starts to become someone that he's not. But he's a good person with good intentions and has good people surrounding him who lead him back to where he's supposed to be.
 - **Jasmine** — Naomi Scott. The beautiful princess of Agrabah and the daughter of the Sultan who wants to have a say in how she lives her life and falls in love with Aladdin.
   - In the plot: In the fictional city of Agrabah, an orphaned street urchin named Aladdin and his monkey, Abu, meet Princess Jasmine, who has snuck away from her sheltered life in the palace.
+  - Quote: “[singing] Nobody turns off this voice!!!!”
+  - Quote: “I was born to do more than marry some useless prince.”
+  - Quote: “Rajah, it's enough!!”
+  - Quote: “[during her marriage with Jafar] Yes, I...”
+  - Quote: “[pretending to be her handmaiden] My name is Dalia.”
   - Notes: Scott said that the character "will be strong and have fun, but also get it wrong and be emotional. She's a multidimensional woman, and she does not have to just be one thing. So in this movie, you see her go on such a roller coaster, as opposed to her one goal being to escape the loneliness of royalty and find a companion." She further stated that Jasmine will try to find "the courage to speak out for her people," and said that "Jasmine wants to know what goes on in her kingdom and reconcile the distance that has been created, and Aladdin gives her the courage to do just that."
 - **Jafar** — Marwan Kenzari. A nefarious, deceptive, power-hungry sorcerer and the grand vizier of Agrabah who, frustrated with the Sultan's ways of ruling, devises a dastardly plot to overthrow him as the ruler of Agrabah by acquiring the Genie's lamp.
   - In the plot: Jafar, the royal vizier, schemes to overthrow the Sultan and seeks a magic lamp from the Cave of Wonders, that only "the diamond in the rough" can retrieve.
+  - Quote: “Another petty insult from that small-minded fool. He sees a city where I see an empire. Once that lamp sits in my hand... then I shall sit on his throne.”
+  - Quote: “Genie, for my first wish… I wish to be Sultan of Agrabah!”
+  - Quote: “[mimics the Sultan] "Remember your place, Jafar."”
+  - Quote: “If I hear that one more time...”
+  - Quote: “He's not to be trusted. Your Majesty.”
   - Notes: Jafar's backstory is explored in the film, which producer Jonathan Eirich felt would make the audience "understand why he's so bad," as "that's what makes him such a good villain."
 - **the Sultan** — Navid Negahban. The wise and noble ruler of Agrabah who is eager to find a capable husband for his daughter Jasmine.
   - In the plot: Jafar, the royal vizier, schemes to overthrow the Sultan and seeks a magic lamp from the Cave of Wonders, that only "the diamond in the rough" can retrieve.
+  - Quote: “I feared losing you, like I lost your mother. All I saw was my little girl, not the woman you have become. You've shown me courage and strength. You... are the future of Agrabah. You... shall be the next Sultan.”
+  - Quote: “[after Aladdin breaks Jafar's staff from his spell] What happened?”
+  - Quote: “Jafar, you were my most trusted advisor! Hakim! Put him in the dungeon!”
+  - Quote: “Jafar.”
   - Notes: On playing the character, Negahban said that it was "very scary because [the Sultan] has so many followers. Lots of people grew up with that character, so they have certain expectations. It's not just an animated character. This has become a real personality, a real persona.
 - **Dalia** — Nasim Pedrad. Jasmine's handmaiden and confidante.
   - In the plot: Posing as Aladdin's human attendant, the Genie is mutually smitten with Dalia, Jasmine's handmaiden.
+  - Quote: “If you had to marry a useless prince, you could certainly do worse than this one. He's tall and handsome, and yes, he's a little dim, but you're just getting married. It's not like you have to talk to him... but you'd prefer that boy from the market.”
+  - Quote: “[pretending to be Jasmine] Oh, I’m the princess!! Yes and it is good to be me with all my palaces and wagons of gold things and dresses for every hour of the day. Now it’s time for my cat to be cleaned.”
+  - Quote: “[seeing the gifts] The jams?”
+  - Quote: “[to Genie] I want two children: Lian and Omar with a two years of difference.”
   - Notes: Pedrad said that Dalia has "been by Jasmine's side for years and really looks out for her".
 - **Hakim** — Numan Acar. The head of the palace guards who is loyal to the Sultan of Agrabah.
+  - Quote: “I am loyal to my sultan. As you should have been. The law is the law.”
 - **Prince Anders** — Billy Magnussen. A suitor and potential husband for Jasmine from the kingdom of Skånland.
 - **Iago** — Alan Tudyk _(voice)_. Jafar's sardonic and intelligent scarlet macaw companion.
   - In the plot: Freed by his parrot sidekick Iago, Jafar steals the lamp and becomes the Genie's new master.
+  - Quote: “Second! Uh-oh! Who's in trouble now?”
+  - Quote: “Remember your place.”
+  - Quote: “Sorry, Master.”
+  - Quote: “Prince Ali!”
+  - Quote: “Second. Second. [squawks, then cackles]”
   - Notes: This is the first instance where the character is not voiced by Gilbert Gottfried. In this film, Iago is portrayed as a more realistic parrot.
 - **Imam** — Stefan Kalipha
+- **Omar** — Jordan A. Nash
+  - Credit from Rotten Tomatoes only
+- **Lian** — Taliyah Blair
+  - Credit from Rotten Tomatoes only
+- **Omi** — Aubrey Lin
+  - Credit from Rotten Tomatoes only
+- **Jamal** — Amir Boutrous
+  - Credit from Rotten Tomatoes only
 
 ## [The Gentlemen](https://en.wikipedia.org/wiki/The_Gentlemen_(2019_film)) (2019)
 
 - **Michael "Mickey" Pearson** — Matthew McConaughey. An American and head of London's illicit cannabis trade
   - In the plot: Michael "Mickey" Pearson is a Florida trailer park-raised American who won a Rhodes Scholarship to Oxford University, where he began selling marijuana before dropping out and becoming a drug baron, building a criminal empire in blood and growing cannabis in labs on the estates of aristocratic landlords who needed cash for the upkeep of their stately homes.
 - **Young Mickey Pearson** — Tom Lambert
-  - In the plot: Michael "Mickey" Pearson is a Florida trailer park-raised American who won a Rhodes Scholarship to Oxford University, where he began selling marijuana before dropping out and becoming a drug baron, building a criminal empire in blood and growing cannabis in labs on the estates of aristocratic landlords who needed cash for the upkeep of their stately homes.
+  - Wikipedia plot summary: Michael "Mickey" Pearson is a Florida trailer park-raised American who won a Rhodes Scholarship to Oxford University, where he began selling marijuana before dropping out and becoming a drug baron, building a criminal empire in blood and growing cannabis in labs on the estates of aristocratic landlords who needed cash for the upkeep of their stately homes.
+  - Quote: “[narrating] I you wish to be the king of the jungle, it's not enough to act like a king. you must be the king. There can be no doubt. Because doubt causes chaos and one's own demise.”
+  - Quote: “There's only one rule in the jungle: when the lion's hungry, he eats!”
+  - Quote: “[makes call] Hello, my love. It's date night tonight. Nine o'clock, you and I, River Cafe. Who's there? [hitman appears behind Mickey] Ros, who's there? [hitman is shot by Ray]”
+  - Quote: “I've gone to great lengths to make my operation as invisible as possible, Matthew. If you were standing on my bush, you wouldn't know it. As a matter of fact, you are standing on my bush.”
+  - Quote: “Well, fuck me. Most wives would beg their other halves to get out of this game, but not you.”
 - **Raymond Smith** — Charlie Hunnam. Pearson's right-hand man
   - In the plot: At Pressfield's request, Pearson sends his right-hand man, Raymond, to bring Laura home.
+  - Quote: “[Watching the video of Big Dave and the pig] You really can't unsee it once you've seen it.”
+  - Quote: “I don't build a joint like the Americans in the new school. Back strapping, jock strap and coke wrapping all that bollocks. I like a good old fashioned 50/50 mix me that's how we used to play.”
+  - Quote: “You're wrong, Fletcher. Micky doesn't work like that.”
+  - Quote: “[to a housing estate hooligan] Stop fuckin' around cunt! Gimme the phone... and take the moneyǃ”
+  - Quote: “Who are you talking about know?”
 - **"Dry Eye"** — Henry Golding. A Chinese gangster
   - In the plot: After showing Berger one of the labs, Pearson is approached by up-and-coming Chinese gangster Dry Eye, who offers to buy him out, but Pearson turns him down.
+  - Quote: “[to shipping container terminal official] A gentleman's quote is a gentleman's word. Now, either you or your family are gonna have to pay for that lesson. Do we have an understanding?”
+  - Quote: “The young succeed the old!”
+  - Quote: “Ask no questions, hear no lies.”
+  - Quote: “I understand you're getting out.”
+  - Quote: “I hear you're getting out of the game. And I would like you to consider an offer.”
 - **Matthew Berger** — Jeremy Strong. An American billionaire seeking to purchase Pearson's drug empire
   - In the plot: His chosen buyer is American billionaire and cannabis baron Matthew Berger, and his sale price is £400 million.
+  - Quote: “[to Dry Eye] You've been in this paddling pool for two minutes. I've been swimming in the ocean with the sharks for 20 years. I'll tell you how this plays out. You will drown... [referring to bodyguards]...and then my Mossad crabs will eat you.”
+  - Quote: “If it's such a fat wedge, why don't you keep it?”
 - **"The Coach"** — Colin Farrell. Mentor to "The Toddlers"
   - In the plot: The Toddlers' horrified trainer, "Coach", orders them to delete the video.
+  - Quote: “[turning the tables on a youth gang] Youse are embarrassing yourself here, lads. Kids stab, girls shoot, boys punch. Grown-ups fight with their heads. That's where the real battle is. Up here, in the gray. Now wake up, lads. Life's quick, you're slow. Life's hard on a bone top.”
+  - Quote: “Shut the Phuc...”
+  - Quote: “Yes, he did.”
+  - Quote: “But you are black and you are a cunt, Ernie. Those are the facts. I don't think Primetime cares what race you run in.”
+  - Quote: “He didn't say black people were cunts, Ernie. He was being specific to you. One has nothing to do with the other. And I'd go a step further and say it was a term of affection.”
 - **Fletcher** — Hugh Grant. A private investigator who attempts to blackmail Pearson
   - In the plot: Seeking to expose Pearson, Daily Print tabloid newspaper editor Big Dave hires private detective Fletcher to investigate Pearson's links to one of his landlords, Lord Pressfield, a duke whose daughter Laura is a heroin-addicted pop star living in a council estate with other addicts.
+  - Quote: “I think the time has come for me to introduce you to our queen. A Cockney Cleopatra to Mickey's cowboy Caesar. The only weak link, in his otherwise impregnable armor, is his devotion, his passion, some would say his obsession, with his beauteous lady wife.”
+  - Quote: “He wants to ruin him, but I am here to do you a favor. And it's not like you're not getting something for your money. You could even turn that script into a feature film, Raymond. We could make it together. We could be partners. I have learned off you lot. You got to look after number one, and now it's my turn. The sun is not going up for me, Ray. It's going down.”
+  - Quote: “Yeah, I know. I know. I was just having a bit of fun. Every movie needs a bit of action, doesn't it? And it's not like Michael doesn't have a reputation.”
+  - Quote: “I talk Raymondo of Dry Eye. Oh Dry Eye, what is he? Chinese, Japanese, Pekingese, get on your fucking knees. Dirty dragon filth. 'Yellow is the colour, gambling is the game'”
+  - Quote: “Play a game with me, Ray.”
 - **Rosalind Pearson** — Michelle Dockery. Mickey's wife
   - In the plot: Now middle-aged, Pearson plans to sell his empire and retire peacefully with his wife, Rosalind.
+  - Quote: “He's a fox, and foxes have a predictable nature. Trust this Jew about that Jew. If you let him in the henhouse, you can expect blood and feathers everywhere.”
+  - Quote: “First time ever.”
+  - Quote: “It isn't. There's fuckery afoot.”
+  - Quote: “Look, I don't want you knocking around here feeling all unemployed and lost with yourself.”
+  - Quote: “That's because I know you, darling.”
 - **"Big" Dave** — Eddie Marsan. Editor of a tabloid newspaper, who holds a grudge against Pearson
   - In the plot: Seeking to expose Pearson, Daily Print tabloid newspaper editor Big Dave hires private detective Fletcher to investigate Pearson's links to one of his landlords, Lord Pressfield, a duke whose daughter Laura is a heroin-addicted pop star living in a council estate with other addicts.
 - **Ernie** — Bugzy Malone. One of "The Toddlers", a group of YouTubers who raid one of Pearson's sites
+  - Quote: “Did he just call me a black cunt?”
+  - Quote: “He can't do that. That's racist.”
+  - Quote: “The fact that I'm black has nothing to do with the fact I'm a cunt.”
+  - Quote: “Primetime's a Gypsy. I wouldn't call him a pikey cunt.”
+  - Quote: “Phuc.”
 - **"Lord" George** — Tom Wu. Dry Eye's boss
   - In the plot: Seeking to expose Pearson, Daily Print tabloid newspaper editor Big Dave hires private detective Fletcher to investigate Pearson's links to one of his landlords, Lord Pressfield, a duke whose daughter Laura is a heroin-addicted pop star living in a council estate with other addicts.
 - **Phuc** — Jason Wong. A henchman of Dry Eye's
@@ -328,13 +745,13 @@ _No cast list found on the article._
 - **Lord Pressfield** — Samuel West. One of Pearson's lords
   - In the plot: Seeking to expose Pearson, Daily Print tabloid newspaper editor Big Dave hires private detective Fletcher to investigate Pearson's links to one of his landlords, Lord Pressfield, a duke whose daughter Laura is a heroin-addicted pop star living in a council estate with other addicts.
 - **Lady Pressfield** — Geraldine Somerville
-  - In the plot: Seeking to expose Pearson, Daily Print tabloid newspaper editor Big Dave hires private detective Fletcher to investigate Pearson's links to one of his landlords, Lord Pressfield, a duke whose daughter Laura is a heroin-addicted pop star living in a council estate with other addicts.
+  - Wikipedia plot summary: Seeking to expose Pearson, Daily Print tabloid newspaper editor Big Dave hires private detective Fletcher to investigate Pearson's links to one of his landlords, Lord Pressfield, a duke whose daughter Laura is a heroin-addicted pop star living in a council estate with other addicts.
 - **Laura Pressfield** — Eliot Sumner. Lord Pressfield's heroin-addicted daughter
   - In the plot: Seeking to expose Pearson, Daily Print tabloid newspaper editor Big Dave hires private detective Fletcher to investigate Pearson's links to one of his landlords, Lord Pressfield, a duke whose daughter Laura is a heroin-addicted pop star living in a council estate with other addicts.
 - **Frazier** — Simon Barker
 - **"Bunny"** — Chidi Ajufo
 - **Dave** — David Garrick
-  - In the plot: Seeking to expose Pearson, Daily Print tabloid newspaper editor Big Dave hires private detective Fletcher to investigate Pearson's links to one of his landlords, Lord Pressfield, a duke whose daughter Laura is a heroin-addicted pop star living in a council estate with other addicts.
+  - Wikipedia plot summary: Seeking to expose Pearson, Daily Print tabloid newspaper editor Big Dave hires private detective Fletcher to investigate Pearson's links to one of his landlords, Lord Pressfield, a duke whose daughter Laura is a heroin-addicted pop star living in a council estate with other addicts.
 - **Security Guard Guy** — Guy List
 - **Jackie Berger** — Lyne Renée. Matthew's wife
   - In the plot: His chosen buyer is American billionaire and cannabis baron Matthew Berger, and his sale price is £400 million.
@@ -344,8 +761,9 @@ _No cast list found on the article._
 - **Mal "Ghost"** — Sean Sagar
 - **Power Noel** — Tom Rhys Harries
 - **Aslan** — Danny Griffin
-  - In the plot: In a brawl with her flatmates, one of Raymond's men accidentally kills Aslan, a young Russian.
+  - Wikipedia plot summary: In a brawl with her flatmates, one of Raymond's men accidentally kills Aslan, a young Russian.
 - **Brown** — Max Bennett
+  - Quote: “What am I guilty of?”
 - **Wang Yong** — Togo Igawa
 - **Ngoc** — Bruce Chong
 - **"Hammy"** — John Dagleish
@@ -361,39 +779,55 @@ _No cast list found on the article._
 
 - **Patrick "H" Hill/Mason Hargreaves** — Jason Statham. A new guard for Fortico with a mysterious past
   - In the plot: Hill is revealed to be Mason Hargreaves, not just a thief but a notorious crime lord; he is promised that he will be allowed to avenge Dougie's death if he can bring down all of the robbers involved in this attack.
+  - Quote: “It wasn't my work, Jane.”
+  - Quote: “Nah, Bullet, I don't.”
+  - Quote: “Yeah. I with you 100%. Continue.”
+  - Quote: “And why do you need me?”
+  - Quote: “The depot. You want me to get you in.”
 - **Hayden "Bullet" Blair** — Holt McCallany. A Fortico guard
   - In the plot: Hill barely passes firearm training and gets off to a rocky start with his colleagues, though company trainer "Bullet" likes him.
+  - Quote: “You know I like you, right, H? Well, there's somethin' I need to tell you. About me. I've got some friends. I help 'em out. They help me out from time to time. My pals, I helped 'em get into the cash truck game, in a manner of speaking. With me on the inside. You get me?”
+  - Quote: “I tell them which trucks to hit and they hit 'em. The two guards being killed was necessary. The boy was unfortunate. But we're a winning team. Militarily precise. You with me now?”
+  - Quote: “For starters, there are no bullets in your gun. Secondly, I have to tell you, the will kill you if you don't comply. So, do as I say, and you won't get hurt.”
+  - Quote: “We need somethin' super-sized. So we can walk away for good. We want the jackpot.”
+  - Quote: “Then you can look the other way.”
 - **Jan "Number 1"** — Scott Eastwood
-  - In the plot: Some time before the opening robbery, this time from the hijackers' perspectives: A group of disgruntled Afghanistan veterans – including the volatile Jan and their former sergeant Jackson – decide to become thieves for money.
+  - Wikipedia plot summary: Some time before the opening robbery, this time from the hijackers' perspectives: A group of disgruntled Afghanistan veterans – including the volatile Jan and their former sergeant Jackson – decide to become thieves for money.
+  - Quote: “What do you want? You here for the money?”
+  - Quote: “"Bullets A-1 and A-2 entered the right lung, causing collapse. Bullet B-1 penetrated the liver, and Bullet B-2 ruptured the spleen. Bullets C-1 and C-2 lacerated the heart. Cause of death, blood loss and trauma. Manner of death, homicide."”
+  - Quote: “What the fuck do you want?”
+  - Quote: “Fuck…”
 - **Sgt. Jackson Ainsley "Elvis"** — Jeffrey Donovan
-  - In the plot: Some time before the opening robbery, this time from the hijackers' perspectives: A group of disgruntled Afghanistan veterans – including the volatile Jan and their former sergeant Jackson – decide to become thieves for money.
+  - Wikipedia plot summary: Some time before the opening robbery, this time from the hijackers' perspectives: A group of disgruntled Afghanistan veterans – including the volatile Jan and their former sergeant Jackson – decide to become thieves for money.
 - **"Boy Sweat" Dave Hancock** — Josh Hartnett. A Fortico guard
 - **Terry** — Eddie Marsan. A Fortico manager
 - **Mike** — Darrell D'Silva
-  - In the plot: Hargreaves' righthand man Mike warns him that going too far will attract attention and figures that they can't find the culprit because the robbery was an inside job, led by someone within Fortico.
+  - Wikipedia plot summary: Hargreaves' righthand man Mike warns him that going too far will attract attention and figures that they can't find the culprit because the robbery was an inside job, led by someone within Fortico.
 - **Moggy** — Babs Olusanmokun
 - **Carlos "Number 2"** — Laz Alonso
 - **Sam "Number 3"** — Raúl Castillo
 - **Brad "Number 4"** — DeObia Oparei
 - **Tom "Number 5"** — Chris Reilly
+- **Dana** — Niamh Algar
+  - Credit from Rotten Tomatoes only
 
 ## [Operation Fortune: Ruse de Guerre](https://en.wikipedia.org/wiki/Operation_Fortune:_Ruse_de_Guerre) (2022)
 
 - **Orson Fortune** — Jason Statham
-  - In the plot: Nathan hires a team consisting of MI6 super-spy Orson Fortune, American Central Intelligence Agency computer programmer and hacker, Sarah Fidel, and special forces operator and marksman, J.J.
+  - Wikipedia plot summary: Nathan hires a team consisting of MI6 super-spy Orson Fortune, American Central Intelligence Agency computer programmer and hacker, Sarah Fidel, and special forces operator and marksman, J.J.
 - **Sarah Fidel** — Aubrey Plaza
-  - In the plot: Nathan hires a team consisting of MI6 super-spy Orson Fortune, American Central Intelligence Agency computer programmer and hacker, Sarah Fidel, and special forces operator and marksman, J.J.
+  - Wikipedia plot summary: Nathan hires a team consisting of MI6 super-spy Orson Fortune, American Central Intelligence Agency computer programmer and hacker, Sarah Fidel, and special forces operator and marksman, J.J.
 - **Nathan** — Cary Elwes
-  - In the plot: In response, the British government hires Nathan Jasmine to retrieve the Handle before billionaire arms dealer Greg Simmonds can sell it to the highest bidder.
+  - Wikipedia plot summary: In response, the British government hires Nathan Jasmine to retrieve the Handle before billionaire arms dealer Greg Simmonds can sell it to the highest bidder.
 - **Greg Simmonds** — Hugh Grant
-  - In the plot: In response, the British government hires Nathan Jasmine to retrieve the Handle before billionaire arms dealer Greg Simmonds can sell it to the highest bidder.
+  - Wikipedia plot summary: In response, the British government hires Nathan Jasmine to retrieve the Handle before billionaire arms dealer Greg Simmonds can sell it to the highest bidder.
 - **Danny Francesco** — Josh Hartnett
-  - In the plot: Learning that Simmonds plans to host a charity gala in Cannes, the team decides to infiltrate it by blackmailing his favorite movie star, Danny Francesco, into helping them distract Simmonds.
+  - Wikipedia plot summary: Learning that Simmonds plans to host a charity gala in Cannes, the team decides to infiltrate it by blackmailing his favorite movie star, Danny Francesco, into helping them distract Simmonds.
 - **J.J** — Bugzy Malone
-  - In the plot: Nathan hires a team consisting of MI6 super-spy Orson Fortune, American Central Intelligence Agency computer programmer and hacker, Sarah Fidel, and special forces operator and marksman, J.J.
+  - Wikipedia plot summary: Nathan hires a team consisting of MI6 super-spy Orson Fortune, American Central Intelligence Agency computer programmer and hacker, Sarah Fidel, and special forces operator and marksman, J.J.
 - **Knighton** — Eddie Marsan
 - **Mike** — Peter Ferdinando
-  - In the plot: Their search is interrupted by Mike, a rival of Nathan's, who seems to have also been hired to retrieve the Handle.
+  - Wikipedia plot summary: Their search is interrupted by Mike, a rival of Nathan's, who seems to have also been hired to retrieve the Handle.
 - **Emilia** — Lourdes Faberes
 - **Ben Harris** — Max Beesley
 - **Marcia** — Eugenia Kuzmina
@@ -401,54 +835,61 @@ _No cast list found on the article._
 - **Casa** — Kaan Urgancıoğlu
 - **Saul** — Sam Douglas
 - **Trent** — Tom Rosenthal
-  - In the plot: Simmonds tells them that the buyers were two bio-tech moguls, Trent and Arnold, who have been hoarding gold and intend to use the Handle to cause a worldwide financial collapse.
+  - Wikipedia plot summary: Simmonds tells them that the buyers were two bio-tech moguls, Trent and Arnold, who have been hoarding gold and intend to use the Handle to cause a worldwide financial collapse.
 
 ## [Guy Ritchie's The Covenant](https://en.wikipedia.org/wiki/Guy_Ritchie%27s_The_Covenant) (2023)
 
 - **Master Sgt. John Kinley** — Jake Gyllenhaal
-  - In the plot: Army Special Forces Master Sergeant John Kinley and his unit, based at Bagram Airfield and tasked with finding Taliban weapons, lose their interpreter in an explosion.
+  - Wikipedia plot summary: Army Special Forces Master Sergeant John Kinley and his unit, based at Bagram Airfield and tasked with finding Taliban weapons, lose their interpreter in an explosion.
 - **Ahmed Abdullah** — Dar Salim
-  - In the plot: In need of a replacement, Kinley is introduced to Ahmed Abdullah, a skilled interpreter who is disliked by other units because he thinks for himself and is difficult to work with.
+  - Wikipedia plot summary: In need of a replacement, Kinley is introduced to Ahmed Abdullah, a skilled interpreter who is disliked by other units because he thinks for himself and is difficult to work with.
 - **Charlie "Jizzy" Crow** — Sean Sagar
 - **Joshua "JJ" Jung** — Jason Wong
 - **Tom "Tom Cat" Hancock** — Rhys Yates
 - **Eduardo "Chow Chow" Lopez** — Christian Ochoa
 - **Steve Kersher** — Bobby Schofield
 - **Caroline Kinley** — Emily Beecham
-  - In the plot: Army Special Forces Master Sergeant John Kinley and his unit, based at Bagram Airfield and tasked with finding Taliban weapons, lose their interpreter in an explosion.
+  - Wikipedia plot summary: Army Special Forces Master Sergeant John Kinley and his unit, based at Bagram Airfield and tasked with finding Taliban weapons, lose their interpreter in an explosion.
 - **Lt. Col. Vokes** — Jonny Lee Miller
-  - In the plot: Emotionally tormented and rendered nearly sleepless by his inability to repay his debt to Ahmed, Kinley finally resolves to save Ahmed himself, first enlisting the assistance of his former superior, Lieutenant Colonel Vokes, to procure the visas, which Vokes eventually does.
+  - Wikipedia plot summary: Emotionally tormented and rendered nearly sleepless by his inability to repay his debt to Ahmed, Kinley finally resolves to save Ahmed himself, first enlisting the assistance of his former superior, Lieutenant Colonel Vokes, to procure the visas, which Vokes eventually does.
 - **Staff Sgt. Declan O'Brady** — Alexander Ludwig
 - **Haadee** — Reza Diako
 - **Jack "Jack Jack" Jackson** — James Nelson-Joyce
 - **Eddie Parker** — Antony Starr
-  - In the plot: Returning to Afghanistan under an alias so the Taliban will not be alerted to his presence, Kinley meets with Parker, a private military contractor he has hired after refinancing his house.
+  - Wikipedia plot summary: Returning to Afghanistan under an alias so the Taliban will not be alerted to his presence, Kinley meets with Parker, a private military contractor he has hired after refinancing his house.
 - **Basira** — Fariba Sheikhan
+- **Eddie "Chow Chow" Hernandez** — Christian Ochoa Lavernia
+  - Credit from Rotten Tomatoes only
+- **Taliban Commander** — Fahim Fazli
+  - Rotten Tomatoes synopsis: When Kinley learns that Ahmed and his family were not given safe passage to America as promised, he must repay his debt by returning to the war zone to retrieve them before the Taliban hunts them down first.
+  - Credit from Rotten Tomatoes only
+- **Team Member Joe** — Swen Temmel
+  - Credit from Rotten Tomatoes only
 
 ## [The Ministry of Ungentlemanly Warfare](https://en.wikipedia.org/wiki/The_Ministry_of_Ungentlemanly_Warfare) (2024)
 
 - **Gus March-Phillipps** — Henry Cavill
-  - In the plot: SOE agents Marjorie Stewart and Richard Heron depart by train while Gubbins enlists Gus March-Phillipps to assemble a ground team to destroy the Italian supply ship Duchessa d'Aosta and two tugboats.
+  - Wikipedia plot summary: SOE agents Marjorie Stewart and Richard Heron depart by train while Gubbins enlists Gus March-Phillipps to assemble a ground team to destroy the Italian supply ship Duchessa d'Aosta and two tugboats.
 - **Anders Lassen** — Alan Ritchson
-  - In the plot: Gus and his allies Henry Hayes, Freddy Alvarez, and Danish Army officer Anders Lassen sail to Fernando Po on the neutral Swedish fishing trawler Maid Honour.
+  - Wikipedia plot summary: Gus and his allies Henry Hayes, Freddy Alvarez, and Danish Army officer Anders Lassen sail to Fernando Po on the neutral Swedish fishing trawler Maid Honour.
 - **Geoffrey Appleyard** — Alex Pettyfer
-  - In the plot: They divert to a German-controlled section of La Palma to rescue SOE saboteur Geoffrey Appleyard from the Gestapo.
+  - Wikipedia plot summary: They divert to a German-controlled section of La Palma to rescue SOE saboteur Geoffrey Appleyard from the Gestapo.
 - **Marjorie Stewart** — Eiza González
-  - In the plot: SOE agents Marjorie Stewart and Richard Heron depart by train while Gubbins enlists Gus March-Phillipps to assemble a ground team to destroy the Italian supply ship Duchessa d'Aosta and two tugboats.
+  - Wikipedia plot summary: SOE agents Marjorie Stewart and Richard Heron depart by train while Gubbins enlists Gus March-Phillipps to assemble a ground team to destroy the Italian supply ship Duchessa d'Aosta and two tugboats.
 - **Heron** — Babs Olusanmokun
-  - In the plot: SOE agents Marjorie Stewart and Richard Heron depart by train while Gubbins enlists Gus March-Phillipps to assemble a ground team to destroy the Italian supply ship Duchessa d'Aosta and two tugboats.
+  - Wikipedia plot summary: SOE agents Marjorie Stewart and Richard Heron depart by train while Gubbins enlists Gus March-Phillipps to assemble a ground team to destroy the Italian supply ship Duchessa d'Aosta and two tugboats.
 - **Brigadier Gubbins 'M'** — Cary Elwes
-  - In the plot: Brigadier Colin Gubbins initiates Operation Postmaster, a covert sabotage mission to disrupt U-boat resupply operations on Spanish-controlled Fernando Po.
+  - Wikipedia plot summary: Brigadier Colin Gubbins initiates Operation Postmaster, a covert sabotage mission to disrupt U-boat resupply operations on Spanish-controlled Fernando Po.
 - **Henry Hayes** — Hero Fiennes Tiffin
-  - In the plot: Gus and his allies Henry Hayes, Freddy Alvarez, and Danish Army officer Anders Lassen sail to Fernando Po on the neutral Swedish fishing trawler Maid Honour.
+  - Wikipedia plot summary: Gus and his allies Henry Hayes, Freddy Alvarez, and Danish Army officer Anders Lassen sail to Fernando Po on the neutral Swedish fishing trawler Maid Honour.
 - **Freddy Alvarez** — Henry Golding
-  - In the plot: Gus and his allies Henry Hayes, Freddy Alvarez, and Danish Army officer Anders Lassen sail to Fernando Po on the neutral Swedish fishing trawler Maid Honour.
+  - Wikipedia plot summary: Gus and his allies Henry Hayes, Freddy Alvarez, and Danish Army officer Anders Lassen sail to Fernando Po on the neutral Swedish fishing trawler Maid Honour.
 - **Churchill** — Rory Kinnear
-  - In the plot: They are spared court-martial when Winston Churchill adds them to his 'Ministry of Ungentlemanly Warfare'.
+  - Wikipedia plot summary: They are spared court-martial when Winston Churchill adds them to his 'Ministry of Ungentlemanly Warfare'.
 - **Heinrich Luhr** — Til Schweiger
-  - In the plot: Marjorie charms Heinrich Luhr, the SS commander in charge.
+  - Wikipedia plot summary: Marjorie charms Heinrich Luhr, the SS commander in charge.
 - **Ian Fleming** — Freddie Fox
-  - In the plot: A montage before the end credits reveal the later activities of several protagonists: Gus became a war hero helming similar raids and married Marjorie at the start of her acting career; Appleyard received commendations for his role in the mission, much to the king's amusement; Hayes became an accomplished spy notable for surviving a year of Nazi torture without breaking; Lassen took part in raids outside the group until his death in 1945; Ian Fleming, part of Gubbins's inner circle, used Operation Postmaster as inspiration for his James Bond novels.
+  - Wikipedia plot summary: A montage before the end credits reveal the later activities of several protagonists: Gus became a war hero helming similar raids and married Marjorie at the start of her acting career; Appleyard received commendations for his role in the mission, much to the king's amusement; Hayes became an accomplished spy notable for surviving a year of Nazi torture without breaking; Lassen took part in raids outside the group until his death in 1945; Ian Fleming, part of Gubbins's inner circle, used Operation Postmaster as inspiration for his James Bond novels.
 - **Captain Binea** — Henrique Zaga
 - **Kambili Kalu** — Danny Sapani
 
@@ -459,47 +900,51 @@ _No cast list found on the article._
 - **Charlotte Purdue** — Natalie Portman. Luke's younger sister
   - In the plot: In London, Luke surprises his sister Charlotte, a museum curator who is divorcing her unfaithful husband Harold.
 - **Esme** — Eiza González
-  - In the plot: Disgraced archaeologist Luke Purdue steals a painting from criminals in Thailand and foils the mysterious Esme and her henchmen, who attempt to seize the painting themselves.
+  - Wikipedia plot summary: Disgraced archaeologist Luke Purdue steals a painting from criminals in Thailand and foils the mysterious Esme and her henchmen, who attempt to seize the painting themselves.
 - **Owen Carver** — Domhnall Gleeson
-  - In the plot: Questioned by Interpol Inspector Jamal Abbas, Charlotte is fired and confronts Luke at his hideout, where she is introduced to Owen Carver, a wealthy corporate raider with terminal cancer who is financing Luke and his team's search for the fabled Fountain of Youth.
+  - Wikipedia plot summary: Questioned by Interpol Inspector Jamal Abbas, Charlotte is fired and confronts Luke at his hideout, where she is introduced to Owen Carver, a wealthy corporate raider with terminal cancer who is financing Luke and his team's search for the fabled Fountain of Youth.
 - **Inspector Jamal Abbas** — Arian Moayed
-  - In the plot: Questioned by Interpol Inspector Jamal Abbas, Charlotte is fired and confronts Luke at his hideout, where she is introduced to Owen Carver, a wealthy corporate raider with terminal cancer who is financing Luke and his team's search for the fabled Fountain of Youth.
+  - Wikipedia plot summary: Questioned by Interpol Inspector Jamal Abbas, Charlotte is fired and confronts Luke at his hideout, where she is introduced to Owen Carver, a wealthy corporate raider with terminal cancer who is financing Luke and his team's search for the fabled Fountain of Youth.
 - **Patrick Murphy** — Laz Alonso
-  - In the plot: Stealing another painting from the museum, Luke baits Charlotte into fleeing with him and his partners Murphy and Deb, revealing that he has continued their late father's legacy of treasure-hunting.
+  - Wikipedia plot summary: Stealing another painting from the museum, Luke baits Charlotte into fleeing with him and his partners Murphy and Deb, revealing that he has continued their late father's legacy of treasure-hunting.
 - **Deb McCall** — Carmen Ejogo
-  - In the plot: Stealing another painting from the museum, Luke baits Charlotte into fleeing with him and his partners Murphy and Deb, revealing that he has continued their late father's legacy of treasure-hunting.
+  - Wikipedia plot summary: Stealing another painting from the museum, Luke baits Charlotte into fleeing with him and his partners Murphy and Deb, revealing that he has continued their late father's legacy of treasure-hunting.
 - **the Elder** — Stanley Tucci
-  - In the plot: Esme meets with the Elder of the Protectors of the Path in the Vatican City, who reminds her that she must do whatever is necessary to keep the Fountain from being unearthed, for humanity's own protection.
+  - Wikipedia plot summary: Esme meets with the Elder of the Protectors of the Path in the Vatican City, who reminds her that she must do whatever is necessary to keep the Fountain from being unearthed, for humanity's own protection.
 - **Thomas** — Benjamin Chivers
-  - In the plot: Harold accepts a job overseas, leading Charlotte to bring their son Thomas with the team to Vienna.
+  - Wikipedia plot summary: Harold accepts a job overseas, leading Charlotte to bring their son Thomas with the team to Vienna.
 - **Praeger** — Michael Epp
 - **Harold Cross** — Daniel de Bourg
-  - In the plot: In London, Luke surprises his sister Charlotte, a museum curator who is divorcing her unfaithful husband Harold.
+  - Wikipedia plot summary: In London, Luke surprises his sister Charlotte, a museum curator who is divorcing her unfaithful husband Harold.
 - **Kasem** — Steve Tran
 
 ## [In the Grey](https://en.wikipedia.org/wiki/In_the_Grey) (2026)
 
 - **Sid** — Henry Cavill
-  - In the plot: To uncover her targets’ hidden assets and pressure them into repayment, she relies on the extralegal talents of partners Sid and Bronco, her trusted clandestine operatives.
+  - Wikipedia plot summary: To uncover her targets’ hidden assets and pressure them into repayment, she relies on the extralegal talents of partners Sid and Bronco, her trusted clandestine operatives.
 - **Bronco Beauregard** — Jake Gyllenhaal
-  - In the plot: To uncover her targets’ hidden assets and pressure them into repayment, she relies on the extralegal talents of partners Sid and Bronco, her trusted clandestine operatives.
+  - Wikipedia plot summary: To uncover her targets’ hidden assets and pressure them into repayment, she relies on the extralegal talents of partners Sid and Bronco, her trusted clandestine operatives.
 - **Rachel Wild** — Eiza Gonzalez
-  - In the plot: Cutthroat lawyer Rachel Wild specializes in recovering debts for rich and powerful clients, including asset management firm Spencer Goldstein.
+  - Wikipedia plot summary: Cutthroat lawyer Rachel Wild specializes in recovering debts for rich and powerful clients, including asset management firm Spencer Goldstein.
 - **Axel Oloffson** — Kristofer Hivju
 - **Mick Dunne** — Emmett J. Scanlan
-  - In the plot: Sid and Bronco enlist Gucci, Baker, getaway driver Moreno, and pilot Dunne to secure the island, acquiring an arsenal of weapons and vehicles.
+  - Wikipedia plot summary: Sid and Bronco enlist Gucci, Baker, getaway driver Moreno, and pilot Dunne to secure the island, acquiring an arsenal of weapons and vehicles.
 - **Gucci** — Jason Wong
-  - In the plot: Salazar faces millions in losses as Sid and his accomplice Gucci halt his construction projects, while Bronco and his right hand man Baker cripple his oil rig.
+  - Wikipedia plot summary: Salazar faces millions in losses as Sid and his accomplice Gucci halt his construction projects, while Bronco and his right hand man Baker cripple his oil rig.
 - **Ed Glover** — Michael Vu
 - **Mr. Horowitz** — Fisher Stevens. Salazar's lawyer
   - In the plot: Bronco plants a listening device in the office of Salazar’s attorney, William Horowitz, and Sid does the same to Wolfgang Klose, the financier hiding Salazar’s illicit fortune.
 - **Bobby Sheen** — Rosamund Pike
-  - In the plot: Rachel negotiates with Spencer Goldstein executive Bobby Sheen to recover the debt herself, deploying Sid and Bronco on a campaign of sabotage, bribery, and subterfuge.
+  - Wikipedia plot summary: Rachel negotiates with Spencer Goldstein executive Bobby Sheen to recover the debt herself, deploying Sid and Bronco on a campaign of sabotage, bribery, and subterfuge.
 - **Manny Salazar** — Carlos Bardem
-  - In the plot: Rachel’s mentor Braxton arrives at the Spanish island controlled by ruthless billionaire Manny Salazar, arranging to settle Salazar’s $1 billion debt to Spencer Goldstein.
+  - Wikipedia plot summary: Rachel’s mentor Braxton arrives at the Spanish island controlled by ruthless billionaire Manny Salazar, arranging to settle Salazar’s $1 billion debt to Spencer Goldstein.
 - **Andre Baker** — Kojo Attah
-  - In the plot: Salazar faces millions in losses as Sid and his accomplice Gucci halt his construction projects, while Bronco and his right hand man Baker cripple his oil rig.
+  - Wikipedia plot summary: Salazar faces millions in losses as Sid and his accomplice Gucci halt his construction projects, while Bronco and his right hand man Baker cripple his oil rig.
 - **Jonathan Morena** — Christian Ochoa Lavernia
+- **Engineer** — Karlos Klaumannsmoller
+  - Credit from Rotten Tomatoes only
+- **Javier** — Gonzalo Bouza
+  - Credit from Rotten Tomatoes only
 
 ## [Wife & Dog](https://en.wikipedia.org/wiki/Wife_%26_Dog) (2027)
 
