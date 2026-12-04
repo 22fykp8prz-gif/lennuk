@@ -40,3 +40,11 @@ and Markdown (readable listing). Each character has:
 | `character_url`, `actor_url` | Wikipedia articles, where they exist |
 
 Wikipedia and Wikiquote text is licensed CC BY-SA 4.0. Rotten Tomatoes text is theirs.
+
+## Dialect register
+
+`docs/dialect_register.md` is a writing reference for character voices: East End
+London (Cockney, Estuary, Multicultural London English), the Queen's English
+(Received Pronunciation and upper-class usage) and Cotswold countryside speech
+around Chipping Norton, with rules, vocabulary, idioms, sample lines and a
+side-by-side comparison.
