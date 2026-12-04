@@ -41,10 +41,13 @@ and Markdown (readable listing). Each character has:
 
 Wikipedia and Wikiquote text is licensed CC BY-SA 4.0. Rotten Tomatoes text is theirs.
 
-## Dialect register
+## Dialect reference
 
-`docs/dialect_register.md` is a writing reference for character voices: East End
-London (Cockney, Estuary, Multicultural London English), the Queen's English
-(Received Pronunciation and upper-class usage) and Cotswold countryside speech
-around Chipping Norton, with rules, vocabulary, idioms, sample lines and a
-side-by-side comparison.
+A writing reference for character voices: East End London (Cockney, Estuary,
+Multicultural London English), the Queen's English (Received Pronunciation and
+upper-class usage) and Cotswold countryside speech around Chipping Norton.
+
+- `docs/dialect/00_index.md` is the way in to the full reference: six files
+  covering sounds, grammar, vocabulary, style, speech acts, character voice
+  sheets, sample scenes and a side-by-side comparison.
+- `docs/dialect_register.md` is the short single-file edition.

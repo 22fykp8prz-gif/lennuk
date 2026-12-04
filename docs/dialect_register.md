@@ -1,5 +1,8 @@
 # Dialect register for character writing
 
+> This is the short edition. The full reference, about ten times the length,
+> is in [`dialect/`](dialect/00_index.md); start at its index.
+
 Three voices, analysed so characters can be built on them:
 
 1. **East End London** (Cockney and its descendants)
