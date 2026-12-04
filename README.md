@@ -31,6 +31,7 @@ and Markdown (readable listing). Each character has:
 | `description` | Character description: from the cast list, else the plot sentence that introduces them, else a synopsis sentence from another source |
 | `description_source` | Where the description came from |
 | `quotes` | Up to five lines from Wikiquote |
+| `hints` | Anything else that suggests what the character is, each with its source: what the role name gives away (titles, jobs, nicknames), other sentences in the film's article that name them, Wikiquote dialogue about them, and, for characters with no description, what the actor's Wikipedia article says |
 | `sources` | Which sites contributed to the entry |
 | `plot_introduction`, `plot_mentions` | The first plot-summary sentence naming the character, and how many sentences name them |
 | `notes` | Casting and production commentary from the cast list |

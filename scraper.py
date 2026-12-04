@@ -11,6 +11,11 @@ Gaps are then filled from other sources:
   * Rotten Tomatoes cast pages add credited characters Wikipedia leaves out,
     and the synopsis there describes characters Wikipedia's plot doesn't name.
   * Wikiquote adds each character's quotes and another synopsis.
+  * Every character also gets a list of "hints": anything that suggests what
+    the character is. These come from the role name itself (titles, jobs,
+    nicknames), every other sentence in the film's article that names them,
+    lines of dialogue about them on Wikiquote, and, for characters that
+    still have no description, the actor's own Wikipedia article.
 Every site's robots.txt is honoured; a source that disallows us is skipped.
 
 Usage:
@@ -211,6 +216,36 @@ def name_candidates(character: dict) -> tuple[list[str], list[str]]:
     return full, parts
 
 
+TITLE_WORDS = {"lord", "lady", "sir", "king", "queen", "prince", "princess",
+               "uncle", "aunt", "cousin", "captain", "inspector", "constable",
+               "detective", "professor", "colonel", "general", "sergeant",
+               "major", "agent", "officer", "doctor", "father", "brother",
+               "sister", "big", "little", "young", "old", "the"}
+
+
+def names_character(sentence: str, cand: str, own_words: set[str]) -> bool:
+    """Whether `sentence` refers to the character by the name `cand`.
+
+    A one-word name must not be part of somebody else's longer name, so
+    "John" does not match "John Watson" or "Elton John".
+    """
+    for m in re.finditer(r"(?<!\w)" + re.escape(cand) + r"(?!\w)", sentence):
+        if " " in cand:
+            return True
+        before = re.findall(r"[\w'’.-]+", sentence[:m.start()])
+        after = re.match(r"\s+([\w'’.-]+)", sentence[m.end():])
+        prev = before[-1] if before else ""
+        nxt = after.group(1) if after else ""
+        ok = lambda w: norm(w) in own_words or norm(w).rstrip(".") in ABBREVIATIONS
+        if (prev[:1].isupper() and len(before) > 1 and not ok(prev)
+                and prev.lower() not in TITLE_WORDS and not prev.endswith(".")):
+            continue
+        if nxt[:1].isupper() and not ok(nxt):
+            continue
+        return True
+    return False
+
+
 def find_mentions(character: dict, sentences: list[str],
                   use_actor: bool = False) -> list[str]:
     """Sentences naming the character: full name, then nickname, then parts.
@@ -219,12 +254,12 @@ def find_mentions(character: dict, sentences: list[str],
     written as "Turkish (Jason Statham) ...".
     """
     full, parts = name_candidates(character)
+    own_words = {w for name in full + parts for w in norm(name).split()}
     candidates = full + parts + ([character["actor"]] if use_actor else [])
     for cand in candidates:
         if len(cand) < 3:
             continue
-        pattern = re.compile(r"(?<!\w)" + re.escape(cand) + r"(?!\w)")
-        hits = [s for s in sentences if pattern.search(s)]
+        hits = [s for s in sentences if names_character(s, cand, own_words)]
         if hits:
             return hits
     return []
@@ -331,7 +366,7 @@ def parse_wikiquote(html: str) -> tuple[list[tuple[str, str]], list[str]]:
                     quote = text[len(speaker):].lstrip(": ").strip()
                 else:
                     speaker, quote = heading, text
-                if quote and len(quote) <= MAX_QUOTE_LENGTH:
+                if quote:
                     quotes.append((speaker, quote))
     return quotes, intro
 
@@ -358,8 +393,139 @@ def merge_wikiquote(film: dict, quotes: list[tuple[str, str]]) -> None:
         if len(owners) != 1:
             continue
         owned = owners[0].setdefault("quotes", [])
-        if quote not in owned and len(owned) < MAX_QUOTES:
+        if (quote not in owned and len(owned) < MAX_QUOTES
+                and len(quote) <= MAX_QUOTE_LENGTH):
             owned.append(quote)
+
+
+# --- Hints ----------------------------------------------------------------
+
+MAX_HINTS = 8
+MAX_HINT_LENGTH = 400
+
+# Words in a role name that say what the character is.
+ROLE_WORDS = {
+    "lord": "a lord (aristocrat)", "lady": "a lady (aristocrat)",
+    "sir": "a knight or baronet", "king": "a king", "queen": "a queen",
+    "prince": "a prince", "princess": "a princess", "sultan": "a sultan",
+    "dr": "a doctor", "doctor": "a doctor", "professor": "a professor",
+    "prof": "a professor", "captain": "a captain", "capt": "a captain",
+    "sgt": "a sergeant", "sergeant": "a sergeant", "colonel": "a colonel",
+    "col": "a colonel", "general": "a general", "major": "a major",
+    "lt": "a lieutenant", "lieutenant": "a lieutenant", "admiral": "an admiral",
+    "commander": "a commander", "brigadier": "a brigadier",
+    "inspector": "a police inspector", "constable": "a police constable",
+    "detective": "a detective", "officer": "an officer", "agent": "an agent",
+    "guard": "a guard", "bouncer": "a bouncer", "executive": "an executive",
+    "auctioneer": "an auctioneer", "engineer": "an engineer",
+    "driver": "a driver", "nurse": "a nurse", "priest": "a priest",
+    "imam": "an imam", "judge": "a judge", "soldier": "a soldier",
+    "warden": "a warden", "barman": "a barman", "bartender": "a bartender",
+    "dealer": "a dealer", "boxer": "a boxer", "waiter": "a waiter",
+    "pilot": "a pilot", "mage": "a mage", "elder": "an elder",
+    "blackleg": "a blackleg (enforcer)", "member": "a member of a group",
+    "mrs": "a married woman", "mother": "a mother", "father": "a father",
+    "wife": "a wife", "son": "a son", "daughter": "a daughter",
+    "young": "a younger version or young person", "pikey": "an Irish Traveller",
+    "russian": "a Russian", "taliban": "a Taliban fighter",
+    "manouche": "a Manouche (Romani)", "coach": "a coach",
+    "uncle": "an uncle", "cousin": "a cousin", "boss": "a boss",
+}
+
+
+def article_sentences(soup: BeautifulSoup) -> list[str]:
+    """Every prose sentence of a Wikipedia article (no tables or references)."""
+    body = soup.find("div", class_="mw-parser-output")
+    if body is None:
+        return []
+    sentences = []
+    for node in body.find_all(["p", "li"]):
+        if node.find_parent(["table", "ol"]) or node.find_parent(
+                class_=re.compile(r"navbox|reflist|refbegin|sidebar|catlinks")):
+            continue
+        if node.name == "li" and node.find("li"):
+            continue
+        node = copy.copy(node)
+        for junk in node.find_all(["sup", "style"]):
+            junk.decompose()
+        sentences += to_sentences(node.get_text())
+    return sentences
+
+
+def add_hint(character: dict, source: str, text: str) -> None:
+    text = clean(text)
+    hints = character.setdefault("hints", [])
+    if (not text or len(text) > MAX_HINT_LENGTH or len(hints) >= MAX_HINTS
+            or text in (character["description"], character["plot_introduction"])
+            or any(h["text"] == text for h in hints)):
+        return
+    hints.append({"source": source, "text": text})
+
+
+def name_hints(character: dict) -> None:
+    """What the credited name alone gives away."""
+    name = character["character"]
+    found = []
+    for word in re.findall(r"[^\W\d_]+", name):
+        meaning = ROLE_WORDS.get(word.lower())
+        if meaning and meaning not in found:
+            found.append(meaning)
+    if found:
+        add_hint(character, "Role name", f'Credited as "{name}": ' + ", ".join(found))
+    for nick in character["nicknames"]:
+        add_hint(character, "Role name", f'Goes by the nickname "{nick}"')
+    if character.get("related_to"):
+        add_hint(character, "Role name",
+                 f"Listed under {character['related_to']}, as a version of or "
+                 "companion to that character")
+    if character["uncredited"]:
+        add_hint(character, "Role name", "Uncredited appearance (cameo or bit part)")
+    if character["voice_role"]:
+        add_hint(character, "Role name", "Voice-only role")
+
+
+def actor_hints(character: dict, film: dict, fetcher: Fetcher) -> None:
+    """What the actor's Wikipedia article says about them and this role."""
+    url = character.get("actor_url")
+    if not url or not fetcher.allowed(url):
+        return
+    try:
+        soup = BeautifulSoup(fetcher.get(url), "lxml")
+    except requests.HTTPError:
+        return
+    short = soup.find(class_="shortdescription")
+    if short and clean(short.get_text()):
+        add_hint(character, "Actor's Wikipedia article",
+                 f"Played by {character['actor']}: {clean(short.get_text())}")
+    full, _ = name_candidates(character)
+    count = 0
+    for sentence in article_sentences(soup):
+        if film["title"] not in sentence:
+            continue
+        # Prefer sentences that also name the character; else the film alone.
+        if any(n in sentence for n in full if len(n) >= 3) or count == 0:
+            add_hint(character, "Actor's Wikipedia article", sentence)
+            count += 1
+        if count >= 2:
+            break
+
+
+def collect_hints(film: dict, fetcher: Fetcher, use_actor_pages: bool) -> None:
+    article = film.get("_article_sentences", [])
+    dialogue = film.get("_wikiquote_lines", [])
+    for c in film["characters"]:
+        c["hints"] = []
+        name_hints(c)
+        own_entry = c["actor"] + " as "
+        for sentence in find_mentions(c, [s for s in article
+                                          if own_entry not in s]):
+            add_hint(c, "Wikipedia article", sentence)
+        lines = [f"{speaker}: {quote}" for speaker, quote in dialogue
+                 if quote not in c.get("quotes", [])]
+        for line in find_mentions(c, lines)[:3]:
+            add_hint(c, "Wikiquote dialogue", line)
+        if use_actor_pages and not c["description"]:
+            actor_hints(c, film, fetcher)
 
 
 # --- Combining sources -----------------------------------------------------
@@ -385,6 +551,7 @@ def enrich(film: dict, fetcher: Fetcher) -> dict:
         try:
             quotes, intro = parse_wikiquote(fetcher.get(film["wikiquote_url"]))
             merge_wikiquote(film, quotes)
+            film["_wikiquote_lines"] = quotes
             fallbacks.append(("Wikiquote", intro, False))
         except requests.HTTPError as err:
             print(f"    Wikiquote skipped: {err}", file=sys.stderr)
@@ -411,6 +578,8 @@ def enrich(film: dict, fetcher: Fetcher) -> dict:
         if c["description_source"].startswith("Rotten") \
                 and "Rotten Tomatoes" not in c["sources"]:
             c["sources"].append("Rotten Tomatoes")
+    collect_hints(film, fetcher, use_actor_pages=True)
+    stats["hinted"] = sum(bool(c["hints"]) for c in film["characters"])
     return stats
 
 
@@ -518,7 +687,8 @@ def parse_entry(li: Tag, base_url: str) -> dict | None:
     }
 
 
-def parse_cast(html: str, base_url: str) -> list[dict]:
+def parse_cast(html: str, base_url: str) -> tuple[list[dict], list[str]]:
+    """Return (characters, every prose sentence of the article)."""
     soup = BeautifulSoup(html, "lxml")
     characters: list[dict] = []
     seen: set[int] = set()
@@ -548,7 +718,7 @@ def parse_cast(html: str, base_url: str) -> list[dict]:
         hits = find_mentions(character, sentences)
         character["plot_mentions"] = len(hits)
         character["plot_introduction"] = hits[0] if hits else ""
-    return characters
+    return characters, article_sentences(soup)
 
 
 def write_outputs(films: list[dict], out_dir: Path) -> None:
@@ -559,7 +729,7 @@ def write_outputs(films: list[dict], out_dir: Path) -> None:
 
     columns = ["film", "year", "type", "billing_order", "character", "nicknames",
                "actor", "description", "description_source", "plot_introduction",
-               "plot_mentions", "quotes", "notes", "related_to", "sources", "uncredited",
+               "plot_mentions", "quotes", "hints", "notes", "related_to", "sources", "uncredited",
                "voice_role", "character_url", "actor_url", "film_url"]
     with open(out_dir / "guy_ritchie_characters.csv", "w", newline="",
               encoding="utf-8") as fh:
@@ -571,6 +741,8 @@ def write_outputs(films: list[dict], out_dir: Path) -> None:
                     **{k: c.get(k) for k in columns if k in c},
                     "nicknames": "; ".join(c["nicknames"]),
                     "quotes": " | ".join(c["quotes"]),
+                    "hints": " | ".join(f"[{h['source']}] {h['text']}"
+                                        for h in c["hints"]),
                     "sources": "; ".join(c["sources"]),
                     "film": film["title"], "year": film["year"],
                     "type": film["type"], "film_url": film["url"],
@@ -601,6 +773,8 @@ def write_outputs(films: list[dict], out_dir: Path) -> None:
                 lines.append(f"  - In the plot: {c['plot_introduction']}")
             for quote in c["quotes"]:
                 lines.append(f"  - Quote: “{quote}”")
+            for hint in c["hints"]:
+                lines.append(f"  - Hint ({hint['source']}): {hint['text']}")
             if c["sources"] == ["Rotten Tomatoes"]:
                 lines.append("  - Credit from Rotten Tomatoes only")
             if c["notes"]:
@@ -630,20 +804,25 @@ def main() -> int:
 
     for film in films:
         html = fetcher.get(film["url"])
-        film["characters"] = parse_cast(html, film["url"])
+        film["characters"], film["_article_sentences"] = parse_cast(html, film["url"])
         line = (f"  {film['year'] or 'TBA':>4}  {film['title']}: "
                 f"{len(film['characters'])} from Wikipedia")
         if args.wikipedia_only:
             for c in film["characters"]:
                 c.update(quotes=[], sources=["Wikipedia"], description_source=(
                     "Wikipedia cast list" if c["description"] else ""))
+            collect_hints(film, fetcher, use_actor_pages=False)
         else:
             stats = enrich(film, fetcher)
             line += (f", +{stats['added']} from Rotten Tomatoes, "
                      f"{stats['described']} descriptions filled, "
-                     f"{stats['quoted']} with quotes")
-        print(line)
+                     f"{stats['quoted']} with quotes, "
+                     f"{stats['hinted']} with hints")
+        print(line, flush=True)
 
+    for film in films:  # drop working data
+        for key in [k for k in film if k.startswith("_")]:
+            del film[key]
     write_outputs(films, args.out)
     total = sum(len(f["characters"]) for f in films)
     empty = [f["title"] for f in films if not f["characters"]]
