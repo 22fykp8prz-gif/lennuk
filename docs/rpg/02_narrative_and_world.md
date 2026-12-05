@@ -31,7 +31,6 @@ The fantasy tells you which activities need rules and which do not. List the ver
 | --- | --- | --- | --- |
 | Fast-talking crook | talk, bluff, bargain, run, improvise | Persuasion, reputation, debt, heat from police | Detailed combat, encumbrance |
 | Hard enforcer | threaten, fight, protect, collect | Intimidation, violence and its consequences, loyalty | Long investigations |
-| Insider with a secret | observe, conceal, betray, switch register | Suspicion, cover, relationships | Money in exact pounds |
 | Detective | question, search, deduce | Clues, contradictions, time | Fighting |
 
 If the game spends most of its rules on something outside the fantasy, players will do that thing instead, because rules are where the game pays attention.
@@ -105,8 +104,7 @@ File 01 covers how to turn these into numbers. The narrative job is to make sure
 - **Distance creates deadlines.** If the trophy must be in London by Friday and the Cotswolds are two hours away, every detour costs something.
 - **Chokepoints create encounters.** One bridge, one lane, one club doorman. Put the people the crew is avoiding at the chokepoints.
 - **Home ground gives advantage.** Each group should be strong in its own territory and clumsy in others. Londoners get lost in lanes; farmers get lost in Soho.
-- **Neutral ground matters.** A motorway service station, a racecourse, a greasy spoon. Places where enemies can talk.
-- **Landmarks should be reusable.** Five rich locations visited three times each do more than fifteen visited once. Returning to a place that has changed is how players feel consequence.
+- **Reuse landmarks.** Five rich locations visited three times each do more than fifteen visited once, and cost far less to build. Returning to a place that has changed is how players feel consequence.
 
 ### 2.6 How much lore is enough
 
@@ -119,12 +117,7 @@ Write lore to the depth at which players will touch it, and no deeper until they
 | **Deep** | Secrets that drive the plot | Only what will be discovered in play |
 | **Background** | History nobody asks about | A timeline of ten dates. Stop |
 
-Tests:
-
-1. **The "so what?" test.** Could a player act on this fact? If not, cut or shorten.
-2. **The iceberg rule.** Imply more than you state. One specific detail ("the cup has a dent from the 1953 dinner") suggests a history better than a page of it.
-3. **Lore through use.** Deliver background through objects, arguments and consequences. A character complaining about who used to own the pub teaches more than a codex entry.
-4. **Leave gaps on purpose.** Blank areas are where play adds things. In tabletop, ask the players to fill them ("Who do you owe money to in Hackney?").
+Tests: could a player act on this fact (if not, cut it)? Is it delivered through an object, an argument or a consequence instead of a text dump? One specific detail ("the cup has a dent from the 1953 dinner") implies a history better than a page of it.
 
 ---
 
@@ -200,10 +193,7 @@ Each step needs authored content, so budget for it: five factions with five step
 
 ### 3.5 Common faction mistakes
 
-- **Monoliths.** Every faction should have an internal split: an ambitious deputy, a reluctant heir, a member who is talking to the other side. Splits give the players a way in.
-- **Factions that only react.** If a faction does nothing until attacked, it is scenery.
-- **Symmetry.** Do not give every faction the same structure. One is a family, one a business, one a loose gang, one a single frightening individual.
-- **No face.** Players cannot hate or like an organisation. They hate or like the person who speaks for it.
+Monoliths with no internal split; factions that only react; every faction built to the same pattern; and no face. Players cannot hate or like an organisation, only the person who speaks for it.
 
 ---
 
@@ -261,14 +251,10 @@ Add two more for major NPCs:
 | Quest-giver | Offers missions | Must have a reason to ask *these* people |
 | Gatekeeper | Controls access | Needs a price and a bypass |
 | Informant | Holds knowledge | Decide what they know, what they think they know, and what they will lie about |
-| Merchant / fixer | Supplies gear and services | Tie stock and prices to reputation |
 | Rival | Wants the same thing | Should be competent and occasionally right |
 | Antagonist | Opposes the players | See 4.6 |
 | Ally / companion | Travels or works with the players | See 4.5 |
 | Victim / stake | Someone who can be hurt | Make the player like them first |
-| Mirror | Shows what the PC could become | Often an older version of the PC's role |
-| Wildcard | Unpredictable; breaks plans | Use one, not five |
-| Chorus | Comments on events | Barmaids, cabbies, the old boy at the bar |
 
 ### 4.4 Ensemble casts
 
@@ -308,8 +294,6 @@ For a crew-based game, treat the crew itself as a character with its own sheet: 
 | **They are right about something** | Usually about the player character's flaw |
 | **They escalate** | Each encounter costs more than the last |
 | **More than one** | A caper works best with several antagonists who are also each other's enemies, so the players can set them against one another |
-
-Kinds worth distinguishing: the **opponent** (wants the same prize), the **threat** (wants to hurt you), the **authority** (wants order), and the **betrayer** (was a friend). A story with all four has pressure from every side.
 
 ### 4.7 From prose description to playable character
 
@@ -378,8 +362,6 @@ If threatened: goes quiet, makes a call later. If flattered: laughs.
 If bribed: offended, then names a price. If ignored: tells someone you were here.
 ```
 
-**Worked conversion.** Prose: *"An ageing aristocrat who lets criminals use his estate because he cannot afford the roof."* Archetype: cash-poor landowner. Three changes: make her a dowager, the business a point-to-point racing stable, the pressure a daughter's gambling. Sheet: Lady Agnes Pemberton, 74, conservative Received Pronunciation; function gatekeeper and wildcard; wants the house kept in the family; secret: she arranged the theft herself; approach patience and manners; strengths: unshakeable composure, knows everyone on the bench; weakness: assumes servants are loyal; line she will not cross: will not sell land.
-
 ---
 
 ## 5. Voice
@@ -447,14 +429,11 @@ The third outcome shows the principle: a failure in one world should be a succes
 
 | Hook type | Example | Strength |
 | --- | --- | --- |
-| Greed | "There's ten grand in it." | Simple, weak alone |
 | Debt | "You owe me, and this clears it." | Strong; removes refusal as an easy choice |
 | Threat | "Do this or your brother has an accident." | Strong; use sparingly or players feel pushed |
 | Loyalty | A friend asks | Strong if the friend has been established |
-| Curiosity | A locked room, an odd detail | Good for side content |
 | Opportunity | The players spot it themselves | The best; build situations that invite it |
 | Mistake | They have already done it by accident | Ideal for capers: they stole the wrong van |
-| Revenge | Someone took something from them | Needs set-up |
 
 A hook is strongest when refusing it is also a meaningful choice with its own consequence.
 
@@ -487,16 +466,7 @@ Any node can be visited first. Each has at least three exits.
 
 ### 6.4 Side content
 
-| Type | Purpose | Guideline |
-| --- | --- | --- |
-| **Character missions** | Deepen one companion or NPC | Tie the end to the main story's choices |
-| **Faction jobs** | Build reputation; show how a faction works | Let them conflict with another faction's jobs |
-| **World stories** | Show a corner of the setting | Short; one idea each |
-| **Favours** | Small tasks for NPCs | Pay in favours, not cash |
-| **Opportunities** | Optional risks for gain | Raise heat |
-| **Running gags** | Comic thread through the game | See 7.6 |
-
-Good side content reflects the main theme from another angle. Bad side content is a different game stapled on. A useful test: could this mission's outcome be mentioned in the main story's final act? If so, it belongs.
+Character missions deepen one companion; faction jobs build reputation and should conflict with another faction's jobs; small favours pay in favours, not cash; optional opportunities raise heat; running gags thread through (7.4). Good side content reflects the main theme from another angle. Test: could this mission's outcome be mentioned in the final act? If so, it belongs.
 
 ### 6.5 Fail states
 
@@ -692,18 +662,7 @@ The best collisions are with the player's own other crew, left there an hour of 
 | **Cost** | Each option gives up something | An obvious right answer |
 | **Reminder** | The game later shows the result | The choice is forgotten |
 
-Kinds of choice worth mixing:
-
-| Kind | Example |
-| --- | --- |
-| **Expressive** | How you say it; changes tone and relationships, not plot |
-| **Tactical** | Front door or roof |
-| **Moral** | Give the keeper up to Doyle, or take the blame |
-| **Allegiance** | Which faction's job to take |
-| **Sacrifice** | The money or the friend |
-| **Identity** | Who your character is when it counts |
-
-Expressive choices are cheap to build and add much to the feeling of role-play. Do not treat them as lesser.
+Mix the kinds: expressive (how you say it), tactical, moral, allegiance, sacrifice. Expressive choices change tone and relationships, not plot; they are cheap to build and add much to the feeling of role-play.
 
 ### 8.2 Branching versus state-tracking
 
@@ -731,7 +690,7 @@ If each of *n* binary choices doubles the content, ten choices need 1,024 ending
 | **Modular epilogues** | An ending built from several independent short segments, one per major thread (the "ending slides" method used by *Fallout*) |
 | **Character-borne consequence** | The result is carried by a person's attitude, cheap to write and strongly felt |
 
-Tabletop has no content cost: the GM improvises. The equivalent discipline is to *record* choices and bring them back deliberately.
+Tabletop has no content cost, since the GM improvises; the discipline there is to record choices and bring them back.
 
 ### 8.4 Flags and variables
 
@@ -765,7 +724,7 @@ One cheap acknowledgement soon after a choice and one larger one later is usuall
 
 ### 8.6 Delayed consequences
 
-A consequence that arrives late is stronger, provided the player can trace it. Signal at the time ("Maureen will remember that" in *Telltale* style, or simply a look), and remind when it lands ("You left him in that lock-up. He remembers."). In tabletop, write the choice on an index card and put it on the table until it pays off.
+A consequence that arrives late is stronger, provided the player can trace it. Signal at the time (a look, or an on-screen note in the style of the *Telltale* games) and remind when it lands ("You left him in that lock-up. He remembers.").
 
 ### 8.7 Endings
 
@@ -808,8 +767,6 @@ Barks are short lines NPCs say unprompted. They carry more of a world's flavour 
 | Greeting | Player approaches | "Evening. Not tonight, mate." |
 | Recognition | Reputation threshold | "Oh, it's you. Go on, then." |
 | Reaction to event | World flag | "Shame about the Crown." |
-| Idle | Timer | "Brass monkeys out here." |
-| Warning | Player misbehaves | "Don't." |
 | Overheard pair | Player nearby | Two NPCs discussing a rumour that is also a clue |
 
 Write at least five variants per category per voice, or repetition will break the illusion. Overheard conversations are a good route for clues and gags.
@@ -833,11 +790,9 @@ Default: no roll for what the NPC would do anyway or would never do; roll for th
 - **Keep them short.** A dozen words or fewer on screen.
 - **The line spoken must match the option chosen.** If options are paraphrased, the paraphrase must not mislead.
 - **Three or four options** is the usual maximum that reads well. Add skill-gated extras beyond that.
-- **Always include a way out** and a way to ask for clarification that does not cost anything.
-- **Let silence be an option** where it suits the character.
+- **Always include a way out.**
 - **Show gates.** Displaying a locked option ("[Establishment 4]") tells the player what they could have done and encourages replay; hiding it preserves immersion. Choose one policy and hold it.
 - **Give the NPC the best lines.** The player's lines are functional; character lives in the reply.
-- **Front-load information.** Players skim. Put the fact in the first sentence and the flavour after.
 
 ### 9.5 A worked dialogue node
 
@@ -944,13 +899,10 @@ Vary scene type and intensity. A run of the same kind tires players however good
 | Scene type | Energy | Job |
 | --- | --- | --- |
 | Social | Medium | Information, relationships, comedy |
-| Planning | Low | Anticipation; player ownership |
-| Investigation / legwork | Low to medium | Discovery |
 | Stealth / infiltration | Rising | Tension |
 | Chase | High | Release, chaos |
 | Violence | High, brief | Stakes |
 | Aftermath | Low | Consequence, character |
-| Downtime | Low | Recovery, upgrades, banter |
 
 A dependable pattern is **tension, peak, release**: build with two or three rising scenes, hit a peak, then give a quiet scene before building again. Each peak should be a little higher than the last until the finale.
 
@@ -976,10 +928,8 @@ Comedy is harder in games than in film because the player controls timing. What 
 | **Situation** | Players create it themselves. Set up plans that can go wrong in specific, visible ways |
 | **Character** | Consistent flaws produce reliable laughs: the nephew will always say the wrong thing |
 | **Escalation** | Each attempt to fix the problem makes it worse |
-| **Understatement** | Cheap to write, survives repetition, fits all three dialects in this repository |
 | **Contrast of registers** | A villain using boardroom language; a dowager being blunt (see the dialect reference) |
 | **Player-authored jokes** | Give dialogue options that are funny *and* useful, so the player need not choose between the joke and the outcome |
-| **Reactive barks** | NPC comments on absurd player behaviour |
 | **Failure** | Make failed rolls funny, not just punishing |
 
 What fails: jokes in unskippable repeated text; narration that tells the player something is funny; a "funny" option that is always the worst choice mechanically; characters who know they are comic.
@@ -1023,17 +973,14 @@ Produce these in this order. Keep each short; a document nobody reads does not e
 ```
 1. Pitch: premise, player fantasy, tone dials
 2. Pillars: 3-5 statements every piece of content must serve
-3. The world in one page: place, period, what is different from reality
-4. Districts and regions: one paragraph each, with "what happens here"
-5. Social layers: who, entry requirements, how they treat outsiders
-6. Institutions and factions: summary table; link to sheets
-7. Economy: currencies, what things cost, what people want
-8. Law and danger: who enforces what, what happens when you break it
-9. Daily life: food, transport, money, communication, entertainment
-10. History: ten dates
-11. Style guide: naming rules, spelling, forbidden words, dialect policy
-12. Themes: what the story is about under the plot
-13. Out of bounds: what this game does not include
+3. The world in one page: place, period, what differs from reality
+4. Districts: one paragraph each, with "what happens here"
+5. Social layers, institutions and factions (summary; link to sheets)
+6. Economy: currencies, what things cost, what people want
+7. Law and danger: who enforces what
+8. History: ten dates
+9. Style guide: naming rules, spelling, forbidden words, dialect policy
+10. Themes, and what this game does not include
 ```
 
 ### 11.2 Location sheet
@@ -1051,8 +998,6 @@ HOW IT CHANGES (by time of day; after key events):
 AMBIENT TALK (5 overheard lines):
 LINKS (which nodes or missions it points to):
 ```
-
-Example, condensed: **The Crown, Bow.** Corner pub, brown tiles, a fruit machine nobody plays. Controlled by Maureen; wanted by Doyle. Used by the player crew (home ground), Doyle's men (watching), the sergeant (Thursdays). Back room for private talk; cellar hatch to the alley. Secret: the till is short every week because Maureen is paying someone. Changes: shut and boarded if Doyle's clock reaches step 4 with no intervention.
 
 ### 11.3 Faction and character sheets
 
@@ -1073,16 +1018,7 @@ Recording who says a word and how is what keeps voices consistent across writers
 
 ### 11.5 Timeline
 
-Two parts.
-
-**Backstory (ten dates at most).**
-
-| Year | Event | Why it matters in play |
-| --- | --- | --- |
-| 1953 | The Cup is dented at a hunt dinner | A way to tell real from copy |
-| 1974 | The real Cup is quietly sold; a copy made | The secret the family protects |
-| 1991 | The Stratford job; someone informs | Maureen's secret; Doyle's grudge |
-| Last spring | The family borrows from Doyle through a solicitor | The debt behind everything |
+A backstory table of ten dates at most, each with a note on why it matters in play (for example: "1974, the real Cup is quietly sold and a copy made: the secret the family protects"), and the game calendar.
 
 **Game calendar.** The fixed schedule of the story.
 
@@ -1101,12 +1037,11 @@ Two parts.
 
 Brief practical points. This is not legal advice; for anything commercial, ask someone qualified.
 
-- **Other people's characters.** Characters, names and dialogue from existing films, books and games belong to their owners. The character data in this repository is reference material for studying *types*. Build your own people: name the archetype, then change trade, name, history, want and voice (the "change three things" step in 4.7) until what remains is a pattern anyone could have arrived at. Do not reuse distinctive names, nicknames, catchphrases or plot. The same care applies to an existing game's rules text, even though general game mechanics and ideas are widely treated as free to use (uncertain in detail, and it varies by country).
+- **Other people's characters.** Characters, names and dialogue from existing films, books and games belong to their owners. The character data in this repository is reference material for studying *types*. Build your own people: name the archetype, then change trade, name, history, want and voice (the "change three things" step in 4.7) until what remains is a pattern anyone could have arrived at. Do not reuse distinctive names, nicknames, catchphrases or plot.
 - **Real people.** Do not put real living individuals into the story as characters or write dialogue for them. Composite, invented figures are safer and usually better. Be especially careful with anything that could be read as a factual accusation of crime.
 - **Real places.** Real districts, towns and landmarks give texture and are commonly used. Invent the specific pub, firm, estate and family. Avoid suggesting a real named business or household is criminal.
 - **Communities and dialect.** The three worlds here are real communities. Give each its own intelligence and its own blind spots; do not make one the joke and another the hero. Use the dialect reference's rules on density and spelling so that accent is not mockery. Where a group is outside your experience (Traveller communities, long-settled immigrant communities, rural working families), research beyond stereotypes and, if you can, have someone from that background read it.
 - **Slurs.** Decide a policy (10.5) and apply it knowingly.
-- **Credit.** If a tabletop game uses another system's openly licensed rules, follow that licence's terms.
 
 ---
 
@@ -1179,26 +1114,18 @@ Brief practical points. This is not legal advice; for anything commercial, ask s
 | **Lore dump** | Players skip text; opening is a lecture | Cut to what can be acted on; deliver the rest through objects and arguments |
 | **The world waits** | Nothing happens unless the players cause it | Add faction clocks; advance them every session |
 | **Railroading** | Players' choices are overridden to keep the plot on track | Prepare situations and nodes, not scenes in order |
-| **Aimless sandbox** | Players do not know what to do | Give a debt, a deadline and three visible hooks |
 | **The single clue** | The story stalls on a missed discovery | Three-clue rule; essential clues need no roll |
-| **Quest-dispenser NPCs** | Characters exist only to hand out tasks | Give each a want that the task serves, and an opinion on how it went |
 | **Everyone sounds the same** | Lines are interchangeable | Voice sheets; cover-the-name test |
 | **Villain appears at the end** | No feeling when he does | Meet him in act one on neutral ground |
 | **False choices** | Options lead to the same line | Make options differ in intent; set a flag and read it |
-| **Forgotten choices** | Decisions never come back | State list; one acknowledgement soon, one later |
 | **Branch explosion** | Content cannot be finished | Bottlenecks, state-tracking, modular endings |
 | **Fail equals reload** | Failure stops the story | Fail forward: cost, complication, debt |
 | **Planning paralysis** | An hour of planning, then the plan is useless | Limit legwork; use flashbacks |
 | **Combat is the best answer** | Every problem ends in a fight | Make violence costly in heat and closed doors |
-| **Jokes do not land** | Comedy feels forced | Play it straight; let situation and character do it; keep the menace real |
-| **Tone lurch** | Farce next to atrocity | Check against tone dials; separate comedy from cruelty |
-| **Too many names** | Players cannot follow | Cut or merge; tags and intro cards; cast list on the table |
 | **Coincidence saves the day** | Problems solve themselves | Coincidence may cause trouble, never cure it |
 | **Twist from nowhere** | Reversal feels like cheating | Foreshadow three times |
-| **Urgency without a clock** | "Hurry!" while the player dawdles | Enforce a calendar or drop the claim |
 | **Caricature** | A community is the punchline | Give every group competence and a blind spot; get a reader from that background |
 | **Borrowed characters** | Recognisable copies of film figures | Archetype, then change three things or more |
-| **Protagonist with unchosen opinions** | The hero says things the player did not pick | Decide fixed or blank protagonist and write options to match |
 | **Companions as luggage** | They follow and say nothing | Interjections, banter pairs, a personal goal that conflicts |
 | **Cutscene takes the decision** | The big moment is watched, not played | Move the choice into play |
 | **Journal solves it** | The log tells the player exactly what to do | State goals, not methods |
