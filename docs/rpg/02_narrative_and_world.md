@@ -43,10 +43,8 @@ Tone is easier to hold if written as rules of what the story will and will not d
 | --- | --- | --- | --- |
 | Lethality | Nobody named dies | Anyone can die at any time | Named characters can die, rarely, and it is a turning point |
 | Comedy | Played straight | Farce | Situations are funny; characters do not know they are in a comedy |
-| Realism | Procedure matters | Rule of cool | Plausible enough that cleverness counts |
 | Morality | Clear right and wrong | Everyone is compromised | Everyone is compromised; the code (loyalty, not grassing) is the moral line |
 | Violence shown | Off-screen | Graphic | Short, sudden, mostly aftermath |
-| Sentiment | None | Open | Rare and earned; usually about family |
 
 State these to the team (video game) or the players (tabletop) at the start. Most tone failures come from one person working to a different dial setting.
 
@@ -86,7 +84,7 @@ Each row is a locked door with a particular key. Missions become interesting whe
 
 ### 2.4 Economy: more than money
 
-Give the world at least three currencies, so that problems cannot all be solved by cash.
+Give the world at least three currencies, so that problems cannot all be solved by cash. In an upper-class or rural setting add standing and local trust, gained slowly and lost in one scene.
 
 | Currency | Gained by | Spent on | Lost by |
 | --- | --- | --- | --- |
@@ -94,8 +92,6 @@ Give the world at least three currencies, so that problems cannot all be solved 
 | Favours | Doing someone a turn | Calling in help once | Refusing when asked |
 | Reputation ("your name") | Keeping your word, visible success | Being taken seriously; credit | Grassing, public failure |
 | Heat | Loud crimes, witnesses | Nothing; it is a cost | Lying low, paying off, a fall guy |
-| Standing (upper world) | Introductions, correct behaviour | Invitations, benefit of the doubt | A scene, a scandal, wrong shoes |
-| Local trust (country) | Time, work, respect for the land | Being told things | Arrogance, damage, noise |
 
 File 01 covers how to turn these into numbers. The narrative job is to make sure each one has a face: a person who grants it and a person who takes it away.
 
@@ -129,18 +125,18 @@ A faction is a group that wants something, has means to get it, and will act whe
 
 ### 3.2 The faction sheet
 
-| Field | Meaning | Example: the Doyle firm | Example: the Pemberton family |
-| --- | --- | --- | --- |
-| **Name and face** | The group and the one person who speaks for it | Old-school East End firm; Mr Doyle | County family; Sir Hugo Pemberton |
-| **Wants** | A concrete goal, achievable and blockable | The Cup, to settle a debt owed *to* them | The insurance money, and the Cup back quietly |
-| **Fears** | What would ruin them | A grass; a war with the younger crews | Scandal; the bank calling the loan |
-| **Assets** | People, places, money, secrets | Six men, a scrapyard, a bent sergeant | A name, a solicitor, a gamekeeper, a London club |
-| **Weakness** | Where they are exposed | Doyle's nephew is a liability | They are broke and everyone locally knows |
-| **Method** | How they usually act | Polite visit, then a second visit | Letters, lunches, somebody's cousin |
-| **Territory** | Where they are strong | Bow, the lock-ups, one boxing gym | The estate, the hunt, the magistrates' bench |
-| **Relationships** | Stance to each other faction | Despise the street crew; pay the sergeant | Use the firm through an intermediary; fear the press |
-| **Clock** | Their plan in 4 to 6 steps | See 3.4 | See 3.4 |
-| **What they want from the players** | Why they would hire, use or hunt them | A deniable errand | Discretion, and a scapegoat |
+| Field | Meaning | Example: the Doyle firm |
+| --- | --- | --- |
+| **Name and face** | The group and the one person who speaks for it | Old-school East End firm; Mr Doyle |
+| **Wants** | A concrete goal, achievable and blockable | The Cup, to settle a debt owed *to* them |
+| **Fears** | What would ruin them | A grass; a war with the younger crews |
+| **Assets** | People, places, money, secrets | Six men, a scrapyard, a bent sergeant |
+| **Weakness** | Where they are exposed | Doyle's nephew is a liability |
+| **Method** | How they usually act | Polite visit, then a second visit |
+| **Territory** | Where they are strong | Bow, the lock-ups, one boxing gym |
+| **Relationships** | Stance to each other faction | Despise the street crew; pay the sergeant |
+| **Clock** | Their plan in 4 to 6 steps | See 3.4 |
+| **What they want from the players** | Why they would hire, use or hunt them | A deniable errand |
 
 Three to six factions is enough for a long campaign. Fewer than three gives a two-sided fight with no room to manoeuvre; more than six and nobody can remember who wants what.
 
@@ -209,7 +205,7 @@ Monoliths with no internal split; factions that only react; every faction built 
 | Arc | Emerges from play | Planned, but must bend to player action |
 | Risk | Being over-written so the player has nothing to add | Being under-written so they are furniture |
 
-In a video game with a fixed protagonist (for example Geralt in *The Witcher*), the PC is partly authored and the player chooses within a personality. With a blank-slate protagonist (for example *Skyrim*), the player supplies everything and the world must supply the character through how it reacts. Decide early which you are making; mixing the two produces a hero who talks with opinions the player never chose.
+With a fixed protagonist (Geralt in *The Witcher*), the player chooses within an authored personality. With a blank slate (*Skyrim*), the world must supply character through how it reacts. Decide early; mixing the two gives a hero with opinions the player never chose.
 
 ### 4.2 Designing a player character or pre-made protagonist
 
@@ -223,7 +219,7 @@ A playable character needs five things, whether the player invents them or picks
 | **Flaw** | What reliably gets them into trouble? | Cannot walk away from a bet |
 | **Edge** | What can they do that nobody else can? | Knows every doorman in the West End |
 
-For groups, add **bonds between player characters**: each PC states one debt, one grudge or one secret involving another PC. This gives the crew a history before the first scene.
+For a crew, add one bond between each pair: a debt, a grudge or a shared secret, so the group has a history before the first scene.
 
 ### 4.3 NPC design: want, leverage, secret, voice, function
 
@@ -254,7 +250,6 @@ Add two more for major NPCs:
 | Rival | Wants the same thing | Should be competent and occasionally right |
 | Antagonist | Opposes the players | See 4.6 |
 | Ally / companion | Travels or works with the players | See 4.5 |
-| Victim / stake | Someone who can be hurt | Make the player like them first |
 
 ### 4.4 Ensemble casts
 
@@ -262,9 +257,8 @@ A caper needs many characters who are told apart instantly. Techniques:
 
 1. **One strong external tag each.** A nickname, a physical habit, an object, a catchphrase tag. (Nickname patterns are in `docs/dialect/03_east_end_style_and_voices.md`.)
 2. **Contrast in pairs.** Introduce characters two at a time and make them opposites: talker and silent one, planner and panicker, old and young.
-3. **Distinct wants.** Two characters who want the same thing for the same reason are one character.
-4. **Distinct voices.** No two share a tag, tempo or swearing habit (see section 5).
-5. **Budget attention.** A video game can carry a large cast because the interface reminds the player who people are (name plates, journal, portraits). A tabletop group manages about seven recurring NPCs comfortably (uncertain; it varies).
+3. **Distinct voices.** No two share a tag, tempo or swearing habit (see section 5).
+4. **Budget attention.** A video game can carry a large cast because the interface reminds the player who people are (name plates, journal, portraits). A tabletop group manages about seven recurring NPCs comfortably (uncertain; it varies).
 
 ### 4.5 Companions and crews
 
@@ -291,8 +285,6 @@ For a crew-based game, treat the crew itself as a character with its own sheet: 
 | **They act** | Give them a clock (3.4). They should win small victories on screen |
 | **They are met early** | An antagonist first seen at the end is a stranger. Arrange a meeting where violence is impossible: a funeral, a restaurant, a magistrates' court |
 | **They have a code** | Rules they keep make them predictable enough to plan against and frightening when they break them |
-| **They are right about something** | Usually about the player character's flaw |
-| **They escalate** | Each encounter costs more than the last |
 | **More than one** | A caper works best with several antagonists who are also each other's enemies, so the players can set them against one another |
 
 ### 4.7 From prose description to playable character
@@ -370,10 +362,7 @@ If bribed: offended, then names a price. If ignored: tells someone you were here
 
 A player should be able to tell who is speaking with the name covered. The method is in `docs/dialect/06_comparison_and_craft.md` (the voice sheet, section 5.1, and the ten axes for separating characters, section 5.3). In brief:
 
-- Choose a variety and a density from 1 to 5 from the dialect files (East End 01 to 03, Queen's English 04, Cotswold 05).
-- Fix three sound cues, three grammar cues, one tag, five pet words, and a list of words the character never says.
-- Decide tempo, humour type and swearing habit.
-- Decide what changes under pressure, and how the character speaks to mother, police, boss and rival.
+In brief: choose a variety and a density from 1 to 5 from the dialect files (East End 01 to 03, Queen's English 04, Cotswold 05); fix three sound cues, three grammar cues, one tag, five pet words and a never-says list; decide tempo, humour and swearing; and decide what changes under pressure.
 
 For games, add three practical fields:
 
@@ -394,9 +383,7 @@ In a story that crosses classes, how you speak is a tool and a risk. That can be
 | **Passing** | Pretending to belong. Each exchange risks a slip | A suspicion meter that fills on wrong choices | A roll per scene; failure adds suspicion |
 | **Code-switching cost** | Using another world's speech in front of your own costs standing | Companion approval drops | "Putting on airs" loses crew respect |
 | **Shibboleths** | Specific words open or close doors (the dialect files list many: U and non-U words, rhyming slang status, field-sport terms) | A choice between two words where one is the tell | The GM asks "what do you call it?" |
-| **Translation** | Some characters cannot understand others; a go-between is needed | A companion unlocks dialogue with a faction | A crew member with the skill must be present |
 | **Reputation by ear** | NPCs judge you in the first sentence | Opening line sets a disposition modifier | First-impression roll modified by register |
-| **Slang as lock** | Criminal talk hides meaning from outsiders and police | Eavesdropping yields less without the skill | Players may speak in code in front of NPCs |
 
 Example of a shibboleth beat. The crew's talker is posing as a dealer in sporting silver at a hunt ball. A dowager asks where he hunts. The player picks a reply:
 
@@ -431,7 +418,6 @@ The third outcome shows the principle: a failure in one world should be a succes
 | --- | --- | --- |
 | Debt | "You owe me, and this clears it." | Strong; removes refusal as an easy choice |
 | Threat | "Do this or your brother has an accident." | Strong; use sparingly or players feel pushed |
-| Loyalty | A friend asks | Strong if the friend has been established |
 | Opportunity | The players spot it themselves | The best; build situations that invite it |
 | Mistake | They have already done it by accident | Ideal for capers: they stole the wrong van |
 
@@ -470,18 +456,7 @@ Character missions deepen one companion; faction jobs build reputation and shoul
 
 ### 6.5 Fail states
 
-Failure should move the story somewhere new. Options, from mild to severe:
-
-| Failure result | Example |
-| --- | --- |
-| **Success at a cost** | You get the Cup, but the keeper saw your face |
-| **Partial success** | You get the Cup's lid |
-| **Complication** | The Cup is now in the back of someone else's car |
-| **Lost opportunity** | That route is closed; another opens |
-| **Escalation** | A faction clock jumps two steps |
-| **Capture** | A new mission: get out, or get someone out |
-| **Debt** | Someone rescues you, and now you owe them |
-| **Death or game over** | Use rarely; in tabletop, offer the player a choice of a lasting cost instead |
+Failure should move the story somewhere new. From mild to severe: success at a cost (you get the Cup, but the keeper saw your face); partial success; a complication (the Cup is now in someone else's car); a lost opportunity that opens another; escalation (a faction clock jumps); capture, which becomes a new mission; debt to a rescuer; and, rarely, death or game over.
 
 This approach is often called "fail forward". In a video game it means designing quests with more than one "completed" state instead of a reload screen. *Disco Elysium* is a well-known example of a game where failed checks produce content as interesting as successes.
 
@@ -615,14 +590,7 @@ This is the shape of many British crime comedies: several groups, each with a pa
 
 **d) Collision.** Groups cross paths by chance. Coincidence that *causes* trouble is welcome; coincidence that *solves* problems feels cheap. *Implementation:* every location is used by at least two groups, and each crew's position is stored when the player switches away. When the active crew enters a location, check who else is there:
 
-| Roll or rule | Who else is here |
-| --- | --- |
-| 1 | Nobody, but signs someone was |
-| 2 | Someone following the active crew |
-| 3 | A group after the same thing, arriving now |
-| 4 | A group here for another reason, who recognise someone |
-| 5 | The police, about something else entirely |
-| 6 | Two other groups, already arguing |
+Typical results: signs someone was here; someone following; a rival arriving now; a group here for another reason who recognise someone; the police, about something else; two other groups already arguing.
 
 The best collisions are with the player's own other crew, left there an hour of play ago.
 
@@ -686,7 +654,6 @@ If each of *n* binary choices doubles the content, ten choices need 1,024 ending
 | **Parallel paths** | Different routes to the same next scene, with different states carried |
 | **Variation inside shared scenes** | One scene; lines swap according to flags |
 | **Delayed consequence** | The choice is acknowledged much later, once |
-| **Local consequence** | The result plays out fully inside one mission |
 | **Modular epilogues** | An ending built from several independent short segments, one per major thread (the "ending slides" method used by *Fallout*) |
 | **Character-borne consequence** | The result is carried by a person's attitude, cheap to write and strongly felt |
 
@@ -717,7 +684,6 @@ Reactivity is how much the game acknowledges what the player did. It is always l
 | **Line swap** | A few lines in a scene | Maureen greets you coldly | Many |
 | **Scene variant** | An alternative version of a scene | The meeting is in the pub, or in a car park if the pub burned | Some |
 | **Mission variant** | A mission plays differently | With the keeper as ally you get inside help | A few |
-| **Exclusive content** | Content only one path sees | An entire job for Doyle | Rarely |
 | **World change** | A location or faction is altered for good | The Crown under new ownership | Once or twice |
 
 One cheap acknowledgement soon after a choice and one larger one later is usually enough for a choice to feel real.
@@ -728,19 +694,13 @@ A consequence that arrives late is stronger, provided the player can trace it. S
 
 ### 8.7 Endings
 
-| Model | Description | Note |
-| --- | --- | --- |
-| **Single ending, varied route** | One conclusion, coloured by state | Cheapest; risks "nothing mattered" |
-| **Final choice** | The ending is picked at the end | Clear, but earlier choices feel irrelevant |
-| **Accumulated** | The ending is computed from many earlier states | Feels earned; must be signposted |
-| **Modular** | Several threads each resolve independently | Good value; suits ensemble stories |
-| **Open** | The story stops; the world continues | Suits sandboxes and campaigns |
+Models: a single ending coloured by state (cheapest; risks "nothing mattered"); a final choice (clear, but earlier choices feel irrelevant); an ending computed from accumulated state (feels earned; must be signposted); modular endings where each thread resolves independently; and an open ending for sandboxes.
 
 For a caper, a modular ending fits best: who has the object, who is alive, who is in prison, who got paid, and one short coda per surviving faction.
 
 ---
 
-## 9. Dialogue systems
+## 9. Dialogue and story delivery
 
 ### 9.1 Structures for video games
 
@@ -753,8 +713,6 @@ For a caper, a modular ending fits best: who has the object, who is alive, who i
 | **Skill-gated options** | Extra choices appear or succeed according to character abilities | Makes the build matter in talk | Needs many variants | *Fallout: New Vegas*, *Disco Elysium* |
 | **Timed choices** | A countdown; silence is an answer | Tension; natural rhythm | Stressful; hard for slower readers | *Telltale* games, *Alpha Protocol* |
 | **Disposition meter** | A value per NPC raised or lowered by what is said | Simple model of rapport | Players game the number | *Oblivion*, many others |
-| **Stance or approach** | Choose an approach (charm, threaten, reason) and the game resolves it | Works with few written lines | Less authored voice | *Alpha Protocol*; many tabletop-derived games |
-| **Systemic conversation** | Talk as a mini-game with moves and resources | Makes persuasion as deep as combat | Abstract; hard to write for | *Griftlands*; debate sections in *Deus Ex: Human Revolution* |
 
 Most games combine several: a tree for key scenes, a hub for information, skill gates throughout, barks for the street.
 
@@ -845,7 +803,6 @@ The tabletop version is the same content as GM notes: her want, what she knows, 
 | **Walk-and-talk** | Movement | Exposition without stopping play | Lines cut off if the player runs ahead |
 | **Barks and overheard talk** | Full | Constant, cheap, reactive | Repetition |
 | **Environment and objects** | Full | Discovery; no words needed | Easily missed |
-| **Mechanics** | Full | The player *does* the theme (owing money you must repay each week) | Hardest to design |
 
 Guidelines: put decisions in play, not in cutscenes; never take control away at the moment the player most wants to act; keep cutscenes short and skippable with the outcome still recorded; deliver comedy timing through cuts and name cards, and menace through play.
 
@@ -868,7 +825,6 @@ Rules: every staged detail should support a revelation on the list (7.2); three 
 | **Quest log** | Current objectives | State the goal, not the method, or you remove the puzzle |
 | **Journal** | What has happened, in a character's voice | The cheapest place for narrator personality and unreliable narration |
 | **Codex** | Background on people, places, slang | Optional reading only; nothing essential lives here |
-| **Dossiers** | What is known about each person | Update as secrets are learned; shows the player their progress |
 | **Object tracker** | Where the prize is believed to be | Central to a caper (7.4) |
 
 A slang glossary that fills in as the player hears terms is a good fit for a dialect-heavy game.
@@ -932,7 +888,7 @@ Comedy is harder in games than in film because the player controls timing. What 
 | **Player-authored jokes** | Give dialogue options that are funny *and* useful, so the player need not choose between the joke and the outcome |
 | **Failure** | Make failed rolls funny, not just punishing |
 
-What fails: jokes in unskippable repeated text; narration that tells the player something is funny; a "funny" option that is always the worst choice mechanically; characters who know they are comic.
+What fails: jokes in unskippable repeated text, a "funny" option that is always the worst choice, and characters who know they are comic.
 
 Menace makes the jokes land; without it the tone becomes weightless. At a table the players supply most of the comedy, and the GM supplies the straight-faced danger.
 
@@ -940,8 +896,8 @@ Menace makes the jokes land; without it the tone becomes weightless. At a table 
 
 - **Decide the cost of violence.** In a caper, violence should be quick, risky and loud: it raises heat, closes social routes, and brings the wrong attention. If fighting is the easiest solution, the game becomes a brawler.
 - **Aftermath over action.** Showing the result (a bandaged hand, an empty chair) is often more effective and keeps the tone controllable.
-- **Keep comedy and cruelty apart.** Comic violence happens to people who are, in the moment, comic. Do not play the suffering of a sympathetic character for laughs.
-- **Give the players a line.** State what the game will not depict. For tabletop, use an agreed safety practice: a session-zero conversation about limits ("lines and veils" is the common term: things that will not appear, and things that happen off-screen), and a simple way for anyone to stop a scene. These tools are standard and cost nothing.
+- **Keep comedy and cruelty apart.** Do not play the suffering of a sympathetic character for laughs.
+- **State the limits.** Write down what the game will not depict. For tabletop, agree limits in a first-session conversation ("lines and veils" is the common term) and give anyone a simple way to stop a scene.
 - **Slurs and prejudice.** A crime setting contains characters who use ugly language. Decide whether the game voices it, softens it or leaves it implied, and tell the table or the team. The dialect reference marks such terms with ⚠.
 - **Consequences for the player's own cruelty.** If the player can threaten Maureen's son, the world should react as a real community would.
 
@@ -1052,23 +1008,19 @@ Brief practical points. This is not legal advice; for anything commercial, ask s
 **Foundations**
 - [ ] Premise, player fantasy and tone each written in one sentence
 - [ ] Tone dials set and shared
-- [ ] Core verbs listed; each has rules and rewards
 
 **World**
 - [ ] Bounded place with three to six distinct areas
 - [ ] Social layers defined with entry requirements
 - [ ] At least three currencies, each with a face
-- [ ] Every location used by at least two groups
 
 **Factions**
 - [ ] Three to six factions, each with a face, want, fear, weakness and internal split
 - [ ] Relationship map with at least one secret and one unstable tie
 - [ ] A clock for each faction
-- [ ] Players start tied to two factions
 
 **Characters**
 - [ ] Every named NPC has function, want, leverage, secret, voice
-- [ ] No two characters share a want, a tag or a voice
 - [ ] Antagonists act, are met early, and oppose each other
 - [ ] Player characters have role, drive, tie, flaw, edge, and bonds to each other
 - [ ] Voice sheet filled for every speaking character
@@ -1077,10 +1029,8 @@ Brief practical points. This is not legal advice; for anything commercial, ask s
 **Missions**
 - [ ] Each has two hooks, a concrete objective and at least three approaches
 - [ ] Each has a complication and defined outcomes for failure
-- [ ] Node map: every node has three ways out
 
 **Plot**
-- [ ] Point of no return, midpoint reversal, low point, finale identified
 - [ ] Revelation list with three clues per secret
 - [ ] The object's location is tracked and moves often
 - [ ] A public, fixed-time event for the convergence
@@ -1089,12 +1039,10 @@ Brief practical points. This is not legal advice; for anything commercial, ask s
 **Choice**
 - [ ] State list written; every flag read at least twice
 - [ ] Each major choice has one immediate and one delayed acknowledgement
-- [ ] Ending model chosen
 
 **Dialogue**
 - [ ] Systems chosen; gate-display policy decided
 - [ ] Bark sets written per voice
-- [ ] Every conversation has an exit and no dead ends
 
 **Delivery (video game)**
 - [ ] Each quest has stages, more than one end, and no dead states
@@ -1113,18 +1061,11 @@ Brief practical points. This is not legal advice; for anything commercial, ask s
 | --- | --- | --- |
 | **Lore dump** | Players skip text; opening is a lecture | Cut to what can be acted on; deliver the rest through objects and arguments |
 | **The world waits** | Nothing happens unless the players cause it | Add faction clocks; advance them every session |
-| **Railroading** | Players' choices are overridden to keep the plot on track | Prepare situations and nodes, not scenes in order |
 | **The single clue** | The story stalls on a missed discovery | Three-clue rule; essential clues need no roll |
 | **Everyone sounds the same** | Lines are interchangeable | Voice sheets; cover-the-name test |
 | **Villain appears at the end** | No feeling when he does | Meet him in act one on neutral ground |
 | **False choices** | Options lead to the same line | Make options differ in intent; set a flag and read it |
 | **Branch explosion** | Content cannot be finished | Bottlenecks, state-tracking, modular endings |
-| **Fail equals reload** | Failure stops the story | Fail forward: cost, complication, debt |
-| **Planning paralysis** | An hour of planning, then the plan is useless | Limit legwork; use flashbacks |
-| **Combat is the best answer** | Every problem ends in a fight | Make violence costly in heat and closed doors |
-| **Coincidence saves the day** | Problems solve themselves | Coincidence may cause trouble, never cure it |
-| **Twist from nowhere** | Reversal feels like cheating | Foreshadow three times |
-| **Caricature** | A community is the punchline | Give every group competence and a blind spot; get a reader from that background |
 | **Borrowed characters** | Recognisable copies of film figures | Archetype, then change three things or more |
 | **Companions as luggage** | They follow and say nothing | Interjections, banter pairs, a personal goal that conflicts |
 | **Cutscene takes the decision** | The big moment is watched, not played | Move the choice into play |
@@ -1140,4 +1081,3 @@ Named from memory and not checked in the writing; details may be imperfect.
 - Video-game narrative: Emily Short's writing on interactive narrative and conversation models; Sam Kabo Ashwell's essay on standard patterns in choice-based games (branch and bottleneck and related shapes); Chris Crawford, *Chris Crawford on Interactive Storytelling*; talks from the Game Developers Conference narrative track.
 - Tabletop sources of the techniques: Justin Alexander ("Don't Prep Plots", "The Three Clue Rule", node-based scenario design); *Apocalypse World* (fronts, leverage); *Blades in the Dark* (clocks, flashbacks, crews); *Stars Without Number* (faction turns); the *GUMSHOE* system (investigation); *Burning Wheel* (social conflict); Robin D. Laws, *Hamlet's Hit Points* (pacing).
 - Games worth studying for the techniques named above: *Disco Elysium*, *Fallout: New Vegas*, *The Witcher 2* and *3*, *Mass Effect*, *Baldur's Gate 3*, *Alpha Protocol*, *Grand Theft Auto V*, *Persona 5*, *Pathologic*.
-- In this repository: `docs/dialect/` for voice; `data/guy_ritchie_characters.json` for archetype study only.
