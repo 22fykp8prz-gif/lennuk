@@ -1,0 +1,442 @@
+{
+  "job": "A Matched Pair",
+  "system": "d6 pool, read the highest (docs/rpg/05_worked_example_crime_caper.md)",
+  "meanwhile_ticks": 3,
+  "characters": {
+    "denny": {
+      "playbook": "fixer",
+      "stats": {
+        "bottle": 1,
+        "front": 2,
+        "nous": 3,
+        "graft": 1,
+        "muscle": 0,
+        "legs": 0
+      },
+      "tongues": {
+        "street": 2,
+        "drawing_room": 1,
+        "country": 0
+      }
+    },
+    "minty": {
+      "playbook": "toff",
+      "stats": {
+        "bottle": 2,
+        "front": 3,
+        "nous": 1,
+        "graft": 0,
+        "muscle": 0,
+        "legs": 1
+      },
+      "tongues": {
+        "street": 0,
+        "drawing_room": 3,
+        "country": 0
+      }
+    },
+    "col": {
+      "playbook": "keeper",
+      "stats": {
+        "bottle": 2,
+        "front": 0,
+        "nous": 2,
+        "graft": 1,
+        "muscle": 1,
+        "legs": 1
+      },
+      "tongues": {
+        "street": 0,
+        "drawing_room": 0,
+        "country": 3
+      }
+    },
+    "solo_talker": {
+      "playbook": "face",
+      "stats": {
+        "bottle": 1,
+        "front": 3,
+        "nous": 2,
+        "graft": 0,
+        "muscle": 0,
+        "legs": 1
+      },
+      "tongues": {
+        "street": 2,
+        "drawing_room": 1,
+        "country": 0
+      }
+    },
+    "solo_sneak": {
+      "playbook": "kid",
+      "stats": {
+        "bottle": 1,
+        "front": 0,
+        "nous": 2,
+        "graft": 1,
+        "muscle": 0,
+        "legs": 3
+      },
+      "tongues": {
+        "street": 2,
+        "drawing_room": 0,
+        "country": 1
+      }
+    },
+    "solo_muscle": {
+      "playbook": "muscle",
+      "stats": {
+        "bottle": 3,
+        "front": 1,
+        "nous": 0,
+        "graft": 0,
+        "muscle": 3,
+        "legs": 0
+      },
+      "tongues": {
+        "street": 3,
+        "drawing_room": 0,
+        "country": 0
+      }
+    },
+    "solo_generalist": {
+      "playbook": "old_hand",
+      "stats": {
+        "bottle": 2,
+        "front": 1,
+        "nous": 2,
+        "graft": 1,
+        "muscle": 1,
+        "legs": 0
+      },
+      "tongues": {
+        "street": 1,
+        "drawing_room": 1,
+        "country": 1
+      }
+    }
+  },
+  "crews": {
+    "sample_crew": [
+      "denny",
+      "minty",
+      "col"
+    ],
+    "balanced_crew": [
+      "solo_talker",
+      "solo_sneak",
+      "solo_muscle"
+    ],
+    "talker_alone": [
+      "solo_talker"
+    ],
+    "sneak_alone": [
+      "solo_sneak"
+    ],
+    "muscle_alone": [
+      "solo_muscle"
+    ],
+    "generalist_alone": [
+      "solo_generalist"
+    ]
+  },
+  "routes": {
+    "blag": [
+      "pub_ask",
+      "invite_blag",
+      "lunch_read",
+      "lunch_cover",
+      "gunroom_lock",
+      "wagon_talk",
+      "yard_talk",
+      "getaway_drive"
+    ],
+    "creep": [
+      "pub_listen",
+      "grounds_creep",
+      "house_creep",
+      "gunroom_lock",
+      "wagon_shadow",
+      "yard_slip",
+      "yard_nerve",
+      "getaway_foot"
+    ],
+    "steam_in": [
+      "pub_lean",
+      "gate_force",
+      "house_staff",
+      "gunroom_force",
+      "wagon_lean",
+      "yard_fight",
+      "yard_nerve",
+      "getaway_drive"
+    ],
+    "switch": [
+      "fence_haggle",
+      "replica_make",
+      "invite_blag",
+      "gunroom_swap",
+      "wagon_read",
+      "yard_slip",
+      "getaway_drive"
+    ]
+  },
+  "checks": [
+    {
+      "id": "pub_ask",
+      "scene": "Village pub",
+      "room": "country",
+      "stat": "front",
+      "level": "medium",
+      "speech": true,
+      "critical": false,
+      "on_wrong": "remembered"
+    },
+    {
+      "id": "pub_listen",
+      "scene": "Village pub",
+      "room": "country",
+      "stat": "nous",
+      "level": "easy",
+      "speech": false,
+      "critical": false,
+      "on_wrong": "nothing learned"
+    },
+    {
+      "id": "pub_lean",
+      "scene": "Village pub",
+      "room": "country",
+      "stat": "muscle",
+      "level": "medium",
+      "speech": true,
+      "critical": false,
+      "on_wrong": "heat"
+    },
+    {
+      "id": "invite_blag",
+      "scene": "Getting onto the shoot",
+      "room": "drawing_room",
+      "stat": "front",
+      "level": "hard",
+      "speech": true,
+      "critical": true,
+      "on_wrong": "watched all day"
+    },
+    {
+      "id": "grounds_creep",
+      "scene": "Getting onto the shoot",
+      "room": "none",
+      "stat": "legs",
+      "level": "medium",
+      "speech": false,
+      "critical": true,
+      "on_wrong": "dogs"
+    },
+    {
+      "id": "gate_force",
+      "scene": "Getting onto the shoot",
+      "room": "none",
+      "stat": "muscle",
+      "level": "medium",
+      "speech": false,
+      "critical": true,
+      "on_wrong": "heat"
+    },
+    {
+      "id": "replica_make",
+      "scene": "Preparation",
+      "room": "street",
+      "stat": "graft",
+      "level": "medium",
+      "speech": false,
+      "critical": true,
+      "on_wrong": "debt"
+    },
+    {
+      "id": "house_creep",
+      "scene": "The house",
+      "room": "none",
+      "stat": "legs",
+      "level": "hard",
+      "speech": false,
+      "critical": true,
+      "on_wrong": "seen by staff"
+    },
+    {
+      "id": "lunch_read",
+      "scene": "Shoot lunch",
+      "room": "drawing_room",
+      "stat": "nous",
+      "level": "medium",
+      "speech": false,
+      "critical": false,
+      "on_wrong": "miss the fake caterers"
+    },
+    {
+      "id": "lunch_cover",
+      "scene": "Shoot lunch",
+      "room": "drawing_room",
+      "stat": "bottle",
+      "level": "hard",
+      "speech": true,
+      "critical": true,
+      "on_wrong": "cover blown"
+    },
+    {
+      "id": "gunroom_lock",
+      "scene": "Gun room",
+      "room": "none",
+      "stat": "graft",
+      "level": "medium",
+      "speech": false,
+      "critical": true,
+      "on_wrong": "broken pick, loose end"
+    },
+    {
+      "id": "gunroom_force",
+      "scene": "Gun room",
+      "room": "none",
+      "stat": "muscle",
+      "level": "medium",
+      "speech": false,
+      "critical": true,
+      "on_wrong": "alarm"
+    },
+    {
+      "id": "gunroom_swap",
+      "scene": "Gun room",
+      "room": "none",
+      "stat": "graft",
+      "level": "hard",
+      "speech": false,
+      "critical": true,
+      "on_wrong": "caught with two cases"
+    },
+    {
+      "id": "wagon_talk",
+      "scene": "Beaters' wagon",
+      "room": "country",
+      "stat": "front",
+      "level": "hard",
+      "speech": true,
+      "critical": true,
+      "on_wrong": "the lads bolt"
+    },
+    {
+      "id": "wagon_shadow",
+      "scene": "Beaters' wagon",
+      "room": "country",
+      "stat": "legs",
+      "level": "medium",
+      "speech": false,
+      "critical": true,
+      "on_wrong": "lost them"
+    },
+    {
+      "id": "wagon_lean",
+      "scene": "Beaters' wagon",
+      "room": "country",
+      "stat": "muscle",
+      "level": "medium",
+      "speech": true,
+      "critical": true,
+      "on_wrong": "harm, and the keeper is called"
+    },
+    {
+      "id": "yard_talk",
+      "scene": "The collision",
+      "room": "drawing_room",
+      "stat": "front",
+      "level": "hard",
+      "speech": true,
+      "critical": true,
+      "on_wrong": "everyone turns on you"
+    },
+    {
+      "id": "yard_slip",
+      "scene": "The collision",
+      "room": "none",
+      "stat": "legs",
+      "level": "hard",
+      "speech": false,
+      "critical": true,
+      "on_wrong": "hounds"
+    },
+    {
+      "id": "yard_fight",
+      "scene": "The collision",
+      "room": "none",
+      "stat": "muscle",
+      "level": "very_hard",
+      "speech": false,
+      "critical": true,
+      "on_wrong": "hospital"
+    },
+    {
+      "id": "getaway_drive",
+      "scene": "Getaway",
+      "room": "none",
+      "stat": "graft",
+      "level": "medium",
+      "speech": false,
+      "critical": true,
+      "on_wrong": "the tractor"
+    },
+    {
+      "id": "getaway_foot",
+      "scene": "Getaway",
+      "room": "none",
+      "stat": "legs",
+      "level": "medium",
+      "speech": false,
+      "critical": true,
+      "on_wrong": "a long wet night"
+    },
+    {
+      "id": "house_staff",
+      "scene": "The house",
+      "room": "drawing_room",
+      "stat": "bottle",
+      "level": "hard",
+      "speech": true,
+      "critical": true,
+      "on_wrong": "the housekeeper rings the police"
+    },
+    {
+      "id": "wagon_read",
+      "scene": "Beaters' wagon",
+      "room": "country",
+      "stat": "nous",
+      "level": "medium",
+      "speech": false,
+      "critical": false,
+      "on_wrong": "wrong lad followed"
+    },
+    {
+      "id": "yard_nerve",
+      "scene": "The collision",
+      "room": "none",
+      "stat": "bottle",
+      "level": "medium",
+      "speech": false,
+      "critical": false,
+      "on_wrong": "you flinch; the case is dropped"
+    },
+    {
+      "id": "fence_haggle",
+      "scene": "Preparation",
+      "room": "street",
+      "stat": "nous",
+      "level": "medium",
+      "speech": true,
+      "critical": false,
+      "on_wrong": "overpay; a debt"
+    }
+  ],
+  "route_heat": {
+    "blag": 1,
+    "creep": 1,
+    "steam_in": 4,
+    "switch": 0
+  }
+}

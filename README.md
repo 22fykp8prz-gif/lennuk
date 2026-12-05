@@ -59,3 +59,10 @@ RPGs as the main subject. `docs/rpg/00_index.md` is the way in: core
 mechanics, narrative and world design, building a tabletop RPG, building a
 computer RPG, video-game subgenres and systems, and a worked example of an
 original London crime-caper RPG.
+
+`tools/check_audit.py` audits the check levels of a mission and simulates
+crews through each approach:
+
+```
+python tools/check_audit.py docs/rpg/examples/matched_pair_checks_tuned.json
+```

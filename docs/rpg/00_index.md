@@ -16,6 +16,7 @@ cheap way to prototype, and as a build track of its own.
 | [`06_video_game_rpg_genres_and_systems.md`](06_video_game_rpg_genres_and_systems.md) | Where the computer RPG came from; 21 subgenres compared; choosing one; a menu of about 45 systems with cost and dependencies; the minimum viable RPG; players and pacing; platforms; monetisation; glossary |
 | [`07_video_game_rpg_systems_in_depth.md`](07_video_game_rpg_systems_in_depth.md) | Implementation-depth design for the main video-game RPG systems: stat pipelines, skill checks, combat modes and damage formulas, stealth and crime, dialogue, quests, reputation, inventory and loot, economy, progression curves, world structure, companions, saves, difficulty and tooling |
 | [`08_check_levels_and_strategy.md`](08_check_levels_and_strategy.md) | Check levels: the difficulty ladder, odds for each level in five dice systems, how to set and audit levels, modifiers, kinds of check, outcomes, what to show the player. Strategy: builds, party, approach, resources, information, risk, tactics, the opposition, dominant strategies, teaching strategy |
+| [`09_applying_check_levels_and_strategy.md`](09_applying_check_levels_and_strategy.md) | How to apply file 08: checks written as data, a runnable audit and simulation tool (`tools/check_audit.py`), a first pass on the sample job with the problems it found, a tuned second pass, a rule problem the audit exposed, and a per-mission checklist |
 
 ## Suggested reading order
 
@@ -35,6 +36,7 @@ cheap way to prototype, and as a build track of its own.
 | Choose between turn-based, real-time and action combat | 01 section 6; 06 section 2; 07 |
 | See dice and percentage odds | 01 section 2; 08 section 1.4 |
 | Set how hard a check is | 08 Part 1 |
+| Check a mission's levels and routes with a tool | 09 |
 | Give players real strategic choices | 08 Part 2 |
 | Decide how characters grow | 01 section 4; 07 |
 | Design a skill tree, loot table or XP curve | 01 sections 4 and 8; 07 |
@@ -61,7 +63,8 @@ cheap way to prototype, and as a build track of its own.
 
 - **Written from general knowledge**, not looked up. Nothing was checked
   against the games, books or licences named.
-- **Reliable:** the probability tables in files 01, 05 and 08 were calculated by
+- **Reliable:** the results in file 09 are the output of `tools/check_audit.py`
+  on the files in `examples/`. The probability tables in files 01, 05 and 08 were calculated by
   script. The Python and JSON samples in files 04 and 05 were checked to
   parse; the one in 05 was also run.
 - **Verify before relying on:** every licence term, engine pricing tier, store
