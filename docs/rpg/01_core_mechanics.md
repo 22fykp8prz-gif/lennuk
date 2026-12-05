@@ -1,15 +1,19 @@
 # Core mechanics of a role-playing game
 
-The mechanical anatomy of an RPG, for tabletop and computer games alike: how
-actions are resolved, what a character is made of, how characters grow, and the
-systems that surround them. Each section gives the options, the numbers behind
-them, and what each choice does to play.
+The mechanical anatomy of an RPG: how actions are resolved, what a character is
+made of, how characters grow, and the systems that surround them. Computer RPGs
+are the main case; tabletop games are covered as the source of most of the ideas.
+
+**Video games first.** Each section opens with how the mechanic works when a
+computer runs it, then gives the wider range of options, most of which began
+at the table. Where a table of options mixes both, the note says which suits
+a screen.
 
 **How to read this file.** Mechanics are described in my own words. Published
 games are named only as well-known examples of a technique; no rules text is
 reproduced. The probability tables were calculated for this file and can be
 relied on. Statements about what a particular published game does are from
-general knowledge and marked *(from memory)* where the detail matters. Examples
+general knowledge; treat details marked *(from memory)* as unverified. Examples
 are invented and themed to a London crime caper, to sit alongside the character
 data and dialect reference in this repository.
 
@@ -47,6 +51,13 @@ Every RPG repeats one small cycle. Get this right before anything else.
 4. **The world changes, and so may the character.** The dog is busy; the kebab
    is gone; a neighbour's light comes on.
 5. **Back to step 1** with a new situation.
+
+In a computer RPG the machine does steps 1, 3 and 4, many times a second, and
+can only offer the actions someone built: a verb with no button does not
+exist. At a table a referee does them and can rule on anything. So a computer
+game needs fewer, deeper systems that combine in ways the designers did not
+script (fire spreads, guards hear noise, shopkeepers remember theft), while a
+tabletop game can lean on judgement.
 
 The quality of an RPG is mostly the quality of step 4. If the outcome of an
 action does not change the next situation, the player learns that choices do
@@ -121,7 +132,75 @@ Every resolution mechanic has the same five parts.
 nothing happens"), or success is certain, or nothing is at stake, do not
 resolve; narrate. Each roll should be able to change the situation.
 
-### 2.2 Single die, roll over: the d20
+### 2.2 Resolution on a computer
+
+A computer RPG answers three questions before it picks any dice.
+
+**1. Whose skill decides: the player's or the character's?**
+
+| Mode | What decides a hit | Role of statistics |
+| --- | --- | --- |
+| **Turn-based** | A hidden or shown roll against the character's numbers | Everything |
+| **Real time with pause** | Rolls on a timer; the player sets orders | Nearly everything |
+| **Action** | The player's aim and timing; the hit box either connects or not | Size of the effect: damage, stamina cost, cooldown |
+| **Hybrid** | Player aims, then a roll or spread cone adjusts | Shared; easy to get wrong |
+
+A visible hit that the dice then call a miss is the classic complaint about
+early first-person RPGs. If the player aims, let aim decide whether, and
+statistics decide how much.
+
+**2. Is the roll shown or hidden?**
+
+| Choice | Effect | Example *(from memory)* |
+| --- | --- | --- |
+| **Shown dice** | Drama, a tabletop feel, clear blame on luck; slower | *Baldur's Gate 3* animates the d20 |
+| **Shown percentage** | Informed decisions; invites complaint when 95% misses | *XCOM*, *Fallout*'s targeting mode, *Disco Elysium* (2d6 under the hood) |
+| **Hidden roll, visible result** | Fast; the player learns by feel | Most action RPGs' critical hits |
+| **Fully hidden** | The world seems to react naturally; players cannot plan | Background detection and persuasion checks |
+
+Show the odds wherever the player is choosing between risks. Keep a combat log
+or tooltip so a curious player can see how a number was reached.
+
+**3. Should the randomness be honest?**
+
+People judge luck badly: a 90% shot that misses twice feels like a bug.
+Computers can quietly correct for it, which dice cannot.
+
+| Technique | How it works |
+| --- | --- |
+| **Streak protection** | Each miss raises the next chance a little; each hit resets it. Sometimes called pseudo-random distribution; *Dota 2* uses it for some effects *(from memory)* |
+| **Averaged rolls** | Roll twice and average, so high chances succeed more often than stated and low ones less. Associated with *Fire Emblem* *(from memory)* |
+| **Hidden help** | Lower difficulties add unseen bonuses after misses. Reported of *XCOM 2* *(from memory)* |
+| **Pity timer** | A rare drop becomes certain after enough failures |
+| **Shuffled bag** | Outcomes are drawn from a fixed set without replacement, so results cannot cluster |
+| **Fixed seed** | The roll is decided in advance, so reloading gives the same result |
+
+**What the machine makes possible.** Fractions and percentages nobody would
+track by hand; damage per second; cooldowns in tenths of a second; dozens of
+stacking modifiers; per-enemy threat tables; distance, light and noise
+measured continuously; statistics that rise by use. The risk is opacity:
+every hidden number needs somewhere in the interface where it can be read.
+
+**Save-scumming and fail-forward.** If a player can reload, any failed roll
+they dislike will be rerolled, and the game becomes a patience test. Options:
+
+| Approach | How |
+| --- | --- |
+| **Make failure worth keeping** | A failed check opens a different scene, line or route of equal interest. *Disco Elysium* is the usual example |
+| **Fix the seed** | Reloading repeats the result; the player must change approach |
+| **Decide early** | Roll when the area loads, not when the chest is opened |
+| **Restrict saving** | Single autosave, checkpoints, or an optional "honour" mode |
+| **Retry at a cost** | Failed checks can be retried only after raising the skill or spending a resource |
+| **Remove the roll** | Use thresholds: skill 5 opens the lock, skill 4 does not |
+
+The best defence is the first. A player who is curious about what failure
+looks like does not reload.
+
+The dice systems below come from tabletop play; computer RPGs use them
+directly (licensed games), disguise them as percentages, or replace them with
+player skill. The maths is the same wherever it runs.
+
+### 2.4 Single die, roll over: the d20
 
 Roll one twenty-sided die, add a bonus, meet or beat a target number.
 Popularised by *Dungeons & Dragons*.
@@ -146,7 +225,7 @@ natural 1 always fails and a natural 20 always succeeds.
 **Good for:** heroic games, fast arithmetic, easy tuning. **Weak at:** making
 skill feel reliable; a +3 expert still fails often.
 
-### 2.3 Single die, roll under: percentile (d100)
+### 2.4 Single die, roll under: percentile (d100)
 
 Skills are percentages; roll two ten-sided dice as tens and units and get equal
 to or under the skill. Popularised by *RuneQuest* and *Call of Cthulhu*.
@@ -160,7 +239,7 @@ to or under the skill. Popularised by *RuneQuest* and *Call of Cthulhu*.
 **Good for:** transparency, gritty and investigative games, skill-use
 advancement. **Weak at:** long skill lists and fiddly modifiers.
 
-### 2.4 Two dice added: 2d6
+### 2.5 Two dice added: 2d6
 
 Adding dice makes a triangle: middle results are common, extremes rare.
 
@@ -197,7 +276,7 @@ success.
 Notice the middle band stays near 40% across the whole range. That is the
 point: most rolls produce a complication, which keeps the story moving.
 
-### 2.5 Three dice added: 3d6
+### 2.6 Three dice added: 3d6
 
 A true bell curve. Used roll-under by *GURPS* and roll-over in several others.
 
@@ -217,7 +296,7 @@ never fails. Experts are reliable, and a −4 penalty is crushing for an average
 character but survivable for a master. **Good for:** realism and competence.
 **Weak at:** drama from wild swings.
 
-### 2.6 Fudge dice
+### 2.7 Fudge dice
 
 Four dice each showing plus, minus or blank, summed to a result from −4 to +4
 and added to a skill rating. Used by *Fate*.
@@ -229,7 +308,7 @@ and added to a skill rating. Used by *Fate*.
 The dice barely move the result; the skill rating dominates. Such systems
 normally add a spendable currency so players can push a roll when it matters.
 
-### 2.7 Dice pools: count successes
+### 2.8 Dice pools: count successes
 
 Roll a handful of dice equal to attribute plus skill; each die that meets a
 threshold is a success. Popularised by *Shadowrun* and the *World of Darkness*
@@ -257,7 +336,7 @@ Ten-sided dice, success on 8 or more (30% per die): at least one success with
 - Players enjoy rolling a fistful of dice. Probabilities are hard to see at
   the table.
 
-### 2.8 Dice pools: keep the highest
+### 2.9 Dice pools: keep the highest
 
 Roll a pool of six-sided dice and read only the best die: 1 to 3 fails, 4 or 5
 succeeds with a consequence, 6 succeeds cleanly, two or more sixes is a
@@ -277,7 +356,7 @@ Outright failure vanishes quickly, but trouble stays common. That suits
 competent rogues whose plans always snag. There is no target number; difficulty
 is expressed by how bad the consequence is and how much the success achieves.
 
-### 2.9 Step dice
+### 2.10 Step dice
 
 The size of the die is the rating: a weak skill rolls a four-sided die, a
 strong one a twelve-sided die. Popularised by *Savage Worlds* and the *Cortex*
@@ -295,7 +374,7 @@ Improvement is tangible (a new die in the hand) but there are only five steps,
 so progress is coarse. The spare-die column shows how a "hero die" flattens the
 gap between novice and expert.
 
-### 2.10 Opposed rolls
+### 2.11 Opposed rolls
 
 Both sides roll and the higher total wins. On a d20 each:
 
@@ -310,7 +389,7 @@ Two dice double the randomness: a +5 expert still loses one contest in four.
 If skill should count, have only one side roll against the other's fixed score
 (score = 10 + bonus is the usual conversion). Always state who wins ties.
 
-### 2.11 Advantage and disadvantage
+### 2.12 Advantage and disadvantage
 
 Roll twice and take the better (or worse) result. Popularised by the fifth
 edition of *Dungeons & Dragons*.
@@ -328,14 +407,14 @@ extremes. It replaces a pile of small modifiers with one question ("is this
 going your way or not?"), does not stack, and never makes the impossible
 possible. The average of the better of two d20s is 13.8, against 10.5.
 
-### 2.12 Exploding dice
+### 2.13 Exploding dice
 
 When a die shows its maximum, roll it again and add. An exploding six-sided
 die averages 4.2 instead of 3.5; an exploding ten-sided die 6.1 instead of 5.5.
 The average barely moves, but the ceiling disappears, so a bottle over the head
 can occasionally fell a heavyweight. Use it when rare shocks suit the tone.
 
-### 2.13 Cards
+### 2.14 Cards
 
 A deck is a randomiser with memory.
 
@@ -350,7 +429,7 @@ A deck is a randomiser with memory.
 A card game in the fiction (three-card brag, poker) can be played with the same
 deck that resolves actions, which suits a gambling-heavy setting.
 
-### 2.14 Diceless and bidding systems
+### 2.15 Diceless and bidding systems
 
 | Method | How it works | Known from |
 | --- | --- | --- |
@@ -363,7 +442,7 @@ deck that resolves actions, which suits a gambling-heavy setting.
 These suit games about nerve and management, and computer games where the
 player's own aim or timing supplies the uncertainty.
 
-### 2.15 Degrees of success
+### 2.16 Degrees of success
 
 A plain pass or fail wastes information. Options, from least to most detailed:
 
@@ -389,7 +468,7 @@ it goes wrong (position) and how much is gained if it goes right (effect).
 *Blades in the Dark* makes this explicit. It lets one roll cover very different
 gambles without changing the dice.
 
-### 2.16 Choosing a system
+### 2.17 Choosing a system
 
 | You want | Consider |
 | --- | --- |
