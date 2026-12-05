@@ -15,13 +15,14 @@ cheap way to prototype, and as a build track of its own.
 | [`05_worked_example_crime_caper.md`](05_worked_example_crime_caper.md) | One small original design that applies everything: a London crime-caper RPG with stats, three speech "Tongues", a dice roll with odds, nerve, debts, flashbacks, converging crews, a sample job, sample characters, the digital mapping and a build order |
 | [`06_video_game_rpg_genres_and_systems.md`](06_video_game_rpg_genres_and_systems.md) | Where the computer RPG came from; 21 subgenres compared; choosing one; a menu of about 45 systems with cost and dependencies; the minimum viable RPG; players and pacing; platforms; monetisation; glossary |
 | [`07_video_game_rpg_systems_in_depth.md`](07_video_game_rpg_systems_in_depth.md) | Implementation-depth design for the main video-game RPG systems: stat pipelines, skill checks, combat modes and damage formulas, stealth and crime, dialogue, quests, reputation, inventory and loot, economy, progression curves, world structure, companions, saves, difficulty and tooling |
+| [`08_check_levels_and_strategy.md`](08_check_levels_and_strategy.md) | Check levels: the difficulty ladder, odds for each level in five dice systems, how to set and audit levels, modifiers, kinds of check, outcomes, what to show the player. Strategy: builds, party, approach, resources, information, risk, tactics, the opposition, dominant strategies, teaching strategy |
 
 ## Suggested reading order
 
 | If you are | Read |
 | --- | --- |
 | Starting from nothing | 06 sections 2 to 6 to pick a kind of game, then 04 sections 1 and 2 to pick a size, then 05 to see a whole design at once |
-| Designing the rules | 01, then 07 for the systems you have chosen |
+| Designing the rules | 01, then 08 for check levels and strategy, then 07 for the systems you have chosen |
 | Writing the story and cast | 02, with `docs/dialect/` for voices |
 | About to build | 04 sections 3 to 6, then 07 as each system comes up |
 | Wanting to test ideas before coding | 05 as a model, 03 sections 4 and 9 for how to run a paper prototype |
@@ -32,7 +33,9 @@ cheap way to prototype, and as a build track of its own.
 | You want to | Go to |
 | --- | --- |
 | Choose between turn-based, real-time and action combat | 01 section 6; 06 section 2; 07 |
-| See dice and percentage odds | 01 section 2 |
+| See dice and percentage odds | 01 section 2; 08 section 1.4 |
+| Set how hard a check is | 08 Part 1 |
+| Give players real strategic choices | 08 Part 2 |
 | Decide how characters grow | 01 section 4; 07 |
 | Design a skill tree, loot table or XP curve | 01 sections 4 and 8; 07 |
 | Design a quest and track its state | 02 section 6; 07 |
@@ -58,7 +61,7 @@ cheap way to prototype, and as a build track of its own.
 
 - **Written from general knowledge**, not looked up. Nothing was checked
   against the games, books or licences named.
-- **Reliable:** the probability tables in files 01 and 05 were calculated by
+- **Reliable:** the probability tables in files 01, 05 and 08 were calculated by
   script. The Python and JSON samples in files 04 and 05 were checked to
   parse; the one in 05 was also run.
 - **Verify before relying on:** every licence term, engine pricing tier, store
