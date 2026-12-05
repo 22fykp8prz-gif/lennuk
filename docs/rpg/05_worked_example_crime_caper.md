@@ -4,6 +4,13 @@ A complete small design that applies files 01 to 04 to one game, so the
 abstract mechanics can be seen fitting together. It is a starting skeleton to
 change, not a finished game, and it has not been playtested.
 
+**How to read it for a video game.** The rules are written the way you would
+play them on paper, because a paper prototype is the cheapest way to find out
+whether a video-game RPG's systems are fun before any code exists. Sections 4
+to 10 are the systems; section 14 maps each one to its digital form with a
+data sketch and code; section 15 is the order to build in. File 07 has the
+implementation detail for each system.
+
 Working title: **A Bit of Business**. Everything here is original: the
 characters, places and jobs are invented. The film characters in
 `data/guy_ritchie_characters.json` belong to their owners; use that data to
