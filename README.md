@@ -51,3 +51,11 @@ upper-class usage) and Cotswold countryside speech around Chipping Norton.
   covering sounds, grammar, vocabulary, style, speech acts, character voice
   sheets, sample scenes and a side-by-side comparison.
 - `docs/dialect_register.md` is the short single-file edition.
+
+## RPG design reference
+
+How role-playing games are put together and how to build one, with video-game
+RPGs as the main subject. `docs/rpg/00_index.md` is the way in: core
+mechanics, narrative and world design, building a tabletop RPG, building a
+computer RPG, video-game subgenres and systems, and a worked example of an
+original London crime-caper RPG.
