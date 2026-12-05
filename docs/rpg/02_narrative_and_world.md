@@ -1,11 +1,11 @@
 # Narrative and world: building story, characters and setting for an RPG
 
 How the story side of a role-playing game is designed and wired to play: premise, setting, factions, characters, voice, missions, plot shapes, choice, dialogue and pacing.
-It applies to both tabletop and video-game RPGs, with templates for the documents you need to produce.
+Video-game RPGs are the main case, with the tabletop equivalent noted after each technique, and templates for the documents you need to produce.
 
 **How to read this file.** Rules and dice are in file 01, building a tabletop game in 03, building a computer game in 04, and a full worked example in 05. This file stays on the narrative layer. Examples are invented and themed to an original London crime caper that crosses three worlds: the East End, the establishment, and the Cotswold countryside. The running example is small: a solid-gold racing trophy, **the Pemberton Cup**, goes missing from a manor house, and several groups want it for different reasons. Well-known games are named only as examples of a technique. Points I am unsure of are marked "(uncertain)".
 
-**Two words used throughout.** *Tabletop* means a game run by a person (the game master, GM) for players at a table. *Video game* means a game run by software. Most narrative principles are shared; where they differ, the text says so.
+**Video game first.** Each technique is described as it is built in a computer RPG: quest states, flags, dialogue trees, barks, companion systems. The tabletop version (a game run by a person, the game master or GM, for players at a table) follows in a line or two, because many of these techniques were invented at the table and are easiest to prototype there.
 
 ---
 
@@ -49,7 +49,7 @@ Tone is easier to hold if written as rules of what the story will and will not d
 | Violence shown | Off-screen | Graphic | Short, sudden, mostly aftermath |
 | Sentiment | None | Open | Rare and earned; usually about family |
 
-State these to the players (tabletop) or the team (video game) at the start. Most tone failures come from one person working to a different dial setting.
+State these to the team (video game) or the players (tabletop) at the start. Most tone failures come from one person working to a different dial setting.
 
 ---
 
@@ -162,20 +162,29 @@ Draw the factions in a circle and label every line between them with a verb: *ow
 
 ### 3.4 Making the world move: clocks, fronts and faction turns
 
-Three widely used techniques do the same job, which is to advance threats on a schedule so the world does not wait for the players.
+A world feels alive when the player returns to find that things happened without them. In a computer RPG this is built as **world-state changes on a trigger**:
 
-| Technique | Where it comes from | How it works |
+| Trigger | What changes | Example |
 | --- | --- | --- |
-| **Progress clock** | Popularised by *Blades in the Dark* and earlier by *Apocalypse World* | A circle divided into segments. Events fill segments. When full, the thing happens |
-| **Front** | *Apocalypse World*, *Dungeon World* | A threat with a list of "grim portents": steps that occur in order if nobody intervenes, ending in a stated doom |
-| **Faction turn** | Sandbox games such as *Stars Without Number* | Between sessions each faction takes one action from a short list (attack, expand, recruit, hide) and results are recorded |
+| Main-quest stage reached | Locations, NPC positions and barks swap to a new set | *The Witcher 3* and *Fallout: New Vegas* change towns after key quests |
+| In-game calendar | Events fire on a date whether or not the player attends | *Persona* and *Pathologic* run on a calendar |
+| Counter threshold | A faction's "progress" value passes a step | Territory changes hands; prices rise |
+| Player absence | Time away from an area advances its state | A shop is shut when you come back |
 
-A simple combined method:
+The design behind the trigger comes from tabletop, where three techniques do the same job:
 
-1. Give each faction a clock of 4 to 6 steps toward its goal.
-2. After each mission or session, advance every faction the players did *not* deal with by one step.
-3. Advance a faction two steps if the players helped it; set it back if they hurt it.
-4. Show the result in the world: a news item, a changed location, a rumour, a visit.
+| Technique | Source | How it works |
+| --- | --- | --- |
+| **Progress clock** | *Apocalypse World*, popularised by *Blades in the Dark* | A circle of segments; events fill them; when full, the thing happens |
+| **Front** | *Apocalypse World*, *Dungeon World* | A threat with ordered "grim portents" that occur if nobody intervenes |
+| **Faction turn** | Sandbox games such as *Stars Without Number* | Between sessions each faction takes one action and results are recorded |
+
+A simple method for either medium:
+
+1. Give each faction a clock of 4 to 6 steps toward its goal, stored as one integer.
+2. After each main mission (or tabletop session), advance every faction the player did *not* deal with by one step.
+3. Advance a faction two steps if the player helped it; set it back if they hurt it.
+4. At each step, swap in visible changes: a news item, a changed location, new barks, a visit.
 
 Example clock for the Doyle firm:
 
@@ -187,7 +196,7 @@ Example clock for the Doyle firm:
 | 4 | He sends men to the Cotswolds | A London car is seen in the village; the keeper mentions it |
 | 5 | He takes the Cup, or takes someone hostage for it | A phone call with a time and a place |
 
-In a video game the same idea is implemented as world-state changes triggered by quest completion or by an in-game calendar. The principle is identical: the player should come back to find that things happened without them.
+Each step needs authored content, so budget for it: five factions with five steps is twenty-five small world changes.
 
 ### 3.5 Common faction mistakes
 
@@ -269,18 +278,11 @@ A caper needs many characters who are told apart instantly. Techniques:
 2. **Contrast in pairs.** Introduce characters two at a time and make them opposites: talker and silent one, planner and panicker, old and young.
 3. **Distinct wants.** Two characters who want the same thing for the same reason are one character.
 4. **Distinct voices.** No two share a tag, tempo or swearing habit (see section 5).
-5. **A cast grid.** Lay out the cast against the axes that matter and look for empty and crowded cells.
-
-| | Calm | Volatile |
-| --- | --- | --- |
-| **Clever** | The fixer | The con artist |
-| **Not clever** | The enforcer | The nephew |
-
-6. **Budget attention.** As a rough guide (uncertain; it varies by group), a tabletop group tracks about seven recurring NPCs comfortably and perhaps fifteen with a cast list on the table. A video game can carry more because the interface reminds the player who people are.
+5. **Budget attention.** A video game can carry a large cast because the interface reminds the player who people are (name plates, journal, portraits). A tabletop group manages about seven recurring NPCs comfortably (uncertain; it varies).
 
 ### 4.5 Companions and crews
 
-Companions are NPCs who stay with the player. They are the main delivery route for character writing in most computer RPGs (*Baldur's Gate 3*, *Mass Effect*, *Dragon Age*) and appear in tabletop as hirelings, contacts or crew.
+Companions are NPCs who stay with the player. They are the main delivery route for character writing in most computer RPGs (*Baldur's Gate 3*, *Mass Effect*, *Dragon Age*).
 
 | Design question | Options |
 | --- | --- |
@@ -291,7 +293,9 @@ Companions are NPCs who stay with the player. They are the main delivery route f
 | Can they leave, betray or die? | Decide in advance, and let the player see it coming |
 | How do they talk to each other? | Banter pairs: write short exchanges for every pair, triggered by place or event |
 
-For a crew-based game, treat the crew itself as a character with its own sheet: a name, a reputation, a base, a shared resource pool and a weakness. *Blades in the Dark* does this formally for tabletop.
+Implementation needs, per companion: an approval variable, a list of interjection triggers, banter lines per pairing, a personal quest, and combat or utility abilities. This is one of the most expensive features in a computer RPG; three deep companions beat eight thin ones.
+
+For a crew-based game, treat the crew itself as a character with its own sheet: a name, a reputation, a base, a shared resource pool and a weakness (*Blades in the Dark* does this formally for tabletop).
 
 ### 4.6 Antagonists
 
@@ -394,22 +398,23 @@ For games, add three practical fields:
 | Field | Why |
 | --- | --- |
 | **Bark set** | Ten to twenty short lines for repeated situations (greeting, refusing, spotting the player, being hit). Repetition exposes a weak voice quickly |
-| **Length limit** | Maximum words per line. On-screen text boxes and a GM's breath both run out |
-| **Read-aloud test** | A GM must be able to perform it; a voice actor must be able to say it. Heavy respelling fails both |
+| **Length limit** | Maximum words per line, set by the text box and the voice budget |
+| **Read-aloud test** | A voice actor (or a GM) must be able to say it. Heavy respelling fails |
+| **Subtitle legibility** | Dialect spelling must read at subtitle speed; keep to the three cues |
 
 ### 5.2 Register as a game mechanic
 
 In a story that crosses classes, how you speak is a tool and a risk. That can be modelled.
 
-| Mechanic | How it works | Tabletop | Video game |
+| Mechanic | How it works | Video game | Tabletop |
 | --- | --- | --- | --- |
-| **Register skill** | A rating in each social code (Street, Establishment, Country). Speaking in the right code gives a bonus; the wrong one, a penalty | Three skills or one skill with specialities | Dialogue options tagged [Street], [Posh], [Country], gated by skill |
-| **Passing** | Pretending to belong. Each exchange risks a slip | A roll per scene; failure adds suspicion | A suspicion meter that fills on wrong choices |
-| **Code-switching cost** | Using another world's speech in front of your own costs standing | "Putting on airs" loses crew respect | Companion approval drops |
-| **Shibboleths** | Specific words open or close doors (the dialect files list many: U and non-U words, rhyming slang status, field-sport terms) | The GM asks "what do you call it?" | A choice between two words where one is the tell |
-| **Translation** | Some characters cannot understand others; a go-between is needed | A crew member with the skill must be present | A companion unlocks dialogue with a faction |
-| **Reputation by ear** | NPCs judge you in the first sentence | First-impression roll modified by register | Opening line sets a disposition modifier |
-| **Slang as lock** | Criminal talk hides meaning from outsiders and police | Players may speak in code in front of NPCs | Eavesdropping yields less without the skill |
+| **Register skill** | A rating in each social code (Street, Establishment, Country). Speaking in the right code gives a bonus; the wrong one, a penalty | Dialogue options tagged [Street], [Posh], [Country], gated by skill | Three skills or one skill with specialities |
+| **Passing** | Pretending to belong. Each exchange risks a slip | A suspicion meter that fills on wrong choices | A roll per scene; failure adds suspicion |
+| **Code-switching cost** | Using another world's speech in front of your own costs standing | Companion approval drops | "Putting on airs" loses crew respect |
+| **Shibboleths** | Specific words open or close doors (the dialect files list many: U and non-U words, rhyming slang status, field-sport terms) | A choice between two words where one is the tell | The GM asks "what do you call it?" |
+| **Translation** | Some characters cannot understand others; a go-between is needed | A companion unlocks dialogue with a faction | A crew member with the skill must be present |
+| **Reputation by ear** | NPCs judge you in the first sentence | Opening line sets a disposition modifier | First-impression roll modified by register |
+| **Slang as lock** | Criminal talk hides meaning from outsiders and police | Eavesdropping yields less without the skill | Players may speak in code in front of NPCs |
 
 Example of a shibboleth beat. The crew's talker is posing as a dealer in sporting silver at a hunt ball. A dowager asks where he hunts. The player picks a reply:
 
@@ -465,7 +470,7 @@ A hook is strongest when refusing it is also a meaningful choice with its own co
 | **Nodal / situational** | A set of locations, people and clues linked many ways; no fixed order | Mysteries, heists, tabletop play | Needs robust prep; the designer cannot script scenes |
 | **Timed / calendar** | Events occur on a schedule whether or not the player attends | Tension, replay | Players may miss content; needs clear signalling |
 
-**Situations, not plots.** The most durable advice for tabletop, widely repeated in GM-advice writing (associated with Justin Alexander's "Don't prep plots, prep situations"), is to prepare who wants what, where things are and what will happen if nobody interferes, and to leave the route to the players. The nodal structure is the practical form: each node (a place, person or event) contains several pointers to other nodes, so there is always somewhere to go next.
+**Situations, not plots.** Prepare who wants what, where things are and what happens if nobody interferes, and leave the route to the player. This is standard tabletop advice (associated with Justin Alexander) and it is also how the most reactive computer RPG quests are built: a place, some people with wants, several entry points, and state that records what the player did. The nodal structure is the practical form: each node (a place, person or event) points to several others, so there is always somewhere to go next.
 
 Example node map for the Pemberton Cup:
 
@@ -535,38 +540,46 @@ LINKS (which missions or nodes this points to):
 TONE NOTE (what the comedy is; where the menace is):
 ```
 
+### 6.7 Quest state in a computer RPG
+
+A quest is stored as a small state machine. Design it on paper before it goes into an engine (file 04 covers tools).
+
+| Element | Meaning | Example |
+| --- | --- | --- |
+| **Stages** | Numbered steps; one is current | 10 offered, 20 accepted, 30 inside the manor, 40 has the Cup, 50 escaped |
+| **Objectives** | What the journal shows for each stage | "Find a way into the ball" |
+| **Optional objectives** | Extra tasks that change the result | "Do not be recognised" |
+| **Conditions** | What moves the quest on | Item in inventory; NPC spoken to; area entered |
+| **Fail and alternate ends** | More than one terminal stage | 90 success, 91 success at cost, 95 lost the Cup, 99 abandoned |
+| **Flags set** | What the rest of the game will read | `keeper_saw_face`, `cup_location` |
+| **Journal text** | One entry per stage, in the narrator's voice | Written last, once the stages are fixed |
+
+Rules: the player must be able to reach an end stage from every state (no dead quests); killing or losing any NPC must have a defined result; out-of-order actions (finding the Cup before being asked) must be handled, usually by letting the quest start at a later stage. Tabletop needs none of this machinery, only the mission template above.
+
 ---
 
 ## 7. Plot architectures
 
-### 7.1 Three-act
+### 7.1 Three-act, episodic and sandbox
 
-| Act | Share | Job | In a game |
+| Shape | How it works | In a computer RPG | At a table |
 | --- | --- | --- | --- |
-| One | About a quarter | Establish world, want and problem; end on a commitment | Tutorial, first job, the event that locks the players in |
-| Two | About a half | Rising complications; a midpoint reversal; end at the lowest point | The bulk of missions; alliances shift; the plan fails |
-| Three | About a quarter | Final plan, confrontation, resolution | Finale mission; consequences paid out |
+| **Three-act** | Set-up and commitment (a quarter); rising complication with a midpoint reversal and a low point (a half); final plan and resolution (a quarter) | Act one is the tutorial and first job; act two is the hub of missions; act three is a locked finale | A pacing check for a campaign |
+| **Episodic** | Self-contained jobs with a slow background thread | Mission-based structure; each job has its own small arc | Suits irregular attendance |
+| **Sandbox** | No planned plot; a map, factions with clocks, rumours | Open world; the story is what the player does, pressured by world-state changes | Needs clear starting goals |
 
-Useful as a pacing check even in open structures: is there a point of no return, a reversal in the middle, a low point, and a decisive end?
+Whatever the shape, check for a point of no return, a reversal in the middle, a low point and a decisive end. The usual sandbox failure is aimlessness; the cure is a debt, a deadline and pressure from faction clocks.
 
-### 7.2 Episodic
-
-Self-contained missions with a slow background thread. Each episode has its own small three-act shape. Suits tabletop campaigns with irregular attendance and games built from "jobs". Keep a recurring cast and one unresolved question per episode to pull players forward.
-
-### 7.3 Sandbox
-
-No planned plot. The designer supplies a map, factions with clocks, rumours and tables of events; the story is what the players do. Requirements: clear initial goals (a debt, a rival), plenty of visible hooks, and a world that reacts. The risk is aimlessness; the cure is pressure from faction clocks.
-
-### 7.4 Mystery
+### 7.2 Mystery
 
 The players must reach a conclusion the designer already knows. The standard failure is the single missed clue that halts the game.
 
 | Rule | Explanation |
 | --- | --- |
 | **The three-clue rule** | For every conclusion the players must reach, include at least three different clues. They will miss one, misread one, and get the third. (A widely cited rule of thumb from Justin Alexander) |
-| **Finding is free, meaning is the game** | Do not gate essential clues behind a roll. If they look in the right place, they find it. *GUMSHOE* games are built on this |
+| **Finding is free, meaning is the game** | Do not gate essential clues behind a skill check or roll. If the player looks in the right place, they find it. The tabletop *GUMSHOE* games are built on this |
 | **Clues point to places and people** | A clue should tell the players where to go next, not only what happened |
-| **Proactive clues** | If players stall, something comes to them: a phone call, a body, a visit |
+| **Proactive clues** | If the player stalls, something comes to them: a phone call, a body, a visit. In a video game, trigger this on a timer or after a number of failed leads |
 | **Layered truth** | A surface answer (who took it) and a deeper one (who arranged it). Solving the first should feel good and open the second |
 | **Red herrings are costly** | Use few. Each should be resolved, and should reveal something true about a character |
 | **Keep a revelation list** | A table of each fact to be discovered and the three or more clues that reveal it |
@@ -579,7 +592,7 @@ Revelation list example:
 | The keeper has the Cup | Mud of a particular colour in the van | The boy saw "a man in a green coat with a dog" | The keeper is suddenly buying rounds |
 | Doyle is owed by the family, not the other way round | A ledger page at the fence's | The solicitor's nervousness at his name | Maureen: "He don't chase money he ain't owed." |
 
-### 7.5 Heist and caper
+### 7.3 Heist and caper
 
 A **heist** is the planned taking of a guarded thing. A **caper** is a heist story told for comedy, where the plan matters less than how it goes wrong.
 
@@ -597,13 +610,13 @@ Classic heist shape:
 | The split | Dividing the take | | Where betrayals happen |
 | Aftermath | Heat, revenge, the next job | | Advance clocks |
 
-**Flashback planning.** *Blades in the Dark* popularised a tabletop solution: start the job in the middle, and when an obstacle appears a player may pay a resource to narrate a flashback showing how they prepared for it. *Leverage* and other heist games use similar devices. This gives the "we planned for that" moment of heist films without an hour of planning. A video game can do the same with a preparation phase that grants a limited number of unassigned "prep tokens" to be spent during the mission.
+**Flashback planning.** The planning problem has a neat solution. In a video game, give a preparation phase that yields a limited number of unassigned "prep tokens"; during the mission, the player spends one at an obstacle and plays or watches a short flashback showing how the crew arranged for it. The idea comes from the tabletop game *Blades in the Dark*, where a player pays a resource to narrate a flashback. Either way the player gets the "we planned for that" moment of heist films without an hour of planning. *Grand Theft Auto V* takes the other route: the player picks an approach and crew before each heist, and the choice changes the mission.
 
-### 7.6 The interwoven ensemble caper
+### 7.4 The interwoven ensemble caper
 
-This is the shape of many British crime comedies: several groups, each with a partial view, pursuing one object or one sum of money, colliding by accident, with the telling out of order. It is hard to make playable because much of the pleasure for a film audience comes from knowing more than the characters. The elements, and how to turn each into play:
+This is the shape of many British crime comedies: several groups, each with a partial view, pursuing one object, colliding by accident, told out of order. Much of the pleasure for a film audience comes from knowing more than the characters. A video game can give the player that same privileged view, which a single-viewpoint game cannot. The elements, and how to implement each:
 
-**a) One object, many wants.** A single portable thing (a trophy, a diamond, a bag, a painting, a gun) that each group wants for a different reason. Its value should be different to each: cash to one, evidence to another, sentiment to a third, worthless to the one who actually holds it.
+**a) One object, many wants.** A single portable thing that each group wants for a different reason, and values differently.
 
 | Group | Why they want the Cup | What they think it is |
 | --- | --- | --- |
@@ -614,56 +627,56 @@ This is the shape of many British crime comedies: several groups, each with a pa
 | The gamekeeper | To protect the family from themselves | The old master's pride |
 | The police sergeant | To be paid by whoever ends up with it | Somebody's pension |
 
-*Play conversion:* track the object's location as a visible piece of game state. Every scene should either move the object, reveal where it is to someone new, or change who wants it.
+*Implementation:* the object's holder and location are one tracked variable (`cup_location`, `cup_holder`). Every mission must change one of them or change who knows them. Show the player a simple tracker (a pinboard, a map marker with "last seen").
 
-**b) Partial knowledge.** Each group knows something the others do not.
+**b) Multiple playable crews.** The core device. The player controls two to four crews in turn, each with its own lead, abilities, home district and dialect.
 
-*Play conversion:* give each player or each faction an information card. In tabletop, hand players secrets their characters know. In a video game, let the player switch between several playable characters or crews (as *Grand Theft Auto V* does with three leads) so that the player holds the full picture while each character does not. That reproduces the audience's privileged view.
+| Design question | Options |
+| --- | --- |
+| When does control switch? | At chapter breaks (authored); at will from a menu, as *Grand Theft Auto V* does with three leads; or forced at cliffhangers |
+| What carries over? | World state and the object's position always; money and gear stay with each crew |
+| How do crews differ in play? | Different verbs: the firm intimidates, the lads bluff, the estate people know the ground |
+| Can the player work against themselves? | Yes, and it is the point: what you do as crew A becomes crew B's obstacle |
+| Scope control | Each crew needs its own missions, barks and voice; two well-made crews beat four thin ones |
 
-**c) Coincidence and collision.** Groups cross paths by chance: the same café, the same car park, the same wrong address.
+*Tabletop:* troupe play. Players take a second set of characters for a scene; what they do becomes fact for their main characters.
 
-*Play conversion:* coincidence that *causes* trouble is welcome; coincidence that *solves* problems feels cheap. Engineer collisions with a simple rule: **each location is used by at least two groups**. When players go anywhere, check who else has reason to be there, and roll or decide. A collision table helps:
+**c) Partial knowledge.** Each crew knows something the others do not. *Implementation:* knowledge flags per crew (`firm_knows_keeper`, `lads_know_cup_fake`). Dialogue options appear only for the crew that holds the fact, so the player may know something on screen that the current character cannot say. Use this for tension and comedy: let the player watch a character walk into what they know is coming.
 
-| Roll (d6) | Who else is here |
+**d) Collision.** Groups cross paths by chance. Coincidence that *causes* trouble is welcome; coincidence that *solves* problems feels cheap. *Implementation:* every location is used by at least two groups, and each crew's position is stored when the player switches away. When the active crew enters a location, check who else is there:
+
+| Roll or rule | Who else is here |
 | --- | --- |
 | 1 | Nobody, but signs someone was |
-| 2 | Someone who is following the players |
+| 2 | Someone following the active crew |
 | 3 | A group after the same thing, arriving now |
-| 4 | A group here for an unrelated reason, who recognise someone |
+| 4 | A group here for another reason, who recognise someone |
 | 5 | The police, about something else entirely |
 | 6 | Two other groups, already arguing |
 
-**d) Nonlinear telling.** Scenes out of order; the same event seen twice from two sides.
+The best collisions are with the player's own other crew, left there an hour of play ago.
 
-*Play conversion:* three workable devices.
+**e) Intercut scenes.** Film cuts between two tense scenes. *Implementation:* a mission that switches the player between two crews at set beats (a timer, an objective reached), each switch landing on a cliffhanger. Keep each segment short, two to five minutes, and let actions in one affect the other (cut the power as crew A; the lights go out for crew B).
 
-1. **Cold open.** Start at a crisis ("You are in the boot of a car. How did this happen?"), then play the earlier events. Tabletop players enjoy steering toward a fixed future point; keep the fixed point small and specific so it does not remove choice.
-2. **Rotating viewpoints.** Play the same hour as different crews. In tabletop, players take a second set of characters (the rival crew) for a short scene, called troupe play. What they do as the rivals becomes fact when they return to their main characters.
-3. **Chapters by character.** A video game can divide into chapters each led by a different character whose paths cross; earlier chapters set states that later chapters meet.
+**f) Nonlinear telling.** Three devices that work in play:
 
-**e) Flashback.** Covered in 7.5 as a planning tool. It also serves reveals: when a twist lands, cut to a short playable scene showing what really happened.
+1. **Cold open.** Start at a crisis ("You are in the boot of a car"), then play the days leading to it. Keep the fixed future point small so it does not cancel the player's choices.
+2. **Same event, second viewpoint.** Replay an earlier scene as another crew, seeing what was really happening. The first pass sets states the second pass must honour.
+3. **Chapters by character**, with title cards, whose paths cross.
 
-**f) Unreliable narrator.** A narrator tells the story and is not entirely truthful, or tells it to someone (police, a rival, a barman).
+**g) Playable flashback.** Beyond the planning use in 7.3, flashbacks serve reveals: when a twist lands, cut to a short playable scene showing what really happened. Keep them brief and without fail states that contradict the present.
 
-*Play conversion:* frame the whole game as a story being told afterwards. This gives a natural reason for retries ("No, that's not how it went") — *Prince of Persia: The Sands of Time* uses this on death — and lets players embellish. In tabletop, a player may once per session say "that's not quite what happened" and revise a small detail at a cost. Mark which facts are narrator's claims and which are established, and decide when the frame is broken to reveal a lie. *Call of Juarez: Gunslinger* builds a whole game on a narrator who revises events as he talks. (I am confident of both examples in outline, less so on detail.)
+**h) Unreliable narrator.** Frame the game as a story told afterwards, to police or a barman. This gives voice-over, a reason for retries ("No, that's not how it went", as *Prince of Persia: The Sands of Time* does on death), and scenes that rewrite themselves when the narrator is caught out, as in *Call of Juarez: Gunslinger*. (Confident of both examples in outline, less on detail.) Track which facts are the narrator's claims and plan the moment the frame breaks.
 
-**g) Running gags.** A repeated element that pays off: a dog that has swallowed something, a car that will not start, a man who keeps being mistaken for someone else, an object nobody wants that keeps coming back.
+**i) Running gags.** A repeated element that pays off: a dog that has swallowed something, a car that will not start. Three beats: establish, repeat with variation, pay off in a way that matters to the plot. *Implementation:* a persistent object or NPC that appears in several missions with a counter, so its state follows the player's actions.
 
-*Play conversion:* a gag needs three beats: establish, repeat with variation, pay off in a way that matters to the plot. Track gags as you would clocks. Let players start their own and reward them for it. In a video game, tie the gag to a persistent world object or NPC that appears in several missions.
+**j) Reversals.** The fool wins; the worthless thing is the valuable one. Seed each with three clues (7.2) or it feels arbitrary. The best are caused by the player's own earlier choice, read from a flag.
 
-**h) Reversals.** The winner loses; the fool wins; the worthless thing is the valuable one.
+**k) Convergence.** A public event with a fixed time and place that every group has reason to attend: a boxing match, a hunt ball, an auction. Announce it early on the in-game calendar. The finale is then one location with every faction present, the object in play, and the player switching between crews as accumulated relationships decide who helps and who hinders.
 
-*Play conversion:* reversals must be seeded or they feel arbitrary. For each planned reversal, list the three clues that foreshadow it (the three-clue rule again). The best reversals come from player action: let the players' own earlier choice be the cause.
+**l) Narration and titles.** Freeze-frame name cards, chapter cards and voice-over are cheap and do much of the tonal work. At a table, the GM gives each new NPC a one-line introduction in a narrator's voice.
 
-**i) Convergence.** Everyone arrives at the same place at the same time for the finale.
-
-*Play conversion:* set a public event with a fixed time and place that every group has a reason to attend: a boxing match, a hunt ball, an auction, a funeral. Announce it early. Advance all clocks toward it. The finale is then a location with every faction present and the object in play, and the players' accumulated relationships determine who helps and who hinders.
-
-**j) Narration and titles.** Voice-over, nicknames on screen, chapter cards.
-
-*Play conversion:* in tabletop, the GM gives each new NPC a one-line introduction in a narrator's voice. In a video game, a freeze-frame name card. These are cheap and do much of the tonal work.
-
-**Making it playable, in summary.** Give the players the pleasure of the audience (knowing more than any one character) and the pleasure of the characters (improvising under pressure). The tools are multiple viewpoints, a visible object tracker, shared locations, public deadlines and flashbacks.
+**In summary.** Give the player the pleasure of the audience (knowing more than any one character) and the pleasure of the characters (improvising under pressure). The tools are multiple playable crews, a visible object tracker, shared locations, intercut missions, a public deadline and playable flashbacks.
 
 ---
 
@@ -803,18 +816,16 @@ Write at least five variants per category per voice, or repetition will break th
 
 ### 9.3 Tabletop conversation procedures
 
-At a table, dialogue is improvised, so the design work is deciding *when dice are rolled* and *what the NPC can be moved to do*.
+At a table dialogue is improvised, so the design work is deciding when dice are rolled.
 
 | Procedure | How it works |
 | --- | --- |
-| **Role-play then roll** | The player speaks in character; the GM calls for a roll only if the outcome is uncertain; a good argument gives a bonus |
-| **Intent and approach** | The player states what they want and how; the GM sets difficulty from the NPC's want and the leverage offered |
-| **Reaction roll** | A roll on first meeting sets the NPC's starting attitude (hostile to friendly). An old technique from early *Dungeons & Dragons* that still works well |
-| **Leverage requirement** | Persuasion is impossible without something the NPC wants or fears; no roll can replace it. *Apocalypse World*-style games state this outright |
-| **Social conflict** | An extended exchange with rounds and stakes, used for important arguments. *Burning Wheel*'s Duel of Wits is the best-known example |
-| **Let it ride** | One roll settles the matter; no repeated attempts |
+| **Role-play then roll** | The player speaks in character; a roll happens only if the outcome is uncertain |
+| **Reaction roll** | A roll on first meeting sets the NPC's starting attitude; an old *Dungeons & Dragons* technique |
+| **Leverage requirement** | No persuasion without something the NPC wants or fears (*Apocalypse World*-style games) |
+| **Social conflict** | An extended exchange with rounds and stakes, such as *Burning Wheel*'s Duel of Wits |
 
-A sound default: no roll for what the NPC would do anyway; no roll for what they would never do; roll for the space between, and make the NPC's want, fear and line-they-will-not-cross the things that define that space.
+Default: no roll for what the NPC would do anyway or would never do; roll for the space between. The same rule tells a video-game writer which options should be skill-gated.
 
 ### 9.4 Writing choices
 
@@ -869,6 +880,59 @@ What the node shows:
 
 The tabletop version is the same content as GM notes: her want, what she knows, what leverage works, what each approach costs.
 
+### 9.6 Cutscenes versus in-play storytelling
+
+| Channel | Player control | Strength | Cost and risk |
+| --- | --- | --- | --- |
+| **Cutscene** | None | Framing, performance, timing of jokes and reveals | Expensive; players skip; cannot react to much state |
+| **Scripted sequence in play** | Movement and camera | Events happen around the player | Player may look the wrong way |
+| **Dialogue scene** | Choices | Character and decision | Static if overused |
+| **Walk-and-talk** | Movement | Exposition without stopping play | Lines cut off if the player runs ahead |
+| **Barks and overheard talk** | Full | Constant, cheap, reactive | Repetition |
+| **Environment and objects** | Full | Discovery; no words needed | Easily missed |
+| **Mechanics** | Full | The player *does* the theme (owing money you must repay each week) | Hardest to design |
+
+Guidelines: put decisions in play, not in cutscenes; never take control away at the moment the player most wants to act; keep cutscenes short and skippable with the outcome still recorded; deliver comedy timing through cuts and name cards, and menace through play.
+
+### 9.7 Environmental storytelling
+
+Places tell what happened without text. Three levels:
+
+| Level | Example |
+| --- | --- |
+| **Staged evidence** | A cabinet unlocked, not forced; a dog bed with a lump under it |
+| **Lived-in detail** | A pub with one new fruit machine and old everything else; a manor with buckets under the leaks |
+| **Readable change** | The same room after an event: the chair gone, the photograph turned down |
+
+Rules: every staged detail should support a revelation on the list (7.2); three details per room is enough; class is shown by objects (the dialect reference's U and non-U vocabulary doubles as a prop list); notes and letters should be short and in the writer's voice.
+
+### 9.8 Journal, codex and quest log
+
+| Tool | Holds | Advice |
+| --- | --- | --- |
+| **Quest log** | Current objectives | State the goal, not the method, or you remove the puzzle |
+| **Journal** | What has happened, in a character's voice | The cheapest place for narrator personality and unreliable narration |
+| **Codex** | Background on people, places, slang | Optional reading only; nothing essential lives here |
+| **Dossiers** | What is known about each person | Update as secrets are learned; shows the player their progress |
+| **Object tracker** | Where the prize is believed to be | Central to a caper (7.4) |
+
+A slang glossary that fills in as the player hears terms is a good fit for a dialect-heavy game.
+
+### 9.9 Word counts and scope
+
+Writing is a budget. Rough orders of magnitude from published figures and common reports (uncertain; treat as scale only): a short narrative RPG runs to tens of thousands of words; a mid-sized one to a few hundred thousand; the largest (*Disco Elysium*, *Baldur's Gate 3*) to around a million or more.
+
+| Unit | Planning figure (rule of thumb) |
+| --- | --- |
+| Minor NPC | 100 to 300 words: greeting, one topic, barks |
+| Major NPC | 2,000 to 5,000 words across the game |
+| Companion | 10,000 words and up, including banter and personal quest |
+| Side quest | 1,000 to 3,000 words |
+| Main mission | 3,000 to 8,000 words |
+| Bark set, per voice | 50 to 150 lines |
+
+Voice acting multiplies cost per line and makes late rewrites expensive, so lock structure before recording. Every branch and every playable crew multiplies these numbers; set the count of crews, companions and endings from the budget, not the other way round.
+
 ---
 
 ## 10. Pacing and session structure
@@ -890,30 +954,18 @@ Vary scene type and intensity. A run of the same kind tires players however good
 
 A dependable pattern is **tension, peak, release**: build with two or three rising scenes, hit a peak, then give a quiet scene before building again. Each peak should be a little higher than the last until the finale.
 
-### 10.2 Tabletop session structure
+### 10.2 Video-game pacing
 
-A three-to-four-hour session, as a guide:
-
-| Segment | Time | Content |
-| --- | --- | --- |
-| Recap | 5 min | A player summarises; the GM corrects and adds one reminder of a dangling thread |
-| Strong start | 10 min | Begin in a scene with something happening |
-| Development | 60 to 90 min | Two or three scenes of legwork, talk, complication |
-| Midpoint turn | | A reveal or reversal |
-| Escalation | 45 to 60 min | The main action |
-| Climax | 20 to 30 min | The decisive scene |
-| Wind-down | 10 min | Aftermath, rewards, advance clocks in view of players |
-| Hook | 2 min | End on a question |
-
-End on a cliffhanger when possible; players arrive next time already engaged.
-
-### 10.3 Video-game pacing
-
-- **Critical path length.** Decide the hours for the main story and divide into acts; then place side content so that it clusters in the middle, not at the end when urgency should be highest.
-- **Gating.** Open areas and systems gradually. Each new area is a pacing beat.
+- **Critical path length.** Decide the hours for the main story and divide into acts; cluster side content in the middle, not at the end when urgency should be highest.
+- **Gating.** Open areas, crews and systems gradually. Each unlock is a pacing beat.
 - **Forced versus free time.** Alternate tightly scripted missions with free roaming.
-- **Urgency honesty.** If the story says "hurry", either enforce a clock or do not say it. A world-ending threat that waits while the player fishes undermines tone. A caper handles this well with a calendar: the ball is on Saturday whatever you do.
-- **Session-length chunks.** Aim for natural stopping points every 30 to 60 minutes.
+- **Urgency honesty.** If the story says "hurry", either enforce a clock or do not say it. A caper handles this well with a calendar: the ball is on Saturday whatever you do.
+- **Session-length chunks.** Natural stopping points every 30 to 60 minutes, each ending on a question.
+- **Crew switches as pacing.** Cutting to another crew at a cliffhanger is a release and a hook at once.
+
+### 10.3 Tabletop session structure
+
+For a three-to-four-hour session: a short recap by a player; a strong start in a scene already under way; two or three development scenes; a midpoint turn; escalation; a climax; then a wind-down where rewards are given and clocks advanced in view of the players. End on a question.
 
 ### 10.4 Comedy in games
 
@@ -932,7 +984,7 @@ Comedy is harder in games than in film because the player controls timing. What 
 
 What fails: jokes in unskippable repeated text; narration that tells the player something is funny; a "funny" option that is always the worst choice mechanically; characters who know they are comic.
 
-At a tabletop, the players will supply most of the comedy. The designer's job is to supply straight-faced danger for it to bounce off. Menace makes the jokes land; without it the tone becomes weightless.
+Menace makes the jokes land; without it the tone becomes weightless. At a table the players supply most of the comedy, and the GM supplies the straight-faced danger.
 
 ### 10.5 Violence and tone management
 
@@ -961,6 +1013,8 @@ Produce these in this order. Keep each short; a document nobody reads does not e
 | **Relationship map** | Who is tied to whom | 1 diagram |
 | **Revelation list** | Secrets and the clues that reveal them | 1 table |
 | **State list** | Every flag and variable | 1 table |
+| **Quest state sheets** | Stages and ends per quest (6.7) | Half a page each |
+| **Bark sheets** | Lines per voice and trigger | 1 table per voice |
 | **Voice sheets** | One per speaking character | See `docs/dialect/06_comparison_and_craft.md` |
 | **Mission documents** | One per mission | 1 to 3 pages each |
 
@@ -1000,15 +1054,11 @@ LINKS (which nodes or missions it points to):
 
 Example, condensed: **The Crown, Bow.** Corner pub, brown tiles, a fruit machine nobody plays. Controlled by Maureen; wanted by Doyle. Used by the player crew (home ground), Doyle's men (watching), the sergeant (Thursdays). Back room for private talk; cellar hatch to the alley. Secret: the till is short every week because Maureen is paying someone. Changes: shut and boarded if Doyle's clock reaches step 4 with no intervention.
 
-### 11.3 Faction sheet
+### 11.3 Faction and character sheets
 
-Use the table in 3.2. Add: three named members with one line each; one internal split; a list of jobs they would offer; how their territory looks different from others; five barks.
+Use the tables in 3.2 and 4.7. For factions add three named members, one internal split, the jobs they offer and five barks. For walk-on characters three lines are enough: name and tag, want, voice.
 
-### 11.4 Character sheet
-
-Use the template in 4.7. For walk-on characters, three lines are enough: name and tag, want, voice.
-
-### 11.5 Glossary entry
+### 11.4 Glossary entry
 
 ```
 TERM:            the Cup / the Pemberton Cup / "the pot"
@@ -1021,7 +1071,7 @@ DO NOT CONFUSE:  the Pemberton Plate (silver, in the dining room)
 
 Recording who says a word and how is what keeps voices consistent across writers.
 
-### 11.6 Timeline
+### 11.5 Timeline
 
 Two parts.
 
@@ -1068,14 +1118,12 @@ Brief practical points. This is not legal advice; for anything commercial, ask s
 - [ ] Premise, player fantasy and tone each written in one sentence
 - [ ] Tone dials set and shared
 - [ ] Core verbs listed; each has rules and rewards
-- [ ] Three to five pillars written
 
 **World**
 - [ ] Bounded place with three to six distinct areas
 - [ ] Social layers defined with entry requirements
 - [ ] At least three currencies, each with a face
 - [ ] Every location used by at least two groups
-- [ ] Ten-date history; nothing longer
 
 **Factions**
 - [ ] Three to six factions, each with a face, want, fear, weakness and internal split
@@ -1094,7 +1142,6 @@ Brief practical points. This is not legal advice; for anything commercial, ask s
 **Missions**
 - [ ] Each has two hooks, a concrete objective and at least three approaches
 - [ ] Each has a complication and defined outcomes for failure
-- [ ] Each changes the world state
 - [ ] Node map: every node has three ways out
 
 **Plot**
@@ -1102,7 +1149,7 @@ Brief practical points. This is not legal advice; for anything commercial, ask s
 - [ ] Revelation list with three clues per secret
 - [ ] The object's location is tracked and moves often
 - [ ] A public, fixed-time event for the convergence
-- [ ] Each planned reversal is foreshadowed three times
+- [ ] Crews, switch rules and what carries over are defined
 
 **Choice**
 - [ ] State list written; every flag read at least twice
@@ -1114,9 +1161,15 @@ Brief practical points. This is not legal advice; for anything commercial, ask s
 - [ ] Bark sets written per voice
 - [ ] Every conversation has an exit and no dead ends
 
+**Delivery (video game)**
+- [ ] Each quest has stages, more than one end, and no dead states
+- [ ] Decisions happen in play, not in cutscenes
+- [ ] Journal states goals, not methods; nothing essential is only in the codex
+- [ ] Word budget set per crew, companion and mission
+
 **Tone and care**
 - [ ] Cost of violence defined
-- [ ] Limits agreed (tabletop) or documented (team)
+- [ ] Limits documented (team) or agreed (tabletop)
 - [ ] Policy on slurs and real people decided
 
 ### 13.2 Common failures and fixes
@@ -1147,6 +1200,9 @@ Brief practical points. This is not legal advice; for anything commercial, ask s
 | **Borrowed characters** | Recognisable copies of film figures | Archetype, then change three things or more |
 | **Protagonist with unchosen opinions** | The hero says things the player did not pick | Decide fixed or blank protagonist and write options to match |
 | **Companions as luggage** | They follow and say nothing | Interjections, banter pairs, a personal goal that conflicts |
+| **Cutscene takes the decision** | The big moment is watched, not played | Move the choice into play |
+| **Journal solves it** | The log tells the player exactly what to do | State goals, not methods |
+| **Crews feel identical** | Switching changes the face, not the play | Give each crew different verbs, district and voice |
 
 ---
 
@@ -1154,14 +1210,7 @@ Brief practical points. This is not legal advice; for anything commercial, ask s
 
 Named from memory and not checked in the writing; details may be imperfect.
 
-- Robin D. Laws, *Hamlet's Hit Points* and *Robin's Laws of Good Game Mastering*: beats and pacing in tabletop play.
-- Justin Alexander, *So You Want to Be a Game Master* and the essays "Don't Prep Plots", "The Three Clue Rule" and "Node-Based Scenario Design".
-- D. Vincent Baker and Meguey Baker, *Apocalypse World*: fronts, threats, leverage in conversation.
-- John Harper, *Blades in the Dark*: clocks, flashbacks, crews, heist structure.
-- Kevin Crawford, *Stars Without Number*: faction turns and sandbox tools.
-- Robin D. Laws and others, the *GUMSHOE* system: investigative play.
-- Luke Crane, *Burning Wheel*: social conflict.
-- Michael Shea, *Return of the Lazy Dungeon Master*: minimal preparation.
-- Chris Crawford, *Chris Crawford on Interactive Storytelling*; Emily Short's writing on interactive narrative and conversation models; Sam Kabo Ashwell's essay on standard patterns in choice-based games (branch and bottleneck and related shapes).
-- Games worth studying for the techniques named above: *Disco Elysium*, *Fallout: New Vegas*, *The Witcher 2* and *3*, *Mass Effect*, *Baldur's Gate 3*, *Alpha Protocol*, *Grand Theft Auto V*.
+- Video-game narrative: Emily Short's writing on interactive narrative and conversation models; Sam Kabo Ashwell's essay on standard patterns in choice-based games (branch and bottleneck and related shapes); Chris Crawford, *Chris Crawford on Interactive Storytelling*; talks from the Game Developers Conference narrative track.
+- Tabletop sources of the techniques: Justin Alexander ("Don't Prep Plots", "The Three Clue Rule", node-based scenario design); *Apocalypse World* (fronts, leverage); *Blades in the Dark* (clocks, flashbacks, crews); *Stars Without Number* (faction turns); the *GUMSHOE* system (investigation); *Burning Wheel* (social conflict); Robin D. Laws, *Hamlet's Hit Points* (pacing).
+- Games worth studying for the techniques named above: *Disco Elysium*, *Fallout: New Vegas*, *The Witcher 2* and *3*, *Mass Effect*, *Baldur's Gate 3*, *Alpha Protocol*, *Grand Theft Auto V*, *Persona 5*, *Pathologic*.
 - In this repository: `docs/dialect/` for voice; `data/guy_ritchie_characters.json` for archetype study only.
